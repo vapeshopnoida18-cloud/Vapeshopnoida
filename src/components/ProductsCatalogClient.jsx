@@ -102,12 +102,14 @@ export default function ProductsCatalogClient() {
   // Distinct popular brands
   const popularBrands = [
     "All Brands",
+    "IGET",
+    "Elf Bar",
+    "IQOS",
+    "VGOD",
     "Geek Bar",
     "Lost Mary",
     "Yuoto",
-    "Elf Bar",
     "Crown Bar",
-    "IGET",
     "Voopoo",
     "Vaporesso",
     "Uwell",
@@ -142,9 +144,15 @@ export default function ProductsCatalogClient() {
 
     const matchBrand = (p) => {
       if (selectedBrand === "all" || selectedBrand === "All Brands") return true;
+      const target = selectedBrand.toLowerCase();
+      const targetNoSpace = target.replace(/\s+/g, "");
+      const brandLower = p.brand.toLowerCase();
+      const nameLower = p.name.toLowerCase();
       return (
-        p.brand.toLowerCase().includes(selectedBrand.toLowerCase()) ||
-        p.name.toLowerCase().includes(selectedBrand.toLowerCase())
+        brandLower.includes(target) ||
+        brandLower.replace(/\s+/g, "").includes(targetNoSpace) ||
+        nameLower.includes(target) ||
+        nameLower.replace(/\s+/g, "").includes(targetNoSpace)
       );
     };
 
