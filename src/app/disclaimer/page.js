@@ -16,7 +16,7 @@ export const metadata = {
   description:
     "Official Disclaimer and Statutory Health Notice for Vape Shop in Noida. Important nicotine health warnings, PECA Act 2019 legal information, and adult consumer guidance.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {

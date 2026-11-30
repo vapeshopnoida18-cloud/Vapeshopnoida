@@ -31,7 +31,24 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.8,
     },
-    // Note: terms, privacy-policy, disclaimer are noindex — excluded from sitemap intentionally
+    {
+      url: `${baseUrl}/terms`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
+    {
+      url: `${baseUrl}/privacy-policy`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
+    {
+      url: `${baseUrl}/disclaimer`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
   ];
 
   // 2. All 20 Product Detail Pages

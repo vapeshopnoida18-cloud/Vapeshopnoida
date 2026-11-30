@@ -18,7 +18,7 @@ export const metadata = {
   description:
     "Official Terms and Conditions for ordering vapes, pod kits, and e-liquids at Vape Shop in Noida. Details on 21+ age eligibility, 30-45 mins express dispatch, UPI, and return policy.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {

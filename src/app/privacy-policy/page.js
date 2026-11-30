@@ -17,7 +17,7 @@ export const metadata = {
   description:
     "Official Privacy Policy of Vape Shop in Noida. Learn how we handle customer order details, discreet express doorstep delivery, 21+ age verification, and data security.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {
