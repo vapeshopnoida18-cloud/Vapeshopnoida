@@ -2,14 +2,14 @@ import Link from "next/link";
 
 export default function HomeSeoArticle() {
   const topBrands = [
-    { name: "Elf Bar / EBCREATE Disposable Vapes", href: "/products/ebcreate-bc5000-disposable-pod-device" },
+    { name: "IGET Move B50000 & 2-in-1 Series (50K Puffs)", href: "/products/iget-move-b50000-blueberry-raspberry-ice" },
+    { name: "ELFBAR Ice King 40K & Raya D3 Pro 30K", href: "/products/elfbar-ice-king-40k-puffs-blue-razz-miami-mint" },
+    { name: "IQOS ILUMA i Prime & ILUMA i One Heated Tobacco Kits", href: "/products/iqos-iluma-i-prime-heated-tobacco-kit" },
+    { name: "VGOD Cubano Black Tobacco Kits + 30ml Nic Salts", href: "/products/vgod-cubano-black-tobacco-60w-kit-nic-salt-30ml" },
     { name: "Geek Bar Series (Pulse & Burj 80K)", href: "/products/geek-bar-burj-80000-disposable-vape" },
-    { name: "Lost Mary Mega FullView Series", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
-    { name: "IGET Vape Series (Move & Pro)", href: "/products/iget-move-b50000-disposable-vape" },
+    { name: "Lost Mary Mega FullView Series (70K Puffs)", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
     { name: "Yuoto Disposable Vapes (Digi 15K & 50K)", href: "/products/yuoto-digi-15000-disposable-vape" },
-    { name: "Crown Bar 40K MegaMax", href: "/products/crown-bar-40k-megamax-disposable-vape" },
-    { name: "Voopoo & Vaporesso Pod Systems", href: "/products?category=pods" },
-    { name: "Nasty Juice & Premium Nicotine Salts", href: "/products/nasty-juice-nic-salt-series-30ml" },
+    { name: "Pro Tube 60W, Voopoo & Vaporesso Pod Kits", href: "/products/pro-tube-60w-refillable-vape-pen-kit" },
   ];
 
   const whyChooseUs = [

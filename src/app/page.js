@@ -10,10 +10,12 @@ import ServiceAreas from "@/components/ServiceAreas";
 import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 
+import { products } from "@/data/products";
+
 export const metadata = {
-  title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+  title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
   description:
-    "Looking for the #1 Vape Shop Noida? Buy authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free delivery. Instant UPI.",
+    "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across all sectors with UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
@@ -35,18 +37,22 @@ export const metadata = {
     "disposable vape noida",
     "geek bar noida",
     "elf bar noida",
+    "elfbar ice king noida",
     "lost mary noida",
     "iget vape noida",
+    "iget move b50000 noida",
+    "iqos iluma noida",
+    "vgod nic salt noida",
   ],
   alternates: {
     canonical: "https://vapeshopinnoida.com",
   },
   openGraph: {
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
-      "Looking for the best Vape Shop Noida or Vape Shop in Noida? Buy 100% authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free express delivery across Noida & NCR.",
+      "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across Noida & NCR.",
     url: "https://vapeshopinnoida.com",
-    siteName: "Vape Shop in Noida",
+    siteName: "Vape Shop Noida",
     locale: "en_IN",
     type: "website",
     images: [
@@ -60,27 +66,44 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
-      "Buy authentic vapes in Noida with 30-45 min free express doorstep delivery across Sector 18, 62, 76 & Noida. Instant UPI payment.",
+      "Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits in Noida with 30-45 min free express doorstep delivery across Sector 18, 62, 76 & Noida.",
     images: ["https://vapeshopinnoida.com/herobanner/banner3.webp"],
   },
 };
 
 export default function Home() {
+  const featuredItemListJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Featured Vape Devices, Disposables & IQOS Kits in Noida",
+    itemListElement: products.slice(0, 12).map((p, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      url: `https://vapeshopinnoida.com/products/${p.slug}`,
+      name: p.name,
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(featuredItemListJsonLd) }}
+      />
+
       {/* 1. Hero Banner Slider */}
       <HeroSlider />
 
-      {/* 2. Quick Action Features (100% Genuine, 24/7 Call, WhatsApp Order, Top Trending) */}
+      {/* 2. Quick Action Features (100% Genuine, Doorstep UPI, WhatsApp Order, Top Trending) */}
       <QuickFeatures />
 
-      {/* 3. High-Ranking SEO Pillar Intro (#1 Vape Shop Noida, Content, Trending Tags & Trust Cards) */}
-      <SeoIntro />
-
-      {/* 4. Featured Vape Devices & Disposables Product Cards */}
+      {/* 3. Featured Vape Devices & Disposables Product Cards (Above-the-fold conversion priority) */}
       <FeaturedProducts />
+
+      {/* 4. High-Ranking SEO Pillar Intro (Vape Shop Noida, Content, Trending Tags & Trust Cards) */}
+      <SeoIntro />
 
       {/* 5. Editorial SEO Content Block (Competitor-Outranking Structure) */}
       <HomeSeoArticle />

@@ -8,11 +8,11 @@ import { WishlistProvider } from "@/context/WishlistContext";
 
 export const metadata = {
   title: {
-    default: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    default: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     template: "%s",
   },
   description:
-    "Looking for the #1 Vape Shop Noida? Buy authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free delivery across all Noida sectors. Instant UPI.",
+    "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across all sectors with UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
@@ -34,8 +34,12 @@ export const metadata = {
     "disposable vape noida",
     "geek bar noida",
     "elf bar noida",
+    "elfbar ice king noida",
     "lost mary noida",
     "iget vape noida",
+    "iget move b50000 noida",
+    "iqos iluma noida",
+    "vgod nic salt noida",
   ],
   metadataBase: new URL("https://vapeshopinnoida.com"),
   // No global canonical in layout — each page sets its own specific canonical
@@ -63,11 +67,11 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
-      "Buy 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET), pods & e-liquids in Noida. Superfast 30-45 mins free express delivery across Noida, Greater Noida, Ghaziabad & Delhi NCR.",
+      "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across Noida & NCR.",
     url: "https://vapeshopinnoida.com",
-    siteName: "Vape Shop in Noida",
+    siteName: "Vape Shop Noida",
     locale: "en_IN",
     type: "website",
     images: [
@@ -81,9 +85,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
-      "Buy 100% genuine disposable vapes, pods & e-liquids in Noida with 30-45 mins free express delivery across Noida & NCR.",
+      "Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits in Noida with 30-45 mins free express delivery.",
     images: ["/herobanner/banner3.webp"],
   },
   other: {
