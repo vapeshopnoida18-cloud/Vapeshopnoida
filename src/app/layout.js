@@ -5,6 +5,7 @@ import CartDrawer from "@/components/CartDrawer";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
+import { SITE_URL, STORE_NAP, getStoreSchema } from "@/data/siteConfig";
 
 export const metadata = {
   title: {
@@ -92,103 +93,32 @@ export const metadata = {
   },
   other: {
     "geo.region": "IN-UP",
-    "geo.placename": "Noida, Uttar Pradesh, India",
-    "geo.position": "28.5708;77.3260",
-    ICBM: "28.5708, 77.3260",
+    "geo.placename": "Sector 76, Noida, Uttar Pradesh, India",
+    "geo.position": `${STORE_NAP.latitude};${STORE_NAP.longitude}`,
+    ICBM: `${STORE_NAP.latitude}, ${STORE_NAP.longitude}`,
   },
 };
 
 const globalSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Store",
-      "@id": "https://vapeshopinnoida.com/#store",
-      name: "Vape Shop in Noida",
-      alternateName: [
-        "Vape Shop Noida",
-        "Vape Store Noida",
-        "Vape Shop Sector 76 Noida",
-        "Vape Delivery Noida",
-        "Smoke Shop Noida",
-      ],
-      url: "https://vapeshopinnoida.com",
-      logo: "https://vapeshopinnoida.com/logo.webp",
-      image: "https://vapeshopinnoida.com/herobanner/banner3.webp",
-      telephone: "+917419182564",
-      email: "vapeshopnoida18@gmail.com",
-      priceRange: "₹₹",
-      paymentAccepted: "UPI, Google Pay, PhonePe, Paytm, QR Code, Net Banking, Credit/Debit Card",
-      currenciesAccepted: "INR",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress:
-          "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
-        addressLocality: "Noida",
-        addressRegion: "Uttar Pradesh",
-        postalCode: "201316",
-        addressCountry: "IN",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: "28.5708",
-        longitude: "77.3260",
-      },
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday",
-          ],
-          opens: "10:00",
-          closes: "23:59",
-        },
-      ],
-      areaServed: [
-        "Noida",
-        "Sector 18 Noida",
-        "Sector 62 Noida",
-        "Sector 76 Noida",
-        "Sector 50 Noida",
-        "Sector 137 Noida",
-        "Greater Noida",
-        "Greater Noida West",
-        "Noida Expressway",
-        "Ghaziabad",
-        "Indirapuram",
-        "Delhi",
-        "Gurugram",
-        "Delhi NCR",
-      ],
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "1280",
-        bestRating: "5",
-        worstRating: "1",
-      },
-    },
+    getStoreSchema(),
     {
       "@type": "WebSite",
-      "@id": "https://vapeshopinnoida.com/#website",
-      url: "https://vapeshopinnoida.com",
-      name: "Vape Shop in Noida",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Vape Shop Noida",
+      alternateName: ["Vape Shop in Noida", "Vape Store Noida"],
       description:
         "Buy 100% genuine disposable vapes, pods and e-liquids in Noida with 30-45 mins free express delivery across Noida, Greater Noida, Ghaziabad, Delhi & Gurugram.",
       publisher: {
-        "@id": "https://vapeshopinnoida.com/#store",
+        "@id": `${SITE_URL}/#store`,
       },
       potentialAction: {
         "@type": "SearchAction",
         target: {
           "@type": "EntryPoint",
-          urlTemplate: "https://vapeshopinnoida.com/products?search={search_term_string}",
+          urlTemplate: `${SITE_URL}/products?search={search_term_string}`,
         },
         "query-input": "required name=search_term_string",
       },

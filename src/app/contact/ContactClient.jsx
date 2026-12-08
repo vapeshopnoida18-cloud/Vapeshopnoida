@@ -19,14 +19,14 @@ import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 const sectorsList = [
-  { name: "Sector 76 & Amarpali Silicon City", subtext: "Central Hub", time: "30-45 mins", badge: "Direct Hub" },
-  { name: "Sector 74, 75 & Spectrum Metro", subtext: "Nearby Zone", time: "35-50 mins", badge: "Adjacent" },
-  { name: "Sector 50 & Central Noida", subtext: "Central Sector", time: "40-50 mins", badge: "Express" },
-  { name: "Sector 18 & Atta Market", subtext: "Commercial Hub", time: "45-60 mins", badge: "Popular" },
-  { name: "Sector 62 & Electronic City", subtext: "Corporate Zone", time: "45-60 mins", badge: "Active" },
-  { name: "Sector 137 & Advant Navis", subtext: "Expressway Belt", time: "40-60 mins", badge: "Expressway" },
-  { name: "Greater Noida West (Noida Ext.)", subtext: "Residential Belt", time: "30-45 mins", badge: "Fast Route" },
-  { name: "Pari Chowk & Greater Noida", subtext: "Extended Reach", time: "30-45 mins", badge: "Available" },
+  { name: "Sector 76 & Amarpali Silicon City", slug: "sector-76-noida", subtext: "Central Hub", time: "15-20 mins", badge: "Direct Hub" },
+  { name: "Sector 74, 75 & Spectrum Metro", slug: "sector-75-noida", subtext: "Nearby Zone", time: "15-25 mins", badge: "Adjacent" },
+  { name: "Sector 50 & Central Noida", slug: "sector-50-noida", subtext: "Central Sector", time: "25-30 mins", badge: "Express" },
+  { name: "Sector 18 & Atta Market", slug: "sector-18-noida", subtext: "Commercial Hub", time: "30 mins", badge: "Popular" },
+  { name: "Sector 62 & Electronic City", slug: "sector-62-noida", subtext: "Corporate Zone", time: "35 mins", badge: "Active" },
+  { name: "Sector 137 & Advant Navis", slug: "sector-137-noida", subtext: "Expressway Belt", time: "30-40 mins", badge: "Expressway" },
+  { name: "Greater Noida West (Noida Ext.)", slug: "noida-extension", subtext: "Residential Belt", time: "35-45 mins", badge: "Fast Route" },
+  { name: "Pari Chowk & Greater Noida", slug: "greater-noida", subtext: "Extended Reach", time: "40-50 mins", badge: "Available" },
 ];
 
 const contactFaqs = [
@@ -36,7 +36,7 @@ const contactFaqs = [
   },
   {
     q: "Can I order via WhatsApp and pay Instant UPI (Google Pay, PhonePe, Paytm)?",
-    a: "Yes! 100% of orders placed through WhatsApp or phone can be paid via Instant UPI (Google Pay, PhonePe, Paytm) or doorstep UPI (Google Pay, PhonePe, Paytm). You only pay after inspecting the package at your door.",
+    a: "Yes! 100% of orders placed through WhatsApp can be paid via Instant UPI (Google Pay, PhonePe, Paytm, BHIM QR scan). You only pay after inspecting the factory seal at your door.",
   },
   {
     q: "Are all vape devices 100% genuine with scratch QR codes?",
@@ -343,10 +343,10 @@ export default function ContactClient() {
                 <div className="pt-3 mt-3 border-t border-gray-200/60 flex items-center justify-between">
                   <span className="text-[10px] text-emerald-600 font-semibold">100% Genuine</span>
                   <Link
-                    href={`/products?search=${encodeURIComponent(sec.name.split(" ")[0])}`}
+                    href={`/vape-delivery/${sec.slug}`}
                     className="text-[11px] text-[#325f98] hover:underline font-bold inline-flex items-center gap-1"
                   >
-                    <span>Order</span>
+                    <span>Explore {sec.name.split(" ")[0]} {sec.name.split(" ")[1]}</span>
                     <FiArrowRight className="w-3 h-3" />
                   </Link>
                 </div>

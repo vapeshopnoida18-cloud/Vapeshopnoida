@@ -11,6 +11,7 @@ import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 
 import { products } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
@@ -45,19 +46,19 @@ export const metadata = {
     "vgod nic salt noida",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com",
+    canonical: SITE_URL,
   },
   openGraph: {
     title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
       "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across Noida & NCR.",
-    url: "https://vapeshopinnoida.com",
+    url: SITE_URL,
     siteName: "Vape Shop Noida",
     locale: "en_IN",
     type: "website",
     images: [
       {
-        url: "https://vapeshopinnoida.com/herobanner/banner3.webp",
+        url: `${SITE_URL}/herobanner/banner3.webp`,
         width: 1600,
         height: 658,
         alt: "Vape Shop Noida - Express 30-45 Mins Free Doorstep Delivery",
@@ -69,21 +70,38 @@ export const metadata = {
     title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
     description:
       "Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits in Noida with 30-45 min free express doorstep delivery across Sector 18, 62, 76 & Noida.",
-    images: ["https://vapeshopinnoida.com/herobanner/banner3.webp"],
+    images: [`${SITE_URL}/herobanner/banner3.webp`],
   },
 };
 
 export default function Home() {
   const featuredItemListJsonLd = {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "Featured Vape Devices, Disposables & IQOS Kits in Noida",
-    itemListElement: products.slice(0, 12).map((p, idx) => ({
-      "@type": "ListItem",
-      position: idx + 1,
-      url: `https://vapeshopinnoida.com/products/${p.slug}`,
-      name: p.name,
-    })),
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${SITE_URL}/#webpage`,
+        url: SITE_URL,
+        name: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${SITE_URL}/#store` },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/herobanner/banner3.webp`,
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "ItemList",
+        name: "Featured Vape Devices, Disposables & IQOS Kits in Noida",
+        itemListElement: products.slice(0, 20).map((p, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          url: `${SITE_URL}/products/${p.slug}`,
+          name: p.name,
+        })),
+      },
+    ],
   };
 
   return (
@@ -99,11 +117,11 @@ export default function Home() {
       {/* 2. Quick Action Features (100% Genuine, Doorstep UPI, WhatsApp Order, Top Trending) */}
       <QuickFeatures />
 
-      {/* 3. Featured Vape Devices & Disposables Product Cards (Above-the-fold conversion priority) */}
-      <FeaturedProducts />
-
-      {/* 4. High-Ranking SEO Pillar Intro (Vape Shop Noida, Content, Trending Tags & Trust Cards) */}
+      {/* 3. High-Ranking SEO Pillar Intro with Primary H1 Above Product Grid */}
       <SeoIntro />
+
+      {/* 4. Featured Vape Devices & Disposables Product Cards */}
+      <FeaturedProducts />
 
       {/* 5. Editorial SEO Content Block (Competitor-Outranking Structure) */}
       <HomeSeoArticle />

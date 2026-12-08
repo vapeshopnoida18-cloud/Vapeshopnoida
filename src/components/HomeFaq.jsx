@@ -10,12 +10,20 @@ export default function HomeFaq() {
 
   const faqs = [
     {
+      q: "Where to get vapes in Noida with fast delivery?",
+      a: "You can order 100% original disposable vapes, pod systems, IQOS kits, and nic salts from Vape Shop Noida (vapeshopinnoida.com), operating from Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida. We offer 30-45 minute free express doorstep delivery across Sector 18, 50, 62, 63, 74, 75, 76, 78, 104, 128, 137, 142, 150, Greater Noida, and NCR.",
+    },
+    {
       q: "Where can I buy disposable vape online in Noida?",
       a: "You can buy 100% authentic disposable vapes online directly from Vape Shop in Noida (vapeshopinnoida.com). We stock original Elf Bar, Geek Bar, Lost Mary, IGET, and Yuoto devices with 30-45 minutes free express doorstep delivery across all sectors of Noida and Delhi NCR.",
     },
     {
       q: "Which is the best vape shop in Noida?",
-      a: "Vape Shop in Noida is rated the #1 most trusted vape store in Noida. Operating from Sector 76 Amarpali Silicon City, we guarantee 100% authentic products with verifiable anti-counterfeit scratch-off QR codes, instant doorstep UPI payment, and the fastest 30-45 minute free delivery fleet in Noida.",
+      a: "Vape Shop Noida (vapeshopinnoida.com) is trusted by 5,000+ adult customers across Gautam Buddha Nagar. Operating from Sector 76 Amarpali Silicon City, we provide 100% authentic factory-sealed products with verifiable scratch-off QR codes, instant doorstep UPI payment, and 30-45 minute free delivery.",
+    },
+    {
+      q: "What are the vaping rules and age requirements in Noida and Uttar Pradesh?",
+      a: "Under India's Prohibition of Electronic Cigarettes Act (PECA), 2019, commercial sale and advertising of electronic cigarettes are regulated nationwide. This platform serves strictly as an informational resource and catalog for existing adult consumers aged 21+ only—underage access or orders are strictly prohibited.",
     },
     {
       q: "What vape brands are available at Vape Shop in Noida?",

@@ -44,7 +44,7 @@ export default function LocationDetailClient({ location }) {
             </li>
             <li>/</li>
             <li>
-              <Link href="/products" className="hover:text-[#325f98] transition-colors">
+              <Link href="/vape-delivery" className="hover:text-[#325f98] transition-colors">
                 Locations
               </Link>
             </li>
@@ -168,9 +168,9 @@ export default function LocationDetailClient({ location }) {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5">
           {products.slice(0, 8).map((product) => {
-            const productUrl = getProductUrl(product.slug);
+            const productHref = `/products/${product.slug}`;
             const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-              `Hi *Vape Shop Noida*, I want to order *${product.name}* (₹${product.price}) for delivery in *${location.name}*. Please confirm delivery.`
+              `Hi *Vape Shop Noida*, I want to order *${product.name}* (₹${product.price}) for delivery in *${location.name}*. Please confirm delivery.\n🔗 ${getProductUrl(product.slug)}`
             )}`;
 
             return (
@@ -178,7 +178,7 @@ export default function LocationDetailClient({ location }) {
                 key={product.id}
                 className="bg-white rounded-2xl border border-gray-200/85 hover:border-[#325f98]/40 hover:shadow-lg transition-all duration-200 flex flex-col overflow-hidden group"
               >
-                <Link href={productUrl} className="block relative aspect-square bg-gray-50 overflow-hidden">
+                <Link href={productHref} className="block relative aspect-square bg-gray-50 overflow-hidden">
                   <Image
                     src={product.image}
                     alt={product.alt || product.name}
@@ -200,7 +200,7 @@ export default function LocationDetailClient({ location }) {
                     <span className="text-[10px] text-gray-400">({product.reviewsCount})</span>
                   </div>
 
-                  <Link href={productUrl}>
+                  <Link href={productHref}>
                     <h3 className="text-xs sm:text-sm font-bold text-gray-900 group-hover:text-[#325f98] transition-colors line-clamp-2 leading-snug">
                       {product.name}
                     </h3>

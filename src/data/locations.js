@@ -705,6 +705,408 @@ export const locations = [
       },
     ],
   },
+  {
+    slug: "sector-74-noida",
+    name: "Sector 74 Noida",
+    title: "Vape Shop in Sector 74 Noida | 15-20 Min Free Delivery",
+    h1: "Vape Shop in Sector 74 Noida – Cape Town & Ajnara Heritage Delivery",
+    metaDescription:
+      "Fastest vape shop in Sector 74 Noida (Supertech Cape Town, Ajnara Heritage, Grand Ajnara). 100% original Geek Bar, Elf Bar, Lost Mary & IQOS in 15-20 mins free.",
+    keywords: [
+      "vape shop in sector 74 noida",
+      "vape shop sector 74 noida",
+      "vape delivery sector 74 noida",
+      "supertech cape town vape delivery",
+      "ajnara heritage vape shop",
+      "smoke shop near me sector 74 noida",
+    ],
+    deliveryTime: "15-20 Mins",
+    subtext: "Supertech Cape Town & North Eye Corridor",
+    landmarks: [
+      "Supertech Cape Town Sector 74",
+      "Supertech North Eye",
+      "Ajnara Grand Heritage Sector 74",
+      "Sector 50 / 76 Connecting Road",
+      "Sarfabad & Central Green Belt",
+    ],
+    intro:
+      "Directly adjacent to our Sector 76 Street 76 Market hub, Sector 74 societies receive priority 15-20 minute doorstep dispatch. Order factory-sealed Elf Bar, IGET, Geek Bar, and IQOS kits with verified scratch QR codes and instant UPI payment.",
+    faqs: [
+      {
+        q: "How fast is vape delivery to Sector 74 Noida?",
+        a: "Because Sector 74 borders our Sector 76 hub, riders arrive at Supertech Cape Town and Ajnara Heritage within 15 to 20 minutes.",
+      },
+      {
+        q: "Is there any delivery fee in Sector 74?",
+        a: "No, all Sector 74 orders include 100% free express doorstep delivery.",
+      },
+      {
+        q: "Can I verify the QR code before payment?",
+        a: "Yes, check the intact shrink wrap and scratch QR code upon arrival before paying via UPI.",
+      },
+    ],
+  },
+  {
+    slug: "sector-77-78-noida",
+    name: "Sector 77 & 78 Noida",
+    title: "Vape Shop in Sector 77 & 78 Noida | 15-20 Min Free Delivery",
+    h1: "Vape Shop in Sector 77 & 78 Noida – Hyde Park & Mahagun Moderne Delivery",
+    metaDescription:
+      "Order authentic disposable vapes in Sector 77 & 78 Noida (Mahagun Moderne, Hyde Park, Prateek Wisteria). 15-20 min free doorstep delivery with instant UPI.",
+    keywords: [
+      "vape shop in sector 77 noida",
+      "vape shop in sector 78 noida",
+      "vape delivery sector 77 noida",
+      "mahagun moderne vape delivery",
+      "hyde park sector 78 vape shop",
+      "prateek wisteria vape delivery",
+    ],
+    deliveryTime: "15-20 Mins",
+    subtext: "Mahagun Moderne, Hyde Park & Prateek Wisteria",
+    landmarks: [
+      "Mahagun Moderne Sector 78",
+      "Nimbus Hyde Park Sector 78",
+      "Prateek Wisteria Sector 77",
+      "Express Zen Garden Sector 77",
+      "Sector 76 Aqua Line Metro",
+    ],
+    intro:
+      "Just minutes away from our Street 76 Market storefront, Sectors 77 and 78 enjoy ultra-fast 15 to 20 minute delivery to every high-rise society gate including Mahagun Moderne, Hyde Park, and Prateek Wisteria.",
+    faqs: [
+      {
+        q: "How quickly do you deliver to Sector 77 and Sector 78 Noida?",
+        a: "Our Sector 76 riders reach Prateek Wisteria, Mahagun Moderne, and Hyde Park in 15 to 20 minutes.",
+      },
+      {
+        q: "Are flavours and puff counts stocked locally?",
+        a: "Yes, all 40+ devices including IGET Move 50K, ELFBAR Ice King 40K, and IQOS ILUMA i are stocked locally in Sector 76.",
+      },
+      {
+        q: "Is packaging unmarked for society gate drop-off?",
+        a: "Yes, every parcel is plain and tamper-evident for total discretion.",
+      },
+    ],
+  },
+  {
+    slug: "sector-63-noida",
+    name: "Sector 63 Noida",
+    title: "Vape Shop in Sector 63 Noida | 30-40 Min Free Delivery",
+    h1: "Vape Shop in Sector 63 Noida – Electronic City & IT Park Delivery",
+    metaDescription:
+      "Best Vape Shop in Sector 63 Noida (H-Block, C-Block, Electronic City Metro). Genuine disposable vapes, pod kits & nic salts delivered in 30-40 mins free via UPI.",
+    keywords: [
+      "vape shop in sector 63 noida",
+      "vape shop sector 63 noida",
+      "vape delivery sector 63 noida",
+      "electronic city metro vape shop",
+      "smoke shop near me sector 63 noida",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "H-Block, C-Block & Electronic City Metro Hub",
+    landmarks: [
+      "Noida Electronic City Metro Station",
+      "Sector 63 H-Block Corporate Hub",
+      "Sector 63 C-Block IT Offices",
+      "Chhijarsi & NH-24 Link Road",
+      "D-Block Commercial Complex",
+    ],
+    intro:
+      "Serving Sector 63's busy IT offices, agencies, and coworking towers near Electronic City Metro Station. Receive discreet, factory-sealed vapes at your office gate or building reception within 30 to 40 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to offices in Sector 63 H-Block and C-Block?",
+        a: "Yes, our express couriers deliver directly to all Sector 63 corporate buildings in 30 to 40 minutes.",
+      },
+      {
+        q: "Is there any extra shipping fee for Sector 63?",
+        a: "Zero delivery charges—all orders across Sector 63 enjoy 100% free express delivery.",
+      },
+      {
+        q: "Which payment apps are accepted?",
+        a: "Instant UPI via Google Pay, PhonePe, Paytm, and BHIM QR.",
+      },
+    ],
+  },
+  {
+    slug: "sector-51-52-noida",
+    name: "Sector 51 & 52 Noida",
+    title: "Vape Shop in Sector 51 & 52 Noida | 20-30 Min Free Delivery",
+    h1: "Vape Shop in Sector 51 & 52 Noida – Metro Interchange Express Delivery",
+    metaDescription:
+      "Buy original vapes in Sector 51 & 52 Noida near Blue & Aqua Line Metro interchange. 20-30 min free doorstep delivery with genuine scratch QR & instant UPI.",
+    keywords: [
+      "vape shop in sector 51 noida",
+      "vape shop in sector 52 noida",
+      "vape delivery sector 52 metro",
+      "sector 51 noida vape store",
+      "smoke shop near me sector 51 noida",
+    ],
+    deliveryTime: "20-30 Mins",
+    subtext: "Sector 52 Metro Interchange & Hoshiarpur Belt",
+    landmarks: [
+      "Sector 52 Metro Station (Blue Line)",
+      "Sector 51 Metro Station (Aqua Line)",
+      "Kendriya Vihar Sector 51",
+      "Meghdootam & Central Corridor",
+      "B-Block Market Sector 51",
+    ],
+    intro:
+      "Positioned directly along the Sector 76–51–52 Metro corridor, Sectors 51 and 52 enjoy rapid 20 to 30 minute delivery for authentic disposable vapes, pod systems, and imported e-liquids.",
+    faqs: [
+      {
+        q: "How fast is delivery to Sector 51 and Sector 52 Metro area?",
+        a: "Orders reach Sector 51 and Sector 52 in 20 to 30 minutes via the main Sector 76–51 corridor.",
+      },
+      {
+        q: "Can I order IQOS ILUMA or refillable pods here?",
+        a: "Yes, we deliver IQOS kits, Vaporesso XROS 5, Voopoo Drag H40, and all high-puff disposables.",
+      },
+      {
+        q: "Are products verified original?",
+        a: "Every unit includes a sealed box with a manufacturer scratch-off QR verification code.",
+      },
+    ],
+  },
+  {
+    slug: "sector-44-botanical-garden",
+    name: "Sector 44 & Botanical Garden Noida",
+    title: "Vape Shop in Sector 44 & Botanical Garden Noida | 25-35 Min Delivery",
+    h1: "Vape Shop in Sector 44 & Botanical Garden Noida – Free Express Delivery",
+    metaDescription:
+      "Authentic vape shop in Sector 44, Sector 37 & Botanical Garden Noida. 100% original Elf Bar, IGET, Geek Bar & IQOS delivered in 25-35 mins free with instant UPI.",
+    keywords: [
+      "vape shop in sector 44 noida",
+      "vape shop botanical garden noida",
+      "vape delivery sector 37 noida",
+      "vape shop near botanical garden metro",
+      "smoke shop near me sector 44 noida",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Botanical Garden Metro, Sector 44 & Sector 37",
+    landmarks: [
+      "Botanical Garden Metro Station (Blue/Magenta Line)",
+      "Sector 44 Pearl Gateway & Assotech",
+      "Sector 37 Arun Vihar",
+      "Great India Place / Gardens Galleria Corridor",
+      "Noida Golf Course Belt",
+    ],
+    intro:
+      "Covering Sector 44, Sector 37, and the Botanical Garden Metro interchange, our dispatch riders deliver 100% original disposable vapes and pod kits in 25 to 35 minutes with free doorstep delivery.",
+    faqs: [
+      {
+        q: "Do you deliver near Botanical Garden Metro and Sector 44?",
+        a: "Yes, our couriers cover Botanical Garden Metro, Sector 44, and Sector 37 in 25 to 35 minutes.",
+      },
+      {
+        q: "How do I place an express order?",
+        a: "Select your device or message us on WhatsApp (+91 74191 82564) for instant dispatch.",
+      },
+      {
+        q: "Is UPI accepted at delivery?",
+        a: "Yes, Google Pay, PhonePe, Paytm, and QR scan are supported.",
+      },
+    ],
+  },
+  {
+    slug: "sector-32-city-centre-noida",
+    name: "Sector 32 & Noida City Centre",
+    title: "Vape Shop in Sector 32 & Noida City Centre | 25-30 Min Delivery",
+    h1: "Vape Shop in Sector 32 & Noida City Centre – Logix Mall Express Delivery",
+    metaDescription:
+      "Order original disposable vapes near Noida City Centre & Sector 32 (Logix City Centre Mall, Sector 34). Free 25-30 min doorstep delivery with scratch QR & UPI.",
+    keywords: [
+      "vape shop in sector 32 noida",
+      "vape shop noida city centre",
+      "logix city centre vape delivery",
+      "vape delivery sector 34 noida",
+      "smoke shop near me noida city centre",
+    ],
+    deliveryTime: "25-30 Mins",
+    subtext: "Noida City Centre Metro & Logix Mall Belt",
+    landmarks: [
+      "Noida City Centre Metro Station",
+      "Logix City Centre Mall Sector 32",
+      "Wave City Center Sector 32",
+      "Sector 34 & Sector 35 Markets",
+      "IKEA / Commercial Corridor",
+    ],
+    intro:
+      "Centrally situated between Sector 76 and Sector 18, Sector 32 and Noida City Centre receive 25 to 30 minute express dispatch for factory-sealed disposables, pod kits, and nic salts.",
+    faqs: [
+      {
+        q: "How fast is delivery to Logix City Centre and Sector 32?",
+        a: "Delivery from Sector 76 to Noida City Centre takes just 25 to 30 minutes.",
+      },
+      {
+        q: "Can I order multiple flavours in one drop?",
+        a: "Yes, mix and match any disposable vapes or nic salts in your cart or on WhatsApp.",
+      },
+      {
+        q: "Is delivery free in Sector 32?",
+        a: "Yes, 100% free express doorstep delivery applies across Sector 32 and Sector 34.",
+      },
+    ],
+  },
+  {
+    slug: "sector-110-noida",
+    name: "Sector 110 & 100 Noida",
+    title: "Vape Shop in Sector 110 & 100 Noida | 25-35 Min Free Delivery",
+    h1: "Vape Shop in Sector 110, 100 & 105 Noida – Lotus Boulevard Delivery",
+    metaDescription:
+      "Authentic vape shop in Sector 110, 100 & 105 Noida (Lotus Panache, Lotus Boulevard, 3C). 25-35 min free express delivery with scratch QR & instant UPI.",
+    keywords: [
+      "vape shop in sector 110 noida",
+      "vape shop in sector 100 noida",
+      "vape delivery sector 105 noida",
+      "lotus panache vape delivery",
+      "lotus boulevard sector 100 vape",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Lotus Panache, Sector 100 & Sector 105 Market",
+    landmarks: [
+      "Sector 110 Main Market",
+      "3C Lotus Panache Sector 110",
+      "Lotus Boulevard Sector 100",
+      "Sector 105 Commercial Market",
+      "Pathways & Hajipur Belt",
+    ],
+    intro:
+      "Dedicated express dispatch across Sectors 100, 105, and 110 including Lotus Boulevard and Lotus Panache. Every order arrives in discreet packaging within 25 to 35 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Lotus Boulevard Sector 100 and Lotus Panache Sector 110?",
+        a: "Yes, our riders reach Sectors 100, 105, and 110 within 25 to 35 minutes.",
+      },
+      {
+        q: "Are all devices sealed with QR authentication?",
+        a: "Yes, every box is factory shrink-wrapped with an official scratch-off QR verification code.",
+      },
+      {
+        q: "How do I pay for Sector 110 orders?",
+        a: "Instant UPI via Google Pay, PhonePe, Paytm, or QR transfer.",
+      },
+    ],
+  },
+  {
+    slug: "sector-125-126-noida",
+    name: "Sector 125 & 126 Noida",
+    title: "Vape Shop in Sector 125 & 126 Noida | 25-35 Min Free Delivery",
+    h1: "Vape Shop in Sector 125 & 126 Noida – Amity & Expressway Delivery",
+    metaDescription:
+      "Order original vapes in Sector 125 & 126 Noida near Amity University, HCL & Raheja Mindspace. Free 25-35 min discreet delivery with scratch QR & instant UPI.",
+    keywords: [
+      "vape shop in sector 125 noida",
+      "vape shop in sector 126 noida",
+      "vape delivery near amity noida",
+      "sector 126 hcl vape delivery",
+      "smoke shop near me sector 125 noida",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Amity Corridor, HCL Tech & Expressway Gate",
+    landmarks: [
+      "Sector 125 Corporate & Campus Belt",
+      "Sector 126 HCL Tech Campus",
+      "Raheja Mindspace Expressway",
+      "Okhla Bird Sanctuary Metro Vicinity",
+      "Mahamaya Flyover Exit",
+    ],
+    intro:
+      "Rapid Noida Expressway delivery to Sectors 125 and 126. Strictly 21+ adult service delivering factory-sealed disposable vapes, pod systems, and nic salts in 25 to 35 minutes.",
+    faqs: [
+      {
+        q: "How fast is vape delivery to Sector 125 and 126 Noida?",
+        a: "Express riders reach Sector 125 and 126 corporate hubs and residences in 25 to 35 minutes.",
+      },
+      {
+        q: "Is 21+ age verification required?",
+        a: "Yes, we strictly serve adult consumers aged 21+ only.",
+      },
+      {
+        q: "Is delivery free along the Expressway?",
+        a: "Yes, all Sector 125 and 126 orders include 100% free express delivery.",
+      },
+    ],
+  },
+  {
+    slug: "sector-135-noida",
+    name: "Sector 135 Noida",
+    title: "Vape Shop in Sector 135 Noida | 30-40 Min Free Delivery",
+    h1: "Vape Shop in Sector 135 Noida – Candor TechSpace & Oxygen Park Delivery",
+    metaDescription:
+      "Fast vape delivery in Sector 135 Noida (Candor TechSpace, Oxygen Business Park, Today Ridge Residency). 100% original vapes in 30-40 mins free with instant UPI.",
+    keywords: [
+      "vape shop in sector 135 noida",
+      "vape shop sector 135 noida",
+      "candor techspace sector 135 vape",
+      "oxygen business park vape delivery",
+      "smoke shop near me sector 135 noida",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "Candor TechSpace & Oxygen Business Park",
+    landmarks: [
+      "Candor TechSpace Sector 135",
+      "Oxygen Business Park Sector 135",
+      "Today Ridge Residency",
+      "Wazidpur & Expressway Service Road",
+      "Sector 137 Metro Link",
+    ],
+    intro:
+      "Serving Sector 135 IT parks and expressway residences with 30 to 40 minute discreet delivery. Order verified Geek Bar, Elf Bar, IGET, Lost Mary, and IQOS kits with instant UPI.",
+    faqs: [
+      {
+        q: "Can you deliver to Candor TechSpace and Oxygen Park in Sector 135?",
+        a: "Yes, riders deliver directly to Sector 135 corporate park gates in 30 to 40 minutes.",
+      },
+      {
+        q: "Do you carry high-puff disposables and nic salts?",
+        a: "Yes, full inventory from 5,000 to 80,000 puff disposables, pod kits, and 30ml nic salts is in stock.",
+      },
+      {
+        q: "Is packaging discreet for office gates?",
+        a: "Yes, unmarked tamper-evident parcels protect your privacy 100%.",
+      },
+    ],
+  },
+  {
+    slug: "sector-150-noida",
+    name: "Sector 150 Noida",
+    title: "Vape Shop in Sector 150 Noida | 35-45 Min Free Delivery",
+    h1: "Vape Shop in Sector 150 Noida – ATS, Tata Eureka & Ace Parkway Delivery",
+    metaDescription:
+      "Express vape delivery in Sector 150 Noida (ATS Pristine, Tata Eureka Park, Ace Parkway, Samridhi Luxuriya). 100% genuine vapes in 35-45 mins free with instant UPI.",
+    keywords: [
+      "vape shop in sector 150 noida",
+      "vape shop sector 150 noida",
+      "vape delivery sector 150 noida",
+      "ats pristine vape delivery",
+      "tata eureka park vape shop",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Sports City & Luxury Expressway Societies",
+    landmarks: [
+      "ATS Pristine & ATS Pious Hideaways",
+      "Tata Eureka Park Sector 150",
+      "Ace Parkway & Godrej Palm Retreat",
+      "Samridhi Luxuriya Avenue",
+      "Sector 148 Metro Station",
+    ],
+    intro:
+      "Our Expressway fleet covers Sector 150's luxury residential townships including ATS Pristine, Tata Eureka Park, and Ace Parkway within 35 to 45 minutes with free delivery and scratch QR authenticity.",
+    faqs: [
+      {
+        q: "Do you deliver all the way to Sector 150 Noida?",
+        a: "Yes! Expressway riders cover all societies in Sector 150 within 35 to 45 minutes with free delivery.",
+      },
+      {
+        q: "How do I confirm my society gate delivery?",
+        a: "Share your tower and society gate on WhatsApp (+91 74191 82564) and pay via instant UPI on arrival.",
+      },
+      {
+        q: "Are all products factory-sealed?",
+        a: "Yes, 100% original sealed stock with official scratch-off QR verification codes.",
+      },
+    ],
+  },
 ];
 
 export function getLocationBySlug(slug) {

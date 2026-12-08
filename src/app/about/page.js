@@ -59,6 +59,9 @@ export default function AboutPage() {
         "@id": "https://vapeshopinnoida.com/about#webpage",
         url: "https://vapeshopinnoida.com/about",
         name: "About Vape Shop Noida",
+        mainEntity: {
+          "@id": "https://vapeshopinnoida.com/#store",
+        },
         description:
           "Official About Us page for Vape Shop Noida. Learn about our retail hub at Sector 76 Amarpali Silicon City, authenticity guarantee, and 30-45 min express delivery.",
         breadcrumb: {
@@ -78,58 +81,6 @@ export default function AboutPage() {
             },
           ],
         },
-      },
-      {
-        "@type": "Store",
-        "@id": "https://vapeshopinnoida.com/#store",
-        name: "Vape Shop Noida",
-        image: "https://vapeshopinnoida.com/logo.webp",
-        url: "https://vapeshopinnoida.com",
-        telephone: "+917419182564",
-        email: "vapeshopnoida18@gmail.com",
-        priceRange: "₹₹",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress:
-            "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
-          addressLocality: "Noida",
-          addressRegion: "Uttar Pradesh",
-          postalCode: "201316",
-          addressCountry: "IN",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: "28.567083",
-          longitude: "77.382062",
-        },
-        openingHoursSpecification: [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday",
-            ],
-            opens: "10:00",
-            closes: "23:59",
-          },
-        ],
-        areaServed: [
-          "Sector 76 Noida",
-          "Amarpali Silicon City",
-          "Sector 18 Noida",
-          "Sector 62 Noida",
-          "Sector 50 Noida",
-          "Sector 137 Noida",
-          "Noida Expressway",
-          "Greater Noida",
-          "Delhi NCR",
-        ],
-        paymentAccepted: "Instant UPI, UPI, Google Pay, PhonePe, Paytm",
       },
     ],
   };
@@ -197,7 +148,7 @@ export default function AboutPage() {
     "Adults Only (21+): We strictly enforce age verification and never cater to minors.",
     "Tamper-Proof Packaging: Factory shrink-wrapped packaging so you know your device is untouched.",
     "Fresh Batch Guarantee: E-liquids and pre-filled pods are stored in temperature-controlled conditions.",
-    "Doorstep Verification: Inspect the seal and verify scratch codes before paying via UPI or UPI.",
+    "Doorstep Verification: Inspect the seal and verify scratch codes before paying via UPI.",
   ];
 
   return (
@@ -412,7 +363,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="text-xs sm:text-sm text-gray-300 mt-3 leading-relaxed">
-              We cover Sector 76, Sector 18, Sector 62, Sector 137, Noida-Greater Noida Expressway, Pari Chowk, and Greater Noida West with reliable doorstep dispatch. Pay with Instant UPI or UPI after verifying the pack.
+              We cover Sector 76, Sector 18, Sector 62, Sector 137, Noida-Greater Noida Expressway, Pari Chowk, and Greater Noida West with reliable doorstep dispatch. Pay via Instant UPI (GPay, PhonePe, Paytm) after verifying the pack.
             </p>
 
             <div className="pt-6 flex flex-wrap items-center gap-4">

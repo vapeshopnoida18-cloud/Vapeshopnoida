@@ -21,9 +21,9 @@ export default function Footer() {
     { name: "Disposable Vapes", href: "/products?category=disposable" },
     { name: "Pod Systems", href: "/products?category=pods" },
     { name: "Vape Kits", href: "/products?category=pods" },
-    { name: "Nicotine Salts (E-Liquids)", href: "/products?category=nic-salts" },
-    { name: "Replacement Coils & Pods", href: "/products?category=pods" },
-    { name: "Vape Accessories", href: "/products" },
+    { name: "Nicotine Salts (E-Liquids)", href: "/products?category=eliquids" },
+    { name: "Replacement Coils & Pods", href: "/products/geekvape-q-replacement-pod-cartridge" },
+    { name: "All Delivery Areas", href: "/vape-delivery" },
   ];
 
   const infoLinks = [
@@ -161,7 +161,6 @@ export default function Footer() {
                     fill
                     sizes="176px"
                     className="object-contain object-left"
-                    priority
                   />
                 </div>
               </div>

@@ -162,6 +162,14 @@ export default function ServiceAreas() {
             <span>100% Free Shipping &amp; Instant UPI</span>
           </span>
           <span className="hidden sm:inline text-gray-300">•</span>
+          <Link
+            href="/vape-delivery"
+            className="inline-flex items-center gap-1 text-[#325f98] font-bold hover:underline"
+          >
+            <span>View All 27+ Noida &amp; NCR Locations</span>
+            <FiArrowRight className="w-3.5 h-3.5" />
+          </Link>
+          <span className="hidden sm:inline text-gray-300">•</span>
           <a
             href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20there%2C%20what%20is%20the%20delivery%20time%20to%20my%20sector%20in%20Noida%3F`}
             target="_blank"

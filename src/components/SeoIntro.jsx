@@ -10,7 +10,7 @@ export default function SeoIntro() {
     { name: "Disposable Vapes", count: "5000+ Puffs", href: "/products?category=disposable" },
     { name: "Pod Systems & Kits", count: "Refillable", href: "/products?category=pods" },
     { name: "Nic Salts & E-Liquids", count: "Top Flavors", href: "/products?category=eliquids" },
-    { name: "Replacement Coils", count: "Original", href: "/products?category=coils" },
+    { name: "Noida Delivery Sectors", count: "30-45 Min", href: "/vape-delivery" },
   ];
 
   const bentoFeatures = [

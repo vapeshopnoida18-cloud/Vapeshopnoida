@@ -41,7 +41,16 @@ export default function ProductsCatalogClient() {
   const { toggleWishlist, isInWishlist } = useWishlist();
   const searchParams = useSearchParams();
   const urlSearch = searchParams?.get("search") || "";
-  const [selectedCategory, setSelectedCategory] = useState("all");
+  const urlCategory = (searchParams?.get("category") || "").toLowerCase();
+  const normalizeCategoryParam = (cat) => {
+    if (cat === "disposable") return "disposable";
+    if (cat === "pods" || cat === "coils") return "pods";
+    if (cat === "eliquids" || cat === "eliquid" || cat === "nic-salts") return "eliquids";
+    return "all";
+  };
+  const [selectedCategory, setSelectedCategory] = useState(
+    normalizeCategoryParam(urlCategory)
+  );
   const [selectedBrand, setSelectedBrand] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
   const [isSortOpen, setIsSortOpen] = useState(false);
@@ -55,6 +64,10 @@ export default function ProductsCatalogClient() {
       setSearchQuery(urlSearch);
     }
   }, [urlSearch]);
+
+  useEffect(() => {
+    setSelectedCategory(normalizeCategoryParam(urlCategory));
+  }, [urlCategory]);
 
   // Handle click outside to close custom sort dropdown
   useEffect(() => {
@@ -79,7 +92,10 @@ export default function ProductsCatalogClient() {
       disposable: products.filter((p) => p.category === "disposable").length,
       pods: products.filter((p) => p.category === "pods").length,
       eliquids: products.filter(
-        (p) => p.category === "eliquids" || p.category === "nic-salts"
+        (p) =>
+          p.category === "eliquids" ||
+          p.category === "eliquid" ||
+          p.category === "nic-salts"
       ).length,
     };
   }, []);
@@ -137,7 +153,11 @@ export default function ProductsCatalogClient() {
     const matchCategory = (p) => {
       if (selectedCategory === "all") return true;
       if (selectedCategory === "eliquids") {
-        return p.category === "eliquids" || p.category === "nic-salts";
+        return (
+          p.category === "eliquids" ||
+          p.category === "eliquid" ||
+          p.category === "nic-salts"
+        );
       }
       return p.category === selectedCategory;
     };
@@ -579,10 +599,10 @@ export default function ProductsCatalogClient() {
             <div className="bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/70">
               <h3 className="font-bold text-gray-900 mb-1.5 flex items-center gap-1.5">
                 <FiCreditCard className="w-4 h-4 text-amber-600" />
-                <span>Cash on Delivery &amp; Doorstep UPI</span>
+                <span>Instant UPI &amp; Doorstep QR Payment</span>
               </h3>
               <p className="text-gray-500 leading-relaxed">
-                Inspect your sealed tamper-evident packaging before payment. Pay conveniently in cash or via GPay, PhonePe, or Paytm scanner at your doorstep.
+                Inspect your sealed tamper-evident packaging before payment. Pay conveniently via Google Pay, PhonePe, Paytm, or UPI QR scanner at your doorstep.
               </p>
             </div>
           </div>

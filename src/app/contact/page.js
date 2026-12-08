@@ -44,6 +44,9 @@ export default function ContactPage() {
         "@id": "https://vapeshopinnoida.com/contact#webpage",
         url: "https://vapeshopinnoida.com/contact",
         name: "Contact Vape Shop Noida",
+        mainEntity: {
+          "@id": "https://vapeshopinnoida.com/#store",
+        },
         description:
           "Official contact page and retail hub of Vape Shop Noida in Sector 76 Amarpali Silicon City.",
         breadcrumb: {
@@ -63,59 +66,6 @@ export default function ContactPage() {
             },
           ],
         },
-      },
-      {
-        "@type": "Store",
-        "@id": "https://vapeshopinnoida.com/#store",
-        name: "Vape Shop Noida",
-        image: "https://vapeshopinnoida.com/logo.webp",
-        url: "https://vapeshopinnoida.com",
-        telephone: "+917419182564",
-        email: "vapeshopnoida18@gmail.com",
-        priceRange: "₹₹",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress:
-            "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
-          addressLocality: "Noida",
-          addressRegion: "Uttar Pradesh",
-          postalCode: "201316",
-          addressCountry: "IN",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: "28.567083",
-          longitude: "77.382062",
-        },
-        openingHoursSpecification: [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday",
-            ],
-            opens: "10:00",
-            closes: "23:59",
-          },
-        ],
-        areaServed: [
-          "Noida Sector 76",
-          "Amarpali Silicon City",
-          "Noida Sector 18",
-          "Noida Sector 62",
-          "Noida Sector 50",
-          "Noida Sector 75",
-          "Noida Sector 137",
-          "Noida-Greater Noida Expressway",
-          "Greater Noida",
-          "Delhi NCR",
-        ],
-        paymentAccepted: "Instant UPI, UPI, Google Pay, PhonePe, Paytm",
       },
       {
         "@type": "FAQPage",
