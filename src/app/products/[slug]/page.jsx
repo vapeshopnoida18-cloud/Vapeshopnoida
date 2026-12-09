@@ -213,7 +213,7 @@ export default async function ProductDetailPage({ params }) {
   };
 
   return (
-    <main>
+    <div className="bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
@@ -229,6 +229,6 @@ export default async function ProductDetailPage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <ProductDetailClient product={product} relatedProducts={relatedProducts} />
-    </main>
+    </div>
   );
 }

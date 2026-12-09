@@ -70,7 +70,7 @@ export default function PrivacyPolicyPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(privacySchema) }}
@@ -255,7 +255,7 @@ export default function PrivacyPolicyPage() {
         {/* Quick Help Footer CTA */}
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-sm font-bold text-gray-900">Have questions about order privacy or delivery?</h4>
+            <h2 className="text-sm font-bold text-gray-900">Have questions about order privacy or delivery?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Our support staff is active on WhatsApp 7 days a week.</p>
           </div>
           <a
@@ -269,6 +269,6 @@ export default function PrivacyPolicyPage() {
           </a>
         </div>
       </div>
-    </main>
+    </article>
   );
 }

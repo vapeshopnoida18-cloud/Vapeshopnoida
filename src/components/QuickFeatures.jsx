@@ -75,10 +75,10 @@ export default function QuickFeatures() {
                   <span className="block text-[9px] sm:text-[10px] font-bold tracking-wider text-gray-500 group-hover:text-[#325f98] transition-colors uppercase truncate">
                     {item.badge}
                   </span>
-                  <h3 className="text-xs sm:text-[14px] md:text-[15px] font-bold text-gray-900 group-hover:text-[#325f98] transition-colors truncate">
+                  <p className="text-xs sm:text-[14px] md:text-[15px] font-bold text-gray-900 group-hover:text-[#325f98] transition-colors truncate">
                     <span className="sm:hidden">{item.mobileTitle || item.title}</span>
                     <span className="hidden sm:inline">{item.title}</span>
-                  </h3>
+                  </p>
                 </div>
               </div>
 

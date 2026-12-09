@@ -1107,6 +1107,328 @@ export const locations = [
       },
     ],
   },
+  {
+    slug: "sector-93-noida",
+    name: "Sector 93 & 93A/B Noida",
+    title: "Vape Shop in Sector 93 Noida | 25-35 Min Free Delivery",
+    h1: "Vape Shop in Sector 93 Noida – Eldeco Utopia & ATS Village Delivery",
+    metaDescription:
+      "Fast vape shop in Sector 93, 93A & 93B Noida (Eldeco Utopia, ATS Village, Parsvnath Prestige, Omaxe Forest). 100% original vapes in 25-35 mins free with instant UPI.",
+    keywords: [
+      "vape shop in sector 93 noida",
+      "vape shop sector 93 noida",
+      "vape delivery sector 93a noida",
+      "eldeco utopia vape delivery",
+      "ats village sector 93a vape",
+      "smoke shop near me sector 93 noida",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Eldeco Utopia, ATS Village & Expressway Belt",
+    landmarks: [
+      "Eldeco Utopia Sector 93A",
+      "ATS Village Sector 93A",
+      "Parsvnath Prestige Sector 93A",
+      "Omaxe Forest Spa Sector 93B",
+      "Sector 83 & NSEZ Metro Corridor",
+    ],
+    intro:
+      "Serving premium gated communities in Sectors 93, 93A, and 93B along the Noida Expressway. Our dispatch fleet delivers 100% factory-sealed disposable vapes, IQOS kits, and pod systems to Eldeco Utopia, ATS Village, and Omaxe Forest within 25 to 35 minutes.",
+    faqs: [
+      {
+        q: "How fast is vape delivery to Sector 93 and 93A Noida?",
+        a: "Riders reach Eldeco Utopia, ATS Village, and Sector 93B societies within 25 to 35 minutes with free doorstep delivery.",
+      },
+      {
+        q: "Are orders packaged discreetly for society security gates?",
+        a: "Yes, all parcels arrive in plain, unmarked, tamper-evident boxes for complete privacy.",
+      },
+      {
+        q: "How can I pay for my order in Sector 93?",
+        a: "Instant UPI payments via Google Pay, PhonePe, Paytm, and QR scan are accepted.",
+      },
+    ],
+  },
+  {
+    slug: "sector-144-noida",
+    name: "Sector 144 Noida",
+    title: "Vape Shop in Sector 144 Noida | 30-40 Min Free Delivery",
+    h1: "Vape Shop in Sector 144 Noida – Gulshan Botnia & Expressway Delivery",
+    metaDescription:
+      "Order authentic disposable vapes in Sector 144 Noida near Aqua Line Metro & Gulshan Botnia. 30-40 min free express doorstep delivery with scratch QR & instant UPI.",
+    keywords: [
+      "vape shop in sector 144 noida",
+      "vape shop sector 144 noida",
+      "vape delivery sector 144 noida",
+      "gulshan botnia vape delivery",
+      "sector 144 metro vape shop",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "Sector 144 Metro & Gulshan Botnia Belt",
+    landmarks: [
+      "Sector 144 Metro Station (Aqua Line)",
+      "Gulshan Botnia Sector 144",
+      "Oxygen & Advant Expressway Stretch",
+      "Sector 143 & 145 IT Corridor",
+      "Noida-Greater Noida Expressway",
+    ],
+    intro:
+      "Positioned along the fast-growing Noida Expressway corridor, Sector 144 residents and corporate commuters enjoy 30 to 40 minute free doorstep delivery for original Geek Bar, Elf Bar, IGET, and Lost Mary devices.",
+    faqs: [
+      {
+        q: "How quickly can you deliver vapes to Sector 144 Noida?",
+        a: "Express riders deliver to Gulshan Botnia and Sector 144 Metro area in 30 to 40 minutes.",
+      },
+      {
+        q: "Is delivery free in Sector 144?",
+        a: "Yes, 100% free express shipping is included across Sector 144.",
+      },
+      {
+        q: "Do devices include official scratch QR verification?",
+        a: "Yes, every box is factory-sealed with an anti-counterfeit scratch-off QR code.",
+      },
+    ],
+  },
+  {
+    slug: "sector-120-121-122-noida",
+    name: "Sector 120, 121 & 122 Noida",
+    title: "Vape Shop in Sector 120, 121 & 122 Noida | 20-25 Min Delivery",
+    h1: "Vape Shop in Sector 120, 121 & 122 Noida – Cleo County & Zodiac Delivery",
+    metaDescription:
+      "Fastest vape shop in Sector 120, 121 & 122 Noida (Cleo County, Amrapali Zodiac, Prateek Laurel, RG Residency). 20-25 min free doorstep delivery with instant UPI.",
+    keywords: [
+      "vape shop in sector 120 noida",
+      "vape shop in sector 121 noida",
+      "vape shop in sector 122 noida",
+      "cleo county vape delivery",
+      "amrapali zodiac vape shop",
+      "prateek laurel sector 120 vape",
+    ],
+    deliveryTime: "20-25 Mins",
+    subtext: "Cleo County, Amrapali Zodiac & Parthala Hub",
+    landmarks: [
+      "ABA Cleo County Sector 121",
+      "Amrapali Zodiac Sector 120",
+      "Prateek Laurel Sector 120",
+      "RG Residency Sector 120",
+      "Sector 122 Market & Parthala Chowk",
+    ],
+    intro:
+      "Located just a short ride north of our Sector 76 hub, Sectors 120, 121, and 122 receive rapid 20 to 25 minute express delivery directly to Cleo County, Amrapali Zodiac, Prateek Laurel, and all Sector 122 residential blocks.",
+    faqs: [
+      {
+        q: "How fast is delivery to Sector 120, 121, and 122 Noida?",
+        a: "Transit time from our Sector 76 Street 76 Market hub is just 20 to 25 minutes.",
+      },
+      {
+        q: "Can I order IGET Move 50K or Elf Bar Ice King here?",
+        a: "Yes, all 40+ disposables, IQOS kits, and pod systems are ready for immediate dispatch.",
+      },
+      {
+        q: "What payment modes do you accept?",
+        a: "Instant UPI via Google Pay, PhonePe, Paytm, and online QR transfer.",
+      },
+    ],
+  },
+  {
+    slug: "sector-27-29-noida",
+    name: "Sector 27 & 29 Noida",
+    title: "Vape Shop in Sector 27 & 29 Noida | 25-35 Min Free Delivery",
+    h1: "Vape Shop in Sector 27 & 29 Noida – Brahmaputra & Atta Market Delivery",
+    metaDescription:
+      "Buy original vapes in Sector 27 & 29 Noida (Brahmaputra Market, Ganga Shopping Complex, Vinayak Hospital). 25-35 min free express delivery & instant UPI.",
+    keywords: [
+      "vape shop in sector 27 noida",
+      "vape shop in sector 29 noida",
+      "brahmaputra market vape shop",
+      "ganga shopping complex vape delivery",
+      "smoke shop near me sector 27 noida",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Brahmaputra Market, Ganga Complex & Sector 27",
+    landmarks: [
+      "Brahmaputra Market Sector 29",
+      "Ganga Shopping Complex Sector 29",
+      "Kailash Hospital Sector 27",
+      "Sector 18 / 27 Link Road",
+      "Arun Vihar Sector 28 & 29",
+    ],
+    intro:
+      "Covering Brahmaputra Market, Ganga Shopping Complex, and all residential blocks across Sectors 27, 28, and 29 in Central Noida. Receive 100% genuine factory-sealed vapes in 25 to 35 minutes with free delivery.",
+    faqs: [
+      {
+        q: "How fast do you deliver near Brahmaputra Market Sector 29 and Sector 27?",
+        a: "Our central Noida riders reach Sector 27 and Sector 29 in 25 to 35 minutes.",
+      },
+      {
+        q: "Is doorstep delivery completely free?",
+        a: "Yes, 100% free express delivery across Sector 27, 28, and 29.",
+      },
+      {
+        q: "How can I verify product originality?",
+        a: "Scratch the security label on arrival and scan the QR code on the official brand website.",
+      },
+    ],
+  },
+  {
+    slug: "sector-12-22-noida",
+    name: "Sector 12 & 22 Noida",
+    title: "Vape Shop in Sector 12 & 22 Noida | 25-35 Min Free Delivery",
+    h1: "Vape Shop in Sector 12 & 22 Noida – Stadium & Metro Hospital Delivery",
+    metaDescription:
+      "Authentic vape shop in Sector 12 & 22 Noida near Noida Stadium & Metro Hospital. 100% original Geek Bar, Elf Bar, IGET delivered in 25-35 mins free with UPI.",
+    keywords: [
+      "vape shop in sector 12 noida",
+      "vape shop in sector 22 noida",
+      "noida stadium vape delivery",
+      "sector 12 noida smoke shop",
+      "buy vape online sector 22 noida",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Noida Stadium, Sector 12, 22 & 56 Belt",
+    landmarks: [
+      "Noida Stadium Sector 21A",
+      "Metro Hospital Sector 12",
+      "Sector 12 Main Market",
+      "Sector 22 Chaura & Residential Blocks",
+      "Sector 55 & 56 Corridor",
+    ],
+    intro:
+      "Fast and discreet doorstep delivery across Sector 12, Sector 22, and the Noida Stadium belt. Order factory-sealed disposable vapes, refillable pod kits, and nic salts with 25 to 35 minute express service.",
+    faqs: [
+      {
+        q: "Do you deliver to residential blocks in Sector 12 and Sector 22 Noida?",
+        a: "Yes, we deliver to all blocks in Sectors 12, 22, and nearby Sector 55/56 within 25 to 35 minutes.",
+      },
+      {
+        q: "Are all vapes original with factory seals?",
+        a: "Yes, every box is sealed with a manufacturer scratch-off QR verification code.",
+      },
+      {
+        q: "What payment options are available?",
+        a: "Instant UPI via Google Pay, PhonePe, Paytm, and QR scan.",
+      },
+    ],
+  },
+  {
+    slug: "sector-41-noida",
+    name: "Sector 41 & 49 Noida",
+    title: "Vape Shop in Sector 41 & 49 Noida | 20-30 Min Free Delivery",
+    h1: "Vape Shop in Sector 41 & 49 Noida – Central Noida Express Delivery",
+    metaDescription:
+      "Order original vapes in Sector 41 & 49 Noida (Aghapur, Barola, Dadri Main Road). 20-30 min free doorstep delivery with scratch QR verification and instant UPI.",
+    keywords: [
+      "vape shop in sector 41 noida",
+      "vape shop in sector 49 noida",
+      "vape delivery sector 41 noida",
+      "sector 49 noida vape shop",
+      "smoke shop near me sector 41 noida",
+    ],
+    deliveryTime: "20-30 Mins",
+    subtext: "Sector 41 Blocks, Sector 49 & Dadri Main Road",
+    landmarks: [
+      "Sector 41 Main Market",
+      "Prayag Hospital Sector 41",
+      "Sector 49 Barola & Central Road",
+      "Noida Golf Course Vicinity",
+      "Sector 40 & 48 Residential Belt",
+    ],
+    intro:
+      "Quick 20 to 30 minute delivery from our Sector 76 hub directly to Sector 41, Sector 49, and adjoining Sector 40/48 residences. Enjoy 100% genuine stock with instant UPI payment.",
+    faqs: [
+      {
+        q: "How fast is vape delivery to Sector 41 and 49 Noida?",
+        a: "Orders reach Sector 41 and Sector 49 within 20 to 30 minutes via the main Sector 49–76 corridor.",
+      },
+      {
+        q: "Is delivery free?",
+        a: "Yes, 100% free express delivery on orders in Sector 41 and 49.",
+      },
+      {
+        q: "How do I place an order?",
+        a: "Add to cart or message us directly on WhatsApp (+91 74191 82564) for instant dispatch.",
+      },
+    ],
+  },
+  {
+    slug: "noida-expressway",
+    name: "Noida Expressway",
+    title: "Vape Delivery on Noida Expressway | 25-40 Min Free Delivery",
+    h1: "Vape Shop on Noida Expressway – All Sectors Free Express Delivery",
+    metaDescription:
+      "Fast vape delivery across Noida-Greater Noida Expressway (Sector 93, 125, 128, 135, 137, 142, 144, 150). 100% authentic vapes in 25-40 mins free via UPI.",
+    keywords: [
+      "vape delivery noida expressway",
+      "vape shop noida expressway",
+      "expressway vape store noida",
+      "buy vape online noida expressway",
+      "smoke shop near me noida expressway",
+    ],
+    deliveryTime: "25-40 Mins",
+    subtext: "Sectors 93, 125, 128, 135, 137, 142, 144 & 150",
+    landmarks: [
+      "Advant Navis Business Park",
+      "Jaypee Greens Wish Town",
+      "Candor TechSpace & Oxygen Park",
+      "Paras Tierea & Gulshan Ikebana",
+      "ATS Pristine & Tata Eureka Park",
+    ],
+    intro:
+      "Our dedicated Noida-Greater Noida Expressway dispatch fleet serves every residential society and corporate IT tower from Sector 93 and 125 through Sector 128, 135, 137, 142, 144, and 150 in 25 to 40 minutes.",
+    faqs: [
+      {
+        q: "Which sectors along Noida Expressway do you cover?",
+        a: "We cover all Expressway sectors including 93, 94, 125, 126, 128, 135, 137, 142, 143, 144, and 150.",
+      },
+      {
+        q: "What is the average delivery time on Noida Expressway?",
+        a: "Expressway riders typically arrive in 25 to 40 minutes depending on your sector exit.",
+      },
+      {
+        q: "Are all products authentic?",
+        a: "Yes, every device is factory-sealed with an official scratch-off QR verification code.",
+      },
+    ],
+  },
+  {
+    slug: "vaishali-vasundhara-ghaziabad",
+    name: "Vaishali & Vasundhara Ghaziabad",
+    title: "Vape Shop in Vaishali & Vasundhara | Express Free Delivery",
+    h1: "Vape Shop in Vaishali & Vasundhara Ghaziabad – Fast NCR Delivery",
+    metaDescription:
+      "Buy 100% original disposable vapes & pod kits in Vaishali, Vasundhara & Kaushambi Ghaziabad. Fast 40-55 min doorstep delivery with scratch QR & instant UPI.",
+    keywords: [
+      "vape shop in vaishali ghaziabad",
+      "vape shop in vasundhara ghaziabad",
+      "vape delivery vaishali",
+      "vape delivery vasundhara",
+      "kaushambi vape shop",
+    ],
+    deliveryTime: "40-55 Mins",
+    subtext: "Vaishali Metro, Vasundhara Sectors & Kaushambi",
+    landmarks: [
+      "Vaishali Metro Station (Blue Line)",
+      "Mahagun Metro Mall Vaishali",
+      "Vasundhara Sectors 1 to 19",
+      "Kaushambi & Pacific Mall",
+      "NH-24 & Sector 62 Link Corridor",
+    ],
+    intro:
+      "Fast cross-border NCR dispatch from Noida Sector 62/76 to Vaishali, Vasundhara, and Kaushambi. Order 100% original Elf Bar, Geek Bar, IGET, and Lost Mary devices in plain, discreet packaging.",
+    faqs: [
+      {
+        q: "How fast is delivery to Vaishali and Vasundhara?",
+        a: "Orders reach Vaishali, Vasundhara, and Kaushambi within 40 to 55 minutes via the Sector 62–NH24 link.",
+      },
+      {
+        q: "How do I pay for Ghaziabad NCR orders?",
+        a: "Instant UPI via Google Pay, PhonePe, Paytm, and QR scan.",
+      },
+      {
+        q: "Can I verify device authenticity?",
+        a: "Yes, scan the official scratch-off QR code on the sealed box before unboxing.",
+      },
+    ],
+  },
 ];
 
 export function getLocationBySlug(slug) {

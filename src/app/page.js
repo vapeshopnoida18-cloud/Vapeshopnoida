@@ -11,6 +11,7 @@ import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 
 import { products } from "@/data/products";
+import { homeFaqs } from "@/data/homeFaqs";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -99,6 +100,18 @@ export default function Home() {
           position: idx + 1,
           url: `${SITE_URL}/products/${p.slug}`,
           name: p.name,
+        })),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: homeFaqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.a,
+          },
         })),
       },
     ],

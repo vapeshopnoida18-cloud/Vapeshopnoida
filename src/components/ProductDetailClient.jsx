@@ -332,7 +332,8 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
       </section>
 
       {/* 3. Four Trust Pillars Strip */}
-      <section className="border-y border-gray-200/80 bg-gray-50/50 site-section">
+      <section aria-label="Store Trust Guarantees" className="border-y border-gray-200/80 bg-gray-50/50 site-section">
+        <h2 className="sr-only">Vape Shop Noida Product Guarantees</h2>
         <div className="max-w-7xl mx-auto px-3 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           <div className="p-3 sm:p-4 rounded-xl bg-white border border-gray-200/80 shadow-xs flex items-center gap-3">
             <div className="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">

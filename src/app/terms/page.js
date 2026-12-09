@@ -71,7 +71,7 @@ export default function TermsPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(termsSchema) }}
@@ -249,7 +249,7 @@ export default function TermsPage() {
         {/* Quick Help Footer CTA */}
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-sm font-bold text-gray-900">Need immediate assistance with an order?</h4>
+            <h2 className="text-sm font-bold text-gray-900">Need immediate assistance with an order?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Contact our Noida customer support desk directly on WhatsApp.</p>
           </div>
           <a
@@ -263,6 +263,6 @@ export default function TermsPage() {
           </a>
         </div>
       </div>
-    </main>
+    </article>
   );
 }

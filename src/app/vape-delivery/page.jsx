@@ -88,7 +88,7 @@ export default function VapeDeliveryHubPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <div className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(hubJsonLd) }}
@@ -176,6 +176,6 @@ export default function VapeDeliveryHubPage() {
           ))}
         </div>
       </div>
-    </main>
+    </div>
   );
 }

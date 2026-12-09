@@ -28,10 +28,13 @@ export default function HomeSeoArticle() {
     { label: "All Noida Delivery Areas", href: "/vape-delivery" },
     { label: "Buy Vape Online Noida", href: "/products" },
     { label: "Disposable Vape Noida", href: "/products?category=disposable" },
+    { label: "Vape Shop Sector 12 & 22 Noida", href: "/vape-delivery/sector-12-22-noida" },
     { label: "Vape Shop Sector 15 Noida", href: "/vape-delivery/sector-15-noida" },
     { label: "Vape Shop Sector 16 Film City", href: "/vape-delivery/sector-16-noida" },
     { label: "Vape Shop Sector 18 Noida", href: "/vape-delivery/sector-18-noida" },
-    { label: "Vape Shop Sector 32 City Centre", href: "/vape-delivery/sector-32-city-centre-noida" },
+    { label: "Vape Shop Sector 27 & 29 Noida", href: "/vape-delivery/sector-27-29-noida" },
+    { label: "Vape Shop Sector 32 & 34 Noida", href: "/vape-delivery/sector-32-city-centre-noida" },
+    { label: "Vape Shop Sector 41 & 49 Noida", href: "/vape-delivery/sector-41-noida" },
     { label: "Vape Shop Sector 44 Botanical Garden", href: "/vape-delivery/sector-44-botanical-garden" },
     { label: "Vape Shop Sector 50 Noida", href: "/vape-delivery/sector-50-noida" },
     { label: "Vape Shop Sector 51 & 52 Noida", href: "/vape-delivery/sector-51-52-noida" },
@@ -41,17 +44,22 @@ export default function HomeSeoArticle() {
     { label: "Vape Shop Sector 75 Noida", href: "/vape-delivery/sector-75-noida" },
     { label: "Vape Shop Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
     { label: "Vape Shop Sector 77 & 78 Noida", href: "/vape-delivery/sector-77-78-noida" },
+    { label: "Vape Shop Sector 93 Noida", href: "/vape-delivery/sector-93-noida" },
     { label: "Vape Shop Sector 104 Noida", href: "/vape-delivery/sector-104-noida" },
     { label: "Vape Shop Sector 110 & 100 Noida", href: "/vape-delivery/sector-110-noida" },
+    { label: "Vape Shop Sector 120, 121 & 122", href: "/vape-delivery/sector-120-121-122-noida" },
     { label: "Vape Shop Sector 125 & 126 Noida", href: "/vape-delivery/sector-125-126-noida" },
     { label: "Vape Shop Sector 128 Noida", href: "/vape-delivery/sector-128-noida" },
     { label: "Vape Shop Sector 135 Noida", href: "/vape-delivery/sector-135-noida" },
     { label: "Vape Shop Sector 137 Noida", href: "/vape-delivery/sector-137-noida" },
     { label: "Vape Shop Sector 142 Noida", href: "/vape-delivery/sector-142-noida" },
+    { label: "Vape Shop Sector 144 Noida", href: "/vape-delivery/sector-144-noida" },
     { label: "Vape Shop Sector 150 Noida", href: "/vape-delivery/sector-150-noida" },
+    { label: "Vape Delivery Noida Expressway", href: "/vape-delivery/noida-expressway" },
     { label: "Vape Shop Greater Noida", href: "/vape-delivery/greater-noida" },
     { label: "Vape Shop Noida Extension", href: "/vape-delivery/noida-extension" },
     { label: "Vape Shop Indirapuram", href: "/vape-delivery/indirapuram-ghaziabad" },
+    { label: "Vape Shop Vaishali & Vasundhara", href: "/vape-delivery/vaishali-vasundhara-ghaziabad" },
     { label: "Vape Shop Ghaziabad", href: "/vape-delivery/ghaziabad" },
     { label: "Vape Delivery Delhi NCR", href: "/vape-delivery/delhi-ncr" },
     { label: "Vape Shop Gurugram", href: "/vape-delivery/gurugram" },
@@ -144,8 +152,57 @@ export default function HomeSeoArticle() {
             Vape Shop in Noida focuses on delivering genuine electronic vape devices and authentic e-liquid formulations for adult consumers seeking an elevated experience. From ergonomic beginner-friendly disposables to high-performance refillable pod mods, our inventory meets the rigorous quality benchmarks demanded by seasoned vape users.
           </p>
           <p>
-            Our flagship fulfillment center operates from <strong className="text-gray-950 font-semibold">Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida</strong>. This central location empowers our dedicated rider team to reach any residential apartment, gated society, or corporate park within 30 to 45 minutes completely free of charge.
+            Our flagship fulfillment center operates from <strong className="text-gray-950 font-semibold">Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida</strong>. This central location empowers our dedicated rider team to reach any residential apartment, gated society, or corporate park within 15 to 45 minutes completely free of charge.
           </p>
+
+          {/* Semantic HTML Noida Delivery Time Table */}
+          <div className="overflow-x-auto pt-3">
+            <table className="w-full text-left border-collapse rounded-xl overflow-hidden border border-gray-200 text-xs sm:text-sm">
+              <caption className="sr-only">
+                Vape Shop Noida Sector-Wise Express Delivery Coverage and Timing
+              </caption>
+              <thead className="bg-gray-50 text-gray-900 font-bold">
+                <tr>
+                  <th scope="col" className="px-4 py-3 border-b border-gray-200">Noida / NCR Zone</th>
+                  <th scope="col" className="px-4 py-3 border-b border-gray-200">Key Sectors &amp; Landmarks</th>
+                  <th scope="col" className="px-4 py-3 border-b border-gray-200">Express Delivery Time</th>
+                  <th scope="col" className="px-4 py-3 border-b border-gray-200">Dispatch Page</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 bg-white">
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">Central Hub (Sector 76 Belt)</td>
+                  <td className="px-4 py-3 text-gray-600">Sector 74, 75, 76, 77, 78, Silicon City</td>
+                  <td className="px-4 py-3 font-bold text-emerald-700">15–20 Mins</td>
+                  <td className="px-4 py-3"><Link href="/vape-delivery/sector-76-noida" className="text-[#325f98] font-semibold hover:underline">Sector 76 Hub</Link></td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">Commercial &amp; Central Noida</td>
+                  <td className="px-4 py-3 text-gray-600">Sector 18 (Atta Market), 27, 29, 32, 41, 50, 52</td>
+                  <td className="px-4 py-3 font-bold text-emerald-700">25–35 Mins</td>
+                  <td className="px-4 py-3"><Link href="/vape-delivery/sector-18-noida" className="text-[#325f98] font-semibold hover:underline">Sector 18 Delivery</Link></td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">IT &amp; Corporate Corridor</td>
+                  <td className="px-4 py-3 text-gray-600">Sector 15, 16 (Film City), 62, 63, 120, 121, 122</td>
+                  <td className="px-4 py-3 font-bold text-emerald-700">25–40 Mins</td>
+                  <td className="px-4 py-3"><Link href="/vape-delivery/sector-62-noida" className="text-[#325f98] font-semibold hover:underline">Sector 62 Delivery</Link></td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">Noida-Greater Noida Expressway</td>
+                  <td className="px-4 py-3 text-gray-600">Sector 93, 100, 104, 125, 128, 135, 137, 142, 144, 150</td>
+                  <td className="px-4 py-3 font-bold text-emerald-700">25–45 Mins</td>
+                  <td className="px-4 py-3"><Link href="/vape-delivery/sector-137-noida" className="text-[#325f98] font-semibold hover:underline">Expressway Delivery</Link></td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">Greater Noida &amp; NCR</td>
+                  <td className="px-4 py-3 text-gray-600">Gaur City, Pari Chowk, Knowledge Park, Indirapuram, Vaishali</td>
+                  <td className="px-4 py-3 font-bold text-emerald-700">35–55 Mins</td>
+                  <td className="px-4 py-3"><Link href="/vape-delivery/greater-noida" className="text-[#325f98] font-semibold hover:underline">Greater Noida &amp; NCR</Link></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         {/* Section 5: High-Intent Internal Link Cloud (Similar to Competitor's Footer Tags) */}

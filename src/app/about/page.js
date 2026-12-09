@@ -152,7 +152,7 @@ export default function AboutPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <div className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
@@ -192,7 +192,8 @@ export default function AboutPage() {
         {/* ========================================================= */}
         {/* 2. FOUR KEY PILLARS / STATS (Clean White Cards) */}
         {/* ========================================================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <section aria-label="Key Store Metrics" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <h2 className="sr-only">Key Store Metrics</h2>
           {stats.map((stat, idx) => {
             const IconComp = stat.icon;
             return (
@@ -217,7 +218,7 @@ export default function AboutPage() {
               </div>
             );
           })}
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* 3. OUR STORY & AUTHENTICITY PROMISE (Large 2-Column Card) */}
@@ -381,6 +382,6 @@ export default function AboutPage() {
         </div>
 
       </div>
-    </main>
+    </div>
   );
 }

@@ -106,7 +106,8 @@ export default function ContactClient() {
         {/* ========================================================= */}
         {/* 2. THREE CONTACT CHANNELS (Modern Cards with Clear CTAs) */}
         {/* ========================================================= */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+        <section aria-label="Direct Contact Channels" className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <h2 className="sr-only">Direct Contact Channels</h2>
           {/* Card 1: WhatsApp Priority Desk */}
           <div className="bg-white rounded-3xl border border-gray-200/80 hover:border-emerald-500/60 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-xl transition-all duration-200 p-6 flex flex-col justify-between">
             <div>
@@ -214,7 +215,7 @@ export default function ContactClient() {
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* 3. STORE LOCATION DETAILS + LIVE GOOGLE MAP (BIG WHITE CARD) */}
@@ -336,7 +337,7 @@ export default function ContactClient() {
                       {sec.time}
                     </span>
                   </div>
-                  <h4 className="text-xs sm:text-sm font-bold text-gray-900 mb-0.5">{sec.name}</h4>
+                  <h3 className="text-xs sm:text-sm font-bold text-gray-900 mb-0.5">{sec.name}</h3>
                   <p className="text-[11px] text-gray-500">{sec.subtext} • Free Delivery & Instant UPI</p>
                 </div>
 
@@ -363,9 +364,9 @@ export default function ContactClient() {
             <span className="text-[11px] sm:text-xs font-bold text-[#325f98] uppercase tracking-widest block mb-1">
               STORE &amp; DELIVERY FAQS
             </span>
-            <h3 className="text-xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
+            <h2 className="text-xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
               Frequently Asked Questions
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-gray-500 mt-2">
               Common questions regarding store timings, delivery speeds, and payments in Noida.
             </p>
@@ -409,9 +410,9 @@ export default function ContactClient() {
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 sm:p-8">
           <div className="flex items-center gap-2 mb-3">
             <span className="w-2 h-2 rounded-full bg-[#325f98]" />
-            <h4 className="text-[11px] font-bold text-gray-500 uppercase tracking-wider">
+            <h2 className="text-[11px] font-bold text-gray-500 uppercase tracking-wider">
               Trending Google Searches in Noida &amp; NCR:
-            </h4>
+            </h2>
           </div>
           <div className="flex flex-wrap gap-2">
             {topKeywords.map((kw, idx) => (

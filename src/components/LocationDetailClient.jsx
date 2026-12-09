@@ -112,7 +112,8 @@ export default function LocationDetailClient({ location }) {
       </section>
 
       {/* 3. Value Props Strip */}
-      <section className="site-section site-container">
+      <section aria-label="Delivery Value Highlights" className="site-section site-container">
+        <h2 className="sr-only">Delivery Highlights in {location.name}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="p-4 sm:p-5 rounded-2xl bg-gray-50 border border-gray-200/80 flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-xl bg-blue-100/60 text-[#325f98] flex items-center justify-center shrink-0">

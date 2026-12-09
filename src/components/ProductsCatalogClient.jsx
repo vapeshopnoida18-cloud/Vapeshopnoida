@@ -511,9 +511,9 @@ export default function ProductsCatalogClient() {
             <div className="w-14 h-14 rounded-2xl bg-gray-200/60 text-gray-500 flex items-center justify-center mx-auto mb-3">
               <FiSearch className="w-7 h-7" />
             </div>
-            <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-1">
+            <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-1">
               No products found for &quot;{searchQuery || selectedBrand}&quot;
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-gray-500 max-w-md mx-auto mb-5 leading-relaxed">
               We may still have this vape model or an alternative flavor available in our Sector 76 dispatch hub.
             </p>
@@ -544,9 +544,9 @@ export default function ProductsCatalogClient() {
                 <span className="text-[11px] font-bold text-[#325f98] uppercase tracking-wider block">
                   RECOMMENDED NOIDA BESTSELLERS
                 </span>
-                <h4 className="text-sm sm:text-base font-extrabold text-gray-900">
+                <h3 className="text-sm sm:text-base font-extrabold text-gray-900">
                   Popular Vapes In Stock for Express Delivery
-                </h4>
+                </h3>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
                 {products.slice(0, 4).map((product) => renderProductCard(product))}

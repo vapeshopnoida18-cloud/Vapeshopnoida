@@ -109,12 +109,12 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc]">
+    <div className="min-h-screen bg-[#f8fafc]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
       />
       <ContactClient />
-    </main>
+    </div>
   );
 }

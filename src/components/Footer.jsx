@@ -35,26 +35,57 @@ export default function Footer() {
     { name: "FAQs", href: "/#faq-section" },
   ];
 
+  // Express Vape Delivery Locations in Noida & NCR (All link to canonical /vape-delivery/[slug] pages)
+  const expressLocations = [
+    { name: "Sector 18", slug: "sector-18-noida" },
+    { name: "Sector 62", slug: "sector-62-noida" },
+    { name: "Sector 50", slug: "sector-50-noida" },
+    { name: "Sector 137", slug: "sector-137-noida" },
+    { name: "Sector 76", slug: "sector-76-noida" },
+    { name: "Sector 63", slug: "sector-63-noida" },
+    { name: "Sector 15", slug: "sector-15-noida" },
+    { name: "Sector 44", slug: "sector-44-botanical-garden" },
+    { name: "Sector 93", slug: "sector-93-noida" },
+    { name: "Sector 128", slug: "sector-128-noida" },
+    { name: "Sector 144", slug: "sector-144-noida" },
+    { name: "Noida Extension", slug: "noida-extension" },
+    { name: "Greater Noida", slug: "greater-noida" },
+    { name: "Noida Expressway", slug: "noida-expressway" },
+    { name: "Sector 104", slug: "sector-104-noida" },
+    { name: "Sector 100", slug: "sector-110-noida" },
+    { name: "Sector 78", slug: "sector-77-78-noida" },
+    { name: "Sector 52", slug: "sector-51-52-noida" },
+    { name: "Sector 34", slug: "sector-32-city-centre-noida" },
+    { name: "Sector 29", slug: "sector-27-29-noida" },
+    { name: "Sector 12", slug: "sector-12-22-noida" },
+    { name: "Sector 16", slug: "sector-16-noida" },
+    { name: "Sector 27", slug: "sector-27-29-noida" },
+    { name: "Sector 41", slug: "sector-41-noida" },
+    { name: "Sector 75", slug: "sector-75-noida" },
+    { name: "Sector 120", slug: "sector-120-121-122-noida" },
+    { name: "Sector 121", slug: "sector-120-121-122-noida" },
+    { name: "Sector 122", slug: "sector-120-121-122-noida" },
+    { name: "Sector 125", slug: "sector-125-126-noida" },
+    { name: "Sector 135", slug: "sector-135-noida" },
+    { name: "Sector 142", slug: "sector-142-noida" },
+    { name: "Sector 150", slug: "sector-150-noida" },
+    { name: "Indirapuram", slug: "indirapuram-ghaziabad" },
+    { name: "Vaishali", slug: "vaishali-vasundhara-ghaziabad" },
+    { name: "Vasundhara", slug: "vaishali-vasundhara-ghaziabad" },
+    { name: "Greater Noida West", slug: "noida-extension" },
+    { name: "Pari Chowk", slug: "greater-noida" },
+    { name: "Beta 1", slug: "greater-noida" },
+    { name: "Alpha 1", slug: "greater-noida" },
+    { name: "Knowledge Park", slug: "greater-noida" },
+  ];
+
   // Natural Google High-Intent Search Queries & Landing Pages
   const topGoogleKeywords = [
+    { title: "Vape Shop Noida", href: "/" },
     { title: "Vape Shop in Noida", href: "/products" },
-    { title: "Sector 76 Delivery", href: "/vape-delivery/sector-76-noida" },
-    { title: "Sector 18 Atta Market", href: "/vape-delivery/sector-18-noida" },
-    { title: "Sector 62 Electronic City", href: "/vape-delivery/sector-62-noida" },
-    { title: "Sector 50 Central Hub", href: "/vape-delivery/sector-50-noida" },
-    { title: "Sector 75 & 78 Capetown", href: "/vape-delivery/sector-75-noida" },
-    { title: "Sector 104 High Street", href: "/vape-delivery/sector-104-noida" },
-    { title: "Sector 128 Wish Town", href: "/vape-delivery/sector-128-noida" },
-    { title: "Sector 137 Expressway", href: "/vape-delivery/sector-137-noida" },
-    { title: "Sector 142 Advant", href: "/vape-delivery/sector-142-noida" },
-    { title: "Greater Noida & Pari Chowk", href: "/vape-delivery/greater-noida" },
-    { title: "Noida Extension (Gaur City)", href: "/vape-delivery/noida-extension" },
-    { title: "Indirapuram & Ghaziabad", href: "/vape-delivery/ghaziabad" },
-    { title: "Delhi NCR Doorstep Delivery", href: "/vape-delivery/delhi-ncr" },
-    { title: "Gurugram Same-Day Delivery", href: "/vape-delivery/gurugram" },
-    { title: "Smoke Shop Near Me", href: "/products" },
-    { title: "Buy Vape Online", href: "/products" },
-    { title: "Express Vape Delivery", href: "/products" },
+    { title: "All Noida Delivery Areas", href: "/vape-delivery" },
+    { title: "Smoke Shop Near Me Noida", href: "/products" },
+    { title: "Buy Vape Online Noida", href: "/products" },
     { title: "Geek Bar Burj 80000", href: "/products/geek-bar-burj-80000-disposable-vape" },
     { title: "Lost Mary Mega 70000", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
     { title: "Yuoto Digi 15000", href: "/products/yuoto-digi-15000-disposable-vape" },
@@ -63,9 +94,10 @@ export default function Footer() {
     { title: "Vaporesso XROS 5 Kit", href: "/products/vaporesso-xros-5-pod-kit" },
     { title: "Uwell Caliburn A2 Pod", href: "/products/uwell-caliburn-a2-pod-system" },
     { title: "IGET Move 50000 Puffs", href: "/products/iget-move-b50000-disposable-vape" },
+    { title: "IQOS ILUMA i Prime", href: "/products/iqos-iluma-i-prime-heated-tobacco-kit" },
     { title: "Nasty Juice Nic Salt 30ml", href: "/products/nasty-juice-nic-salt-series-30ml" },
     { title: "Crown Bar 40K MegaMax", href: "/products/crown-bar-40k-megamax-disposable-vape" },
-    { title: "30-45 Min Free Delivery", href: "/products" },
+    { title: "30-45 Min Free Delivery", href: "/vape-delivery" },
     { title: "Instant UPI Doorstep Payment", href: "/contact" },
   ];
 
@@ -82,7 +114,8 @@ export default function Footer() {
         {/* ========================================================= */}
         {/* TOP FLOATING CARD: 4 Highlights */}
         {/* ========================================================= */}
-        <div className="bg-[#0b1329]/90 border border-blue-900/40 rounded-2xl p-5 sm:p-6 mb-12 shadow-2xl backdrop-blur-md">
+        <section aria-label="Store Service Highlights" className="bg-[#0b1329]/90 border border-blue-900/40 rounded-2xl p-5 sm:p-6 mb-12 shadow-2xl backdrop-blur-md">
+          <h2 className="sr-only">Vape Shop Noida Service Highlights</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
             {/* Item 1 */}
             <div className="flex items-center gap-3.5">
@@ -90,9 +123,9 @@ export default function Footer() {
                 <FiTruck className="w-5 h-5 text-blue-400" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white leading-snug">
+                <h3 className="text-sm font-semibold text-white leading-snug">
                   Noida &amp; Delhi NCR Focus
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">
                   Information &amp; resources for Noida, Greater Noida &amp; Delhi NCR
                 </p>
@@ -105,9 +138,9 @@ export default function Footer() {
                 <FiShield className="w-5 h-5 text-blue-400" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white leading-snug">
+                <h3 className="text-sm font-semibold text-white leading-snug">
                   Verified Information
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">
                   Trusted &amp; up-to-date vaping regulations
                 </p>
@@ -120,9 +153,9 @@ export default function Footer() {
                 <FiBookOpen className="w-5 h-5 text-blue-400" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white leading-snug">
+                <h3 className="text-sm font-semibold text-white leading-snug">
                   Laws &amp; Safety Guide
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">
                   Know India&apos;s e-cigarette rules and health guidance
                 </p>
@@ -135,16 +168,16 @@ export default function Footer() {
                 <FiHeadphones className="w-5 h-5 text-blue-400" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white leading-snug">
+                <h3 className="text-sm font-semibold text-white leading-snug">
                   Query Support
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">
                   Get answers to your vaping-related questions
                 </p>
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* MAIN 4-COLUMN FOOTER BODY */}
@@ -191,9 +224,9 @@ export default function Footer() {
           {/* Column 2: PRODUCT GUIDES */}
           <div className="lg:col-span-2 space-y-3">
             <div className="relative inline-block pb-1">
-              <h3 className="text-xs font-bold text-white uppercase tracking-wider">
+              <h2 className="text-xs font-bold text-white uppercase tracking-wider">
                 Product Guides
-              </h3>
+              </h2>
               <div className="w-8 h-0.5 bg-blue-500 mt-1 rounded-full" />
             </div>
             <ul className="space-y-2.5 text-xs text-gray-400">
@@ -216,9 +249,9 @@ export default function Footer() {
           {/* Column 3: INFORMATION */}
           <div className="lg:col-span-3 space-y-3">
             <div className="relative inline-block pb-1">
-              <h3 className="text-xs font-bold text-white uppercase tracking-wider">
+              <h2 className="text-xs font-bold text-white uppercase tracking-wider">
                 Information
-              </h3>
+              </h2>
               <div className="w-8 h-0.5 bg-blue-500 mt-1 rounded-full" />
             </div>
             <ul className="space-y-2.5 text-xs text-gray-400">
@@ -241,9 +274,9 @@ export default function Footer() {
           {/* Column 4: GET IN TOUCH */}
           <div className="lg:col-span-3 space-y-3">
             <div className="relative inline-block pb-1">
-              <h3 className="text-xs font-bold text-white uppercase tracking-wider">
+              <h2 className="text-xs font-bold text-white uppercase tracking-wider">
                 Get In Touch
-              </h3>
+              </h2>
               <div className="w-8 h-0.5 bg-blue-500 mt-1 rounded-full" />
             </div>
 
@@ -295,14 +328,41 @@ export default function Footer() {
         </div>
 
         {/* ========================================================= */}
-        {/* POPULAR LOCAL SEARCHES & SECTOR HUBS */}
+        {/* EXPRESS VAPE DELIVERY LOCATIONS IN NOIDA & NCR            */}
         {/* ========================================================= */}
-        <div className="border-t border-slate-800/80 pt-6 pb-6">
+        <section
+          aria-label="Express Vape Delivery Locations in Noida and NCR"
+          className="border-t border-slate-800/80 pt-6 pb-6"
+        >
+          <h2 className="text-xs sm:text-[13px] font-bold text-white uppercase tracking-wider mb-3.5">
+            EXPRESS VAPE DELIVERY LOCATIONS IN NOIDA &amp; NCR
+          </h2>
+          <div className="flex flex-wrap gap-2">
+            {expressLocations.map((loc, idx) => (
+              <Link
+                key={`${loc.name}-${idx}`}
+                href={`/vape-delivery/${loc.slug}`}
+                title={`Vape Shop in ${loc.name} Noida`}
+                className="text-xs bg-[#0f172a] hover:bg-[#1e293b] border border-slate-700/80 hover:border-blue-400/60 text-gray-200 hover:text-white px-3 py-1.5 rounded-lg transition-all duration-150 font-medium"
+              >
+                {loc.name}
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* ========================================================= */}
+        {/* POPULAR NOIDA SEARCHES & TOP DEVICES                      */}
+        {/* ========================================================= */}
+        <section
+          aria-label="Popular Local Searches and Vape Products"
+          className="border-t border-slate-800/80 pt-5 pb-6"
+        >
           <div className="flex items-center gap-2 mb-3">
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-            <h4 className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">
-              Popular Local Searches &amp; Sector Hubs:
-            </h4>
+            <h2 className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">
+              Popular Local Searches &amp; Top Devices in Noida:
+            </h2>
           </div>
           <div className="flex flex-wrap gap-2">
             {topGoogleKeywords.map((kw, idx) => (
@@ -315,7 +375,7 @@ export default function Footer() {
               </Link>
             ))}
           </div>
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* BOTTOM COPYRIGHT & POLICY BAR */}
