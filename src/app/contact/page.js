@@ -1,4 +1,5 @@
 import ContactClient from "./ContactClient";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Contact Us | Vape Shop Noida - Sector 76 Store & Helpline",
@@ -16,13 +17,13 @@ export const metadata = {
     "vape delivery ncr contact",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/contact",
+    canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
     title: "Contact Us | Vape Shop in Noida Sector 76 - Express Delivery & Store Support",
     description:
       "Get in touch with Vape Shop in Noida at Sector 76, Amarpali Silicon City. Express 30-45 min vape delivery across all Noida sectors. WhatsApp: +91 74191 82564.",
-    url: "https://vapeshopinnoida.com/contact",
+    url: `${SITE_URL}/contact`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -41,11 +42,11 @@ export default function ContactPage() {
     "@graph": [
       {
         "@type": "ContactPage",
-        "@id": "https://vapeshopinnoida.com/contact#webpage",
-        url: "https://vapeshopinnoida.com/contact",
+        "@id": `${SITE_URL}/contact#webpage`,
+        url: `${SITE_URL}/contact`,
         name: "Contact Vape Shop Noida",
         mainEntity: {
-          "@id": "https://vapeshopinnoida.com/#store",
+          "@id": `${SITE_URL}/#store`,
         },
         description:
           "Official contact page and retail hub of Vape Shop Noida in Sector 76 Amarpali Silicon City.",
@@ -56,20 +57,20 @@ export default function ContactPage() {
               "@type": "ListItem",
               position: 1,
               name: "Home",
-              item: "https://vapeshopinnoida.com",
+              item: SITE_URL,
             },
             {
               "@type": "ListItem",
               position: 2,
               name: "Contact Us",
-              item: "https://vapeshopinnoida.com/contact",
+              item: `${SITE_URL}/contact`,
             },
           ],
         },
       },
       {
         "@type": "FAQPage",
-        "@id": "https://vapeshopinnoida.com/contact#faq",
+        "@id": `${SITE_URL}/contact#faq`,
         mainEntity: [
           {
             "@type": "Question",

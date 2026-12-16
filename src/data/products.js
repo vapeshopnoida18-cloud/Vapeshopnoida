@@ -1,3 +1,5 @@
+import { SITE_URL } from "@/data/siteConfig";
+
 export const WHATSAPP_NUMBER = "917419182564";
 
 export const products = [
@@ -1925,7 +1927,7 @@ export const products = [
     inStock: true,
     image: "/products/elfliq-ice-king-nic-salts-iced-mint-noida.webp",
     alt: "Elfliq Ice King Nic Salts Iced Mint Noida - 100% Authentic Express Delivery",
-    category: "eliquid",
+    category: "eliquids",
     puffs: "30ml Nic Salt",
     coil: "Optimized for MTL Pods",
     shape: "Chubby Gorilla Bottle",
@@ -3563,5 +3565,5 @@ export function getProductUrl(slug) {
   if (typeof window !== "undefined" && window.location?.origin) {
     return `${window.location.origin}/products/${slug}`;
   }
-  return `https://vapeshopinnoida.com/products/${slug}`;
+  return `${SITE_URL}/products/${slug}`;
 }

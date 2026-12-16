@@ -10,6 +10,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Disclaimer & Legal Notice | Vape Shop Noida - Statutory Health Warning",
@@ -20,13 +21,13 @@ export const metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/disclaimer",
+    canonical: `${SITE_URL}/disclaimer`,
   },
   openGraph: {
     title: "Disclaimer & Legal Notice | Vape Shop in Noida",
     description:
       "Statutory health warning and legal notice regarding nicotine products and electronic cigarettes at Vape Shop in Noida.",
-    url: "https://vapeshopinnoida.com/disclaimer",
+    url: `${SITE_URL}/disclaimer`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -46,7 +47,7 @@ export default function DisclaimerPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Disclaimer & Legal Notice - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/disclaimer",
+    url: `${SITE_URL}/disclaimer`,
     description:
       "Official statutory disclaimer, health notice, and regulatory information for Vape Shop Noida.",
     breadcrumb: {
@@ -56,13 +57,13 @@ export default function DisclaimerPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Disclaimer",
-          item: "https://vapeshopinnoida.com/disclaimer",
+          item: `${SITE_URL}/disclaimer`,
         },
       ],
     },

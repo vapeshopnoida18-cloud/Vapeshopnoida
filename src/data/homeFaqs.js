@@ -1,15 +1,15 @@
 export const homeFaqs = [
   {
     q: "Where to get vapes in Noida?",
-    a: "You can order 100% original disposable vapes, pod systems, IQOS kits, and nic salts from Vape Shop Noida (vapeshopinnoida.com), operating from Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida. We offer 30-45 minute free express doorstep delivery across Sector 18, 50, 62, 63, 74, 75, 76, 78, 93, 104, 120, 128, 137, 142, 150, Greater Noida, and NCR.",
+    a: "You can order 100% original disposable vapes, pod systems, IQOS kits, and nic salts from Vape Shop Noida (www.vapeshopinnoida.com), operating from Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida. We offer 30-45 minute free express doorstep delivery across Sector 18, 50, 62, 63, 74, 75, 76, 78, 93, 104, 120, 128, 137, 142, 150, Greater Noida, and NCR.",
   },
   {
     q: "Which is the best vape shop in Noida?",
-    a: "Vape Shop Noida (vapeshopinnoida.com) is trusted by 5,000+ adult buyers across Gautam Buddha Nagar. Operating from Sector 76 Amarpali Silicon City, we provide 100% authentic factory-sealed products with verifiable anti-counterfeit scratch-off QR codes, instant doorstep UPI payment, and 30-45 minute free delivery.",
+    a: "Vape Shop Noida (www.vapeshopinnoida.com) is trusted by 5,000+ adult buyers across Gautam Buddha Nagar. Operating from Sector 76 Amarpali Silicon City, we provide 100% authentic factory-sealed products with verifiable anti-counterfeit scratch-off QR codes, instant doorstep UPI payment, and 30-45 minute free delivery.",
   },
   {
     q: "Where can I buy disposable vape online in Noida?",
-    a: "You can browse and order authentic disposable vapes online directly on Vape Shop Noida (vapeshopinnoida.com). We stock original Elf Bar, Geek Bar, Lost Mary, IGET, and Yuoto devices with 30-45 minutes free express doorstep delivery across all sectors of Noida and Delhi NCR.",
+    a: "You can browse and order authentic disposable vapes online directly on Vape Shop Noida (www.vapeshopinnoida.com). We stock original Elf Bar, Geek Bar, Lost Mary, IGET, and Yuoto devices with 30-45 minutes free express doorstep delivery across all sectors of Noida and Delhi NCR.",
   },
   {
     q: "Is vape illegal in Uttar Pradesh?",

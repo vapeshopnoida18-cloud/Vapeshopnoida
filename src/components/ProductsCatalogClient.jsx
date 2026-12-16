@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useEffect, useRef } from "react";
+import { useState, useMemo, useEffect, useRef, useCallback, Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -36,38 +36,41 @@ const sortOptions = [
   { id: "rating", label: "Highest Rated" },
 ];
 
-export default function ProductsCatalogClient() {
-  const { addToCart } = useCart();
-  const { toggleWishlist, isInWishlist } = useWishlist();
+function normalizeCategoryParam(cat) {
+  if (cat === "disposable") return "disposable";
+  if (cat === "pods" || cat === "coils") return "pods";
+  if (cat === "eliquids" || cat === "eliquid" || cat === "nic-salts") return "eliquids";
+  return "all";
+}
+
+function CatalogQuerySync({ onSync }) {
   const searchParams = useSearchParams();
   const urlSearch = searchParams?.get("search") || "";
   const urlCategory = (searchParams?.get("category") || "").toLowerCase();
-  const normalizeCategoryParam = (cat) => {
-    if (cat === "disposable") return "disposable";
-    if (cat === "pods" || cat === "coils") return "pods";
-    if (cat === "eliquids" || cat === "eliquid" || cat === "nic-salts") return "eliquids";
-    return "all";
-  };
-  const [selectedCategory, setSelectedCategory] = useState(
-    normalizeCategoryParam(urlCategory)
-  );
+
+  useEffect(() => {
+    onSync(urlSearch, normalizeCategoryParam(urlCategory));
+  }, [urlSearch, urlCategory, onSync]);
+
+  return null;
+}
+
+export default function ProductsCatalogClient() {
+  const { addToCart } = useCart();
+  const { toggleWishlist, isInWishlist } = useWishlist();
+  const [selectedCategory, setSelectedCategory] = useState("all");
   const [selectedBrand, setSelectedBrand] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
   const [isSortOpen, setIsSortOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState(urlSearch);
+  const [searchQuery, setSearchQuery] = useState("");
   const [quantities, setQuantities] = useState({});
 
   const sortDropdownRef = useRef(null);
 
-  useEffect(() => {
-    if (urlSearch !== undefined) {
-      setSearchQuery(urlSearch);
-    }
-  }, [urlSearch]);
-
-  useEffect(() => {
-    setSelectedCategory(normalizeCategoryParam(urlCategory));
-  }, [urlCategory]);
+  const handleQuerySync = useCallback((nextSearch, nextCategory) => {
+    setSearchQuery(nextSearch);
+    setSelectedCategory(nextCategory);
+  }, []);
 
   // Handle click outside to close custom sort dropdown
   useEffect(() => {
@@ -254,6 +257,9 @@ export default function ProductsCatalogClient() {
 
   return (
     <div className="bg-white min-h-screen text-gray-900 pb-12">
+      <Suspense fallback={null}>
+        <CatalogQuerySync onSync={handleQuerySync} />
+      </Suspense>
       {/* ========================================================= */}
       {/* 1. TOP HEADER (Standard Global Typography & Responsive Fit) */}
       {/* ========================================================= */}

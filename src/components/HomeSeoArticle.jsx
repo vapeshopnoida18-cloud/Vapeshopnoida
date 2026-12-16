@@ -23,46 +23,44 @@ export default function HomeSeoArticle() {
 
   const sectorKeywords = [
     { label: "Vape Shop Noida", href: "/" },
-    { label: "Vape Shop in Noida", href: "/" },
-    { label: "Best Vape Shop in Noida", href: "/products" },
+    { label: "All Disposable Vapes & Pod Kits", href: "/products" },
     { label: "All Noida Delivery Areas", href: "/vape-delivery" },
-    { label: "Buy Vape Online Noida", href: "/products" },
-    { label: "Disposable Vape Noida", href: "/products?category=disposable" },
-    { label: "Vape Shop Sector 12 & 22 Noida", href: "/vape-delivery/sector-12-22-noida" },
-    { label: "Vape Shop Sector 15 Noida", href: "/vape-delivery/sector-15-noida" },
-    { label: "Vape Shop Sector 16 Film City", href: "/vape-delivery/sector-16-noida" },
-    { label: "Vape Shop Sector 18 Noida", href: "/vape-delivery/sector-18-noida" },
-    { label: "Vape Shop Sector 27 & 29 Noida", href: "/vape-delivery/sector-27-29-noida" },
-    { label: "Vape Shop Sector 32 & 34 Noida", href: "/vape-delivery/sector-32-city-centre-noida" },
-    { label: "Vape Shop Sector 41 & 49 Noida", href: "/vape-delivery/sector-41-noida" },
-    { label: "Vape Shop Sector 44 Botanical Garden", href: "/vape-delivery/sector-44-botanical-garden" },
-    { label: "Vape Shop Sector 50 Noida", href: "/vape-delivery/sector-50-noida" },
-    { label: "Vape Shop Sector 51 & 52 Noida", href: "/vape-delivery/sector-51-52-noida" },
-    { label: "Vape Shop Sector 62 Noida", href: "/vape-delivery/sector-62-noida" },
-    { label: "Vape Shop Sector 63 Noida", href: "/vape-delivery/sector-63-noida" },
-    { label: "Vape Shop Sector 74 Noida", href: "/vape-delivery/sector-74-noida" },
-    { label: "Vape Shop Sector 75 Noida", href: "/vape-delivery/sector-75-noida" },
-    { label: "Vape Shop Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
-    { label: "Vape Shop Sector 77 & 78 Noida", href: "/vape-delivery/sector-77-78-noida" },
-    { label: "Vape Shop Sector 93 Noida", href: "/vape-delivery/sector-93-noida" },
-    { label: "Vape Shop Sector 104 Noida", href: "/vape-delivery/sector-104-noida" },
-    { label: "Vape Shop Sector 110 & 100 Noida", href: "/vape-delivery/sector-110-noida" },
-    { label: "Vape Shop Sector 120, 121 & 122", href: "/vape-delivery/sector-120-121-122-noida" },
-    { label: "Vape Shop Sector 125 & 126 Noida", href: "/vape-delivery/sector-125-126-noida" },
-    { label: "Vape Shop Sector 128 Noida", href: "/vape-delivery/sector-128-noida" },
-    { label: "Vape Shop Sector 135 Noida", href: "/vape-delivery/sector-135-noida" },
-    { label: "Vape Shop Sector 137 Noida", href: "/vape-delivery/sector-137-noida" },
-    { label: "Vape Shop Sector 142 Noida", href: "/vape-delivery/sector-142-noida" },
-    { label: "Vape Shop Sector 144 Noida", href: "/vape-delivery/sector-144-noida" },
-    { label: "Vape Shop Sector 150 Noida", href: "/vape-delivery/sector-150-noida" },
-    { label: "Vape Delivery Noida Expressway", href: "/vape-delivery/noida-expressway" },
-    { label: "Vape Shop Greater Noida", href: "/vape-delivery/greater-noida" },
-    { label: "Vape Shop Noida Extension", href: "/vape-delivery/noida-extension" },
-    { label: "Vape Shop Indirapuram", href: "/vape-delivery/indirapuram-ghaziabad" },
-    { label: "Vape Shop Vaishali & Vasundhara", href: "/vape-delivery/vaishali-vasundhara-ghaziabad" },
-    { label: "Vape Shop Ghaziabad", href: "/vape-delivery/ghaziabad" },
-    { label: "Vape Delivery Delhi NCR", href: "/vape-delivery/delhi-ncr" },
-    { label: "Vape Shop Gurugram", href: "/vape-delivery/gurugram" },
+    { label: "Disposable Vapes Noida", href: "/products?category=disposable" },
+    { label: "Sector 12 & 22 Noida", href: "/vape-delivery/sector-12-22-noida" },
+    { label: "Sector 15 Noida", href: "/vape-delivery/sector-15-noida" },
+    { label: "Sector 16 Film City", href: "/vape-delivery/sector-16-noida" },
+    { label: "Sector 18 Noida", href: "/vape-delivery/sector-18-noida" },
+    { label: "Sector 27 & 29 Noida", href: "/vape-delivery/sector-27-29-noida" },
+    { label: "Sector 32 & 34 Noida", href: "/vape-delivery/sector-32-city-centre-noida" },
+    { label: "Sector 41 & 49 Noida", href: "/vape-delivery/sector-41-noida" },
+    { label: "Sector 44 Botanical Garden", href: "/vape-delivery/sector-44-botanical-garden" },
+    { label: "Sector 50 Noida", href: "/vape-delivery/sector-50-noida" },
+    { label: "Sector 51 & 52 Noida", href: "/vape-delivery/sector-51-52-noida" },
+    { label: "Sector 62 Noida", href: "/vape-delivery/sector-62-noida" },
+    { label: "Sector 63 Noida", href: "/vape-delivery/sector-63-noida" },
+    { label: "Sector 74 Noida", href: "/vape-delivery/sector-74-noida" },
+    { label: "Sector 75 Noida", href: "/vape-delivery/sector-75-noida" },
+    { label: "Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
+    { label: "Sector 77 & 78 Noida", href: "/vape-delivery/sector-77-78-noida" },
+    { label: "Sector 93 Noida", href: "/vape-delivery/sector-93-noida" },
+    { label: "Sector 104 Noida", href: "/vape-delivery/sector-104-noida" },
+    { label: "Sector 110 & 100 Noida", href: "/vape-delivery/sector-110-noida" },
+    { label: "Sector 120, 121 & 122", href: "/vape-delivery/sector-120-121-122-noida" },
+    { label: "Sector 125 & 126 Noida", href: "/vape-delivery/sector-125-126-noida" },
+    { label: "Sector 128 Noida", href: "/vape-delivery/sector-128-noida" },
+    { label: "Sector 135 Noida", href: "/vape-delivery/sector-135-noida" },
+    { label: "Sector 137 Noida", href: "/vape-delivery/sector-137-noida" },
+    { label: "Sector 142 Noida", href: "/vape-delivery/sector-142-noida" },
+    { label: "Sector 144 Noida", href: "/vape-delivery/sector-144-noida" },
+    { label: "Sector 150 Noida", href: "/vape-delivery/sector-150-noida" },
+    { label: "Noida Expressway", href: "/vape-delivery/noida-expressway" },
+    { label: "Greater Noida", href: "/vape-delivery/greater-noida" },
+    { label: "Noida Extension", href: "/vape-delivery/noida-extension" },
+    { label: "Indirapuram", href: "/vape-delivery/indirapuram-ghaziabad" },
+    { label: "Vaishali & Vasundhara", href: "/vape-delivery/vaishali-vasundhara-ghaziabad" },
+    { label: "Ghaziabad", href: "/vape-delivery/ghaziabad" },
+    { label: "Delhi NCR", href: "/vape-delivery/delhi-ncr" },
+    { label: "Gurugram", href: "/vape-delivery/gurugram" },
   ];
 
   return (
@@ -205,10 +203,10 @@ export default function HomeSeoArticle() {
           </div>
         </section>
 
-        {/* Section 5: High-Intent Internal Link Cloud (Similar to Competitor's Footer Tags) */}
+        {/* Section 5: Noida & NCR Delivery Directory */}
         <footer className="mt-8 pt-6 border-t border-gray-200">
           <span className="block text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">
-            Popular Local Search Destinations &amp; Sector Landing Pages:
+            Noida &amp; NCR Express Vape Delivery Directory:
           </span>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-gray-600 leading-relaxed">
             {sectorKeywords.map((item, idx) => (

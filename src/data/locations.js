@@ -870,7 +870,7 @@ export const locations = [
   {
     slug: "sector-44-botanical-garden",
     name: "Sector 44 & Botanical Garden Noida",
-    title: "Vape Shop in Sector 44 & Botanical Garden Noida | 25-35 Min Delivery",
+    title: "Vape Shop Sector 44 & Botanical Garden | 25-35 Min Delivery",
     h1: "Vape Shop in Sector 44 & Botanical Garden Noida – Free Express Delivery",
     metaDescription:
       "Authentic vape shop in Sector 44, Sector 37 & Botanical Garden Noida. 100% original Elf Bar, IGET, Geek Bar & IQOS delivered in 25-35 mins free with instant UPI.",

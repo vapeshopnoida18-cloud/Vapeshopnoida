@@ -1,4 +1,4 @@
-export const SITE_URL = "https://vapeshopinnoida.com";
+export const SITE_URL = "https://www.vapeshopinnoida.com";
 export const SITE_NAME = "Vape Shop Noida";
 export const SITE_ALTERNATE_NAME = "Vape Shop in Noida";
 

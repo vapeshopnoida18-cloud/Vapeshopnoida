@@ -53,17 +53,17 @@ const contactFaqs = [
 ];
 
 const topKeywords = [
-  "Vape Shop Noida",
-  "Vape Shop Sector 76 Noida",
-  "Amarpali Silicon City Vape Store",
-  "Vape Delivery Sector 18",
-  "Instant UPI Vapes Noida",
-  "Geek Bar Burj 80000 Noida",
-  "Lost Mary 70K Noida",
-  "Yuoto Digi 15000 Noida",
-  "Elf Bar BC5000 Noida",
-  "Vape Shop Near Me Noida",
-  "Late Night Vape Delivery NCR",
+  { label: "Vape Shop Noida", href: "/" },
+  { label: "Vape Shop Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
+  { label: "Amarpali Silicon City Store", href: "/vape-delivery/sector-76-noida" },
+  { label: "Vape Delivery Sector 18", href: "/vape-delivery/sector-18-noida" },
+  { label: "Vape Delivery Sector 62", href: "/vape-delivery/sector-62-noida" },
+  { label: "Geek Bar Burj 80000 Noida", href: "/products/geek-bar-burj-80000-disposable-vape" },
+  { label: "Lost Mary 70K Noida", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
+  { label: "Yuoto Digi 15000 Noida", href: "/products/yuoto-digi-15000-disposable-vape" },
+  { label: "Elf Bar BC5000 Noida", href: "/products/ebcreate-bc5000-disposable-pod-device" },
+  { label: "All Disposable Vapes Noida", href: "/products?category=disposable" },
+  { label: "All Noida Delivery Areas", href: "/vape-delivery" },
 ];
 
 export default function ContactClient() {
@@ -418,10 +418,10 @@ export default function ContactClient() {
             {topKeywords.map((kw, idx) => (
               <Link
                 key={idx}
-                href="/products"
+                href={kw.href}
                 className="text-[11px] bg-gray-50 hover:bg-blue-50 border border-gray-200 hover:border-blue-200 text-gray-600 hover:text-[#325f98] px-3 py-1.5 rounded-lg transition-colors font-medium"
               >
-                {kw}
+                {kw.label}
               </Link>
             ))}
           </div>

@@ -12,6 +12,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Terms & Conditions | Vape Shop Noida - Ordering & Delivery Policies",
@@ -22,13 +23,13 @@ export const metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/terms",
+    canonical: `${SITE_URL}/terms`,
   },
   openGraph: {
     title: "Terms & Conditions | Vape Shop in Noida",
     description:
       "Review the official terms of service for Vape Shop in Noida. Express 30-45 min delivery, authentic sealed products, and UPI guidelines.",
-    url: "https://vapeshopinnoida.com/terms",
+    url: `${SITE_URL}/terms`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -48,7 +49,7 @@ export default function TermsPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Terms & Conditions - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/terms",
+    url: `${SITE_URL}/terms`,
     description:
       "Terms and conditions for Vape Shop Noida covering order processing, 30-45 min delivery, UPI payments, and 21+ age compliance.",
     breadcrumb: {
@@ -58,13 +59,13 @@ export default function TermsPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Terms & Conditions",
-          item: "https://vapeshopinnoida.com/terms",
+          item: `${SITE_URL}/terms`,
         },
       ],
     },

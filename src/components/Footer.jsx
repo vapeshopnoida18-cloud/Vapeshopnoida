@@ -82,9 +82,9 @@ export default function Footer() {
   // Natural Google High-Intent Search Queries & Landing Pages
   const topGoogleKeywords = [
     { title: "Vape Shop Noida", href: "/" },
-    { title: "Vape Shop in Noida", href: "/products" },
+    { title: "All Vape Devices Noida", href: "/products" },
     { title: "All Noida Delivery Areas", href: "/vape-delivery" },
-    { title: "Smoke Shop Near Me Noida", href: "/products" },
+    { title: "Disposable Vapes Noida", href: "/products?category=disposable" },
     { title: "Buy Vape Online Noida", href: "/products" },
     { title: "Geek Bar Burj 80000", href: "/products/geek-bar-burj-80000-disposable-vape" },
     { title: "Lost Mary Mega 70000", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },

@@ -1,5 +1,5 @@
-import { Suspense } from "react";
 import ProductsCatalogClient from "@/components/ProductsCatalogClient";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Buy Disposable Vapes Online in Noida | Vape Shop Noida",
@@ -22,13 +22,13 @@ export const metadata = {
     "vape delivery noida sector 76",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/products",
+    canonical: `${SITE_URL}/products`,
   },
   openGraph: {
     title: "All Vape Devices & Disposables | Vape Shop in Noida",
     description:
       "Browse disposable vapes, refillable pod kits, coils & nic salts at Vape Shop in Noida. 100% authentic with free 30-45 mins express delivery across Noida & NCR.",
-    url: "https://vapeshopinnoida.com/products",
+    url: `${SITE_URL}/products`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -46,7 +46,7 @@ export default function ProductsPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "Vape Products Catalog - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/products",
+    url: `${SITE_URL}/products`,
     description:
       "Official collection of disposable vapes, pod systems, coils and accessories delivered in Noida with free 30-45 mins express shipping.",
   };
@@ -57,9 +57,7 @@ export default function ProductsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(catalogJsonLd) }}
       />
-      <Suspense fallback={<div className="min-h-screen bg-white" />}>
-        <ProductsCatalogClient />
-      </Suspense>
+      <ProductsCatalogClient />
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { locations, getLocationBySlug } from "@/data/locations";
-import { SITE_URL, getStoreSchema } from "@/data/siteConfig";
+import { SITE_URL } from "@/data/siteConfig";
 import LocationDetailClient from "@/components/LocationDetailClient";
 
 export function generateStaticParams() {
@@ -64,23 +64,23 @@ export default async function LocationPage({ params }) {
 
   const pageUrl = `${SITE_URL}/vape-delivery/${location.slug}`;
 
-  // Structured Data: LocalBusiness + Delivery Service linked to canonical Store NAP
+  // Structured Data: WebPage + Express Delivery Service linked to canonical Store NAP (avoids duplicate LocalBusiness nodes across 35 sector pages)
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        ...getStoreSchema({
-          url: pageUrl,
-          nameOverride: `Vape Shop Noida – ${location.name}`,
-          areaServed: {
-            "@type": "Place",
-            name: location.name,
-          },
-        }),
-        "@id": `${pageUrl}#store`,
-        parentOrganization: {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: location.title,
+        description: location.metaDescription,
+        isPartOf: {
+          "@id": `${SITE_URL}/#website`,
+        },
+        about: {
           "@id": `${SITE_URL}/#store`,
         },
+        inLanguage: "en-IN",
       },
       {
         "@type": "Service",

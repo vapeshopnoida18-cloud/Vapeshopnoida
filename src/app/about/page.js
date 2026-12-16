@@ -13,6 +13,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "About Us | Vape Shop Noida - Authentic Vapes & Express Delivery",
@@ -29,13 +30,13 @@ export const metadata = {
     "disposable vapes noida supplier",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/about",
+    canonical: `${SITE_URL}/about`,
   },
   openGraph: {
     title: "About Us | Vape Shop in Noida - 100% Authentic Vapes & Express Delivery",
     description:
       "Vape Shop in Noida is Gautam Buddha Nagar's trusted destination for genuine disposable vapes, refillable pod mods & nic salts. 30-45 min express dispatch across Noida.",
-    url: "https://vapeshopinnoida.com/about",
+    url: `${SITE_URL}/about`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -56,11 +57,11 @@ export default function AboutPage() {
     "@graph": [
       {
         "@type": "AboutPage",
-        "@id": "https://vapeshopinnoida.com/about#webpage",
-        url: "https://vapeshopinnoida.com/about",
+        "@id": `${SITE_URL}/about#webpage`,
+        url: `${SITE_URL}/about`,
         name: "About Vape Shop Noida",
         mainEntity: {
-          "@id": "https://vapeshopinnoida.com/#store",
+          "@id": `${SITE_URL}/#store`,
         },
         description:
           "Official About Us page for Vape Shop Noida. Learn about our retail hub at Sector 76 Amarpali Silicon City, authenticity guarantee, and 30-45 min express delivery.",
@@ -71,13 +72,13 @@ export default function AboutPage() {
               "@type": "ListItem",
               position: 1,
               name: "Home",
-              item: "https://vapeshopinnoida.com",
+              item: SITE_URL,
             },
             {
               "@type": "ListItem",
               position: 2,
               name: "About Us",
-              item: "https://vapeshopinnoida.com/about",
+              item: `${SITE_URL}/about`,
             },
           ],
         },
@@ -133,7 +134,7 @@ export default function AboutPage() {
       name: "Nicotine Salt E-Liquids",
       desc: "Smooth throat-hit nic salt formulations imported from renowned international flavor houses.",
       brands: "Nasty Juice, Elfliq Ice King, Tokyo Nic Salts",
-      link: "/products?category=nic-salts",
+      link: "/products?category=eliquids",
     },
     {
       name: "Pods, Coils & Accessories",

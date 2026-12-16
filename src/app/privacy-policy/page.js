@@ -11,6 +11,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Privacy Policy | Vape Shop Noida - Data Protection & Age Compliance",
@@ -21,13 +22,13 @@ export const metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/privacy-policy",
+    canonical: `${SITE_URL}/privacy-policy`,
   },
   openGraph: {
     title: "Privacy Policy | Vape Shop in Noida",
     description:
       "Privacy policy and data protection guidelines for Vape Shop in Noida. Discreet packaging, zero spam, and strict 21+ compliance across Noida & NCR.",
-    url: "https://vapeshopinnoida.com/privacy-policy",
+    url: `${SITE_URL}/privacy-policy`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -47,7 +48,7 @@ export default function PrivacyPolicyPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Privacy Policy - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/privacy-policy",
+    url: `${SITE_URL}/privacy-policy`,
     description:
       "Privacy policy detailing customer data protection, order confidentiality, and age verification for Vape Shop Noida.",
     breadcrumb: {
@@ -57,13 +58,13 @@ export default function PrivacyPolicyPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Privacy Policy",
-          item: "https://vapeshopinnoida.com/privacy-policy",
+          item: `${SITE_URL}/privacy-policy`,
         },
       ],
     },

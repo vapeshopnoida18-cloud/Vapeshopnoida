@@ -15,44 +15,28 @@ import { homeFaqs } from "@/data/homeFaqs";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
-  title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
+  title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
   description:
-    "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across all sectors with UPI.",
+    "Vape Shop Noida (Sector 76) – Buy 100% original disposable vapes, Elf Bar, Geek Bar, Lost Mary, IGET, IQOS & pod kits with 30-min free delivery across Noida.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
-    "vape stores near me",
-    "smoke shop near me",
-    "vape near me",
-    "free vape delivery noida",
+    "vape store noida",
     "vape delivery noida",
     "buy vape online noida",
-    "vape shop near me noida",
-    "vape shop noida sector 18",
-    "vape shop noida sector 62",
-    "vape shop noida sector 76",
-    "vape shop noida sector 137",
-    "vape shop greater noida",
-    "vape delivery ghaziabad",
-    "vape delivery delhi ncr",
-    "vape shop gurugram",
     "disposable vape noida",
-    "geek bar noida",
-    "elf bar noida",
-    "elfbar ice king noida",
-    "lost mary noida",
-    "iget vape noida",
-    "iget move b50000 noida",
-    "iqos iluma noida",
-    "vgod nic salt noida",
+    "vape shop sector 18 noida",
+    "vape shop sector 62 noida",
+    "vape shop sector 76 noida",
+    "vape shop greater noida",
   ],
   alternates: {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
+    title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
     description:
-      "Buy 100% original disposable vapes, Elf Bar, IGET, Geek Bar, IQOS & pod kits in Noida. Free 30-45 min express doorstep delivery across Noida & NCR.",
+      "Vape Shop Noida (Sector 76) – Buy 100% original disposable vapes, Elf Bar, Geek Bar, Lost Mary, IGET, IQOS & pod kits with 30-min free delivery across Noida.",
     url: SITE_URL,
     siteName: "Vape Shop Noida",
     locale: "en_IN",
@@ -68,9 +52,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
+    title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
     description:
-      "Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits in Noida with 30-45 min free express doorstep delivery across Sector 18, 62, 76 & Noida.",
+      "Vape Shop Noida – Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits with 30-min free doorstep delivery across Noida & NCR.",
     images: [`${SITE_URL}/herobanner/banner3.webp`],
   },
 };
@@ -83,7 +67,7 @@ export default function Home() {
         "@type": "WebPage",
         "@id": `${SITE_URL}/#webpage`,
         url: SITE_URL,
-        name: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
+        name: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": `${SITE_URL}/#store` },
         primaryImageOfPage: {
@@ -95,7 +79,7 @@ export default function Home() {
       {
         "@type": "ItemList",
         name: "Featured Vape Devices, Disposables & IQOS Kits in Noida",
-        itemListElement: products.slice(0, 20).map((p, idx) => ({
+        itemListElement: products.map((p, idx) => ({
           "@type": "ListItem",
           position: idx + 1,
           url: `${SITE_URL}/products/${p.slug}`,

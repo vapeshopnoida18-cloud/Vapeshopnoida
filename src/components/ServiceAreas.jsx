@@ -166,7 +166,7 @@ export default function ServiceAreas() {
             href="/vape-delivery"
             className="inline-flex items-center gap-1 text-[#325f98] font-bold hover:underline"
           >
-            <span>View All 27+ Noida &amp; NCR Locations</span>
+            <span>View All 35+ Noida &amp; NCR Locations</span>
             <FiArrowRight className="w-3.5 h-3.5" />
           </Link>
           <span className="hidden sm:inline text-gray-300">•</span>
