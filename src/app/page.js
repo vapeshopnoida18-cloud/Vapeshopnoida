@@ -10,14 +10,11 @@ import ServiceAreas from "@/components/ServiceAreas";
 import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 import { products } from "@/data/products";
-
-import { products } from "@/data/products";
 import { homeFaqs } from "@/data/homeFaqs";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
-  description:
   description:
     "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [

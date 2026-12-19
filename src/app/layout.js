@@ -13,7 +13,6 @@ export const metadata = {
     template: "%s",
   },
   description:
-  description:
     "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
