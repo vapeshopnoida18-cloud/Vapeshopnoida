@@ -12,7 +12,7 @@ export const metadata = {
     template: "%s",
   },
   description:
-    "Looking for the #1 Vape Shop Noida? Buy authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free delivery across all Noida sectors. Instant UPI.",
+    "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
@@ -36,6 +36,8 @@ export const metadata = {
     "elf bar noida",
     "lost mary noida",
     "iget vape noida",
+    "iqos terea noida",
+    "elf bar trio 40000 noida",
   ],
   metadataBase: new URL("https://vapeshopinnoida.com"),
   // No global canonical in layout — each page sets its own specific canonical
@@ -195,8 +197,10 @@ const globalSchema = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="h-full antialiased">
+    <html lang="en-IN" className="h-full antialiased">
       <head>
+        <link rel="preconnect" href="https://wa.me" />
+        <link rel="dns-prefetch" href="https://wa.me" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(globalSchema) }}

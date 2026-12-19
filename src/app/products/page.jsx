@@ -1,10 +1,11 @@
 import { Suspense } from "react";
 import ProductsCatalogClient from "@/components/ProductsCatalogClient";
+import { products } from "@/data/products";
 
 export const metadata = {
-  title: "Buy Disposable Vapes Online in Noida | Vape Shop Noida",
+  title: "Buy Disposable Vapes & IQOS TEREA in Noida | Vape Shop Noida",
   description:
-    "Explore authentic disposable vapes (up to 80,000 puffs), refillable pod kits & nic salts in Noida. Free 30-45 min express delivery across all Noida sectors with instant UPI.",
+    "Shop 100% genuine disposable vapes (up to 80K puffs), IQOS TEREA, pod kits & nic salts in Noida. Free 30-45 min express delivery & Instant UPI.",
   keywords: [
     "vape shop in noida",
     "vape shop noida",
@@ -17,6 +18,8 @@ export const metadata = {
     "ebcreate bc5000 noida",
     "yuoto vape noida",
     "geekvape coils noida",
+    "iqos terea noida",
+    "elf bar trio 40000 noida",
     "vape delivery noida sector 18",
     "vape delivery noida sector 62",
     "vape delivery noida sector 76",
@@ -25,19 +28,28 @@ export const metadata = {
     canonical: "https://vapeshopinnoida.com/products",
   },
   openGraph: {
-    title: "All Vape Devices & Disposables | Vape Shop in Noida",
+    title: "All Vape Devices, IQOS TEREA & Disposables | Vape Shop in Noida",
     description:
-      "Browse disposable vapes, refillable pod kits, coils & nic salts at Vape Shop in Noida. 100% authentic with free 30-45 mins express delivery across Noida & NCR.",
+      "Browse disposable vapes, IQOS TEREA sticks, refillable pod kits & nic salts at Vape Shop in Noida. 100% authentic with free 30-45 mins express delivery across Noida & NCR.",
     url: "https://vapeshopinnoida.com/products",
     siteName: "Vape Shop in Noida",
+    images: [
+      {
+        url: "/herobanner/banner3.webp",
+        width: 1600,
+        height: 658,
+        alt: "Vape Shop Noida - Disposable Vapes, IQOS TEREA & Pod Systems",
+      },
+    ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "All Vape Devices & Disposables | Vape Shop in Noida",
+    title: "All Vape Devices, IQOS TEREA & Disposables | Vape Shop in Noida",
     description:
-      "Buy 100% genuine disposable vapes & pod kits with free 30-45 mins express delivery in Noida.",
+      "Buy 100% genuine disposable vapes, IQOS TEREA & pod kits with free 30-45 mins express delivery in Noida.",
+    images: ["/herobanner/banner3.webp"],
   },
 };
 
@@ -48,7 +60,17 @@ export default function ProductsPage() {
     name: "Vape Products Catalog - Vape Shop Noida",
     url: "https://vapeshopinnoida.com/products",
     description:
-      "Official collection of disposable vapes, pod systems, coils and accessories delivered in Noida with free 30-45 mins express shipping.",
+      "Official collection of disposable vapes, IQOS TEREA sticks, pod systems, and e-liquids delivered in Noida with free 30-45 mins express shipping.",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: products.length,
+      itemListElement: products.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `https://vapeshopinnoida.com/products/${product.slug}`,
+        name: product.name,
+      })),
+    },
   };
 
   return (

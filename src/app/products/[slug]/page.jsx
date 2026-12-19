@@ -20,8 +20,8 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${product.name} | Vape Shop Noida`,
-    description: `Buy original ${product.name} at Vape Shop in Noida with 30-45 mins free express delivery. 100% authentic with scratch QR verification, ${product.specs}, Instant UPI payment available across all Noida sectors.`,
+    title: `${product.name} (₹${product.price.toLocaleString("en-IN")}) | Vape Shop Noida`,
+    description: `Buy original ${product.name} at ₹${product.price.toLocaleString("en-IN")} in Noida. QR-verified genuine stock with 30-45 min free doorstep delivery & Instant UPI.`,
     keywords: [
       product.name,
       `${product.brand} Noida`,
@@ -69,7 +69,13 @@ export default async function ProductDetailPage({ params }) {
     notFound();
   }
 
-  const relatedProducts = products.filter((p) => p.slug !== slug).slice(0, 3);
+  const sameCategory = products.filter(
+    (p) => p.slug !== slug && (p.brand === product.brand || p.category === product.category)
+  );
+  const others = products.filter(
+    (p) => p.slug !== slug && p.brand !== product.brand && p.category !== product.category
+  );
+  const relatedProducts = [...sameCategory, ...others].slice(0, 3);
 
   // Schema.org Product JSON-LD (Fully Compliant with Google Merchant Listings)
   const productJsonLd = {

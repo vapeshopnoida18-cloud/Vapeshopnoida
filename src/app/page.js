@@ -9,11 +9,12 @@ import VideoShowcase from "@/components/VideoShowcase";
 import ServiceAreas from "@/components/ServiceAreas";
 import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
+import { products } from "@/data/products";
 
 export const metadata = {
   title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
   description:
-    "Looking for the #1 Vape Shop Noida? Buy authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free delivery. Instant UPI.",
+    "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
@@ -68,8 +69,25 @@ export const metadata = {
 };
 
 export default function Home() {
+  const homeItemListJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Best Selling Vapes & IQOS TEREA in Noida",
+    numberOfItems: products.length,
+    itemListElement: products.slice(0, 12).map((product, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: `https://vapeshopinnoida.com/products/${product.slug}`,
+      name: product.name,
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeItemListJsonLd) }}
+      />
       {/* 1. Hero Banner Slider */}
       <HeroSlider />
 

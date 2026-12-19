@@ -35,9 +35,9 @@ export async function generateMetadata({ params }) {
       siteName: "Vape Shop in Noida",
       images: [
         {
-          url: "/vape-shop-noida-hero.png",
-          width: 1200,
-          height: 630,
+          url: "/herobanner/banner3.webp",
+          width: 1600,
+          height: 658,
           alt: location.h1,
         },
       ],
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }) {
       card: "summary_large_image",
       title: location.title,
       description: location.metaDescription,
-      images: ["/vape-shop-noida-hero.png"],
+      images: ["/herobanner/banner3.webp"],
     },
   };
 }
@@ -68,7 +68,7 @@ export default async function LocationPage({ params }) {
     "@context": "https://schema.org",
     "@type": "Store",
     name: `Vape Shop Noida – ${location.name}`,
-    image: "https://vapeshopinnoida.com/vape-shop-noida-hero.png",
+    image: "https://vapeshopinnoida.com/herobanner/banner3.webp",
     url: pageUrl,
     telephone: "+917419182564",
     priceRange: "₹₹",

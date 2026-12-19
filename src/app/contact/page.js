@@ -1,9 +1,9 @@
 import ContactClient from "./ContactClient";
 
 export const metadata = {
-  title: "Contact Us | Vape Shop Noida - Sector 76 Store & Helpline",
+  title: "Contact Vape Shop Noida | Sector 76 Store & WhatsApp Helpline",
   description:
-    "Contact Vape Shop in Noida. Visit our retail hub at Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76, Noida 201316. WhatsApp: +91 74191 82564 for 30-45 min express delivery.",
+    "Contact Vape Shop Noida at Sector 76 Amarpali Silicon City. WhatsApp +91 74191 82564 for 30-45 min free express vape delivery across Noida.",
   keywords: [
     "vape shop in noida",
     "contact vape shop noida",

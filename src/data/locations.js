@@ -705,6 +705,510 @@ export const locations = [
       },
     ],
   },
+  {
+    slug: "sector-37-noida",
+    name: "Sector 37 & Botanical Garden Noida",
+    title: "Vape Shop in Sector 37 Noida (Botanical Garden) | 25 Min Free Delivery",
+    h1: "Vape Shop in Sector 37 Noida – Botanical Garden Express Delivery",
+    metaDescription:
+      "Order 100% genuine vapes & IQOS TEREA in Sector 37 Noida & Botanical Garden Metro. 25-30 min free doorstep delivery with instant UPI.",
+    keywords: [
+      "vape shop in sector 37 noida",
+      "vape delivery botanical garden noida",
+      "vape shop near botanical garden metro",
+      "smoke shop near me sector 37 noida",
+      "iqos terea sector 37 noida",
+    ],
+    deliveryTime: "25-30 Mins",
+    subtext: "Botanical Garden Metro & Arun Vihar Hub",
+    landmarks: [
+      "Botanical Garden Metro Station (Blue & Magenta Line)",
+      "Arun Vihar Sector 37",
+      "Godavari Market Sector 37",
+      "Great India Place (GIP) Nearby",
+    ],
+    intro:
+      "Located right next to Botanical Garden Metro interchange and Arun Vihar, Sector 37 gets superfast 25-30 minute free express delivery from our Sector 76 store. Order factory-sealed Elf Bar, Geek Bar, and IQOS TEREA with instant UPI.",
+    faqs: [
+      {
+        q: "How fast is delivery to Sector 37 Noida and Botanical Garden?",
+        a: "Our riders reach Sector 37, Arun Vihar, and Botanical Garden Metro in 25 to 30 minutes with free shipping.",
+      },
+      {
+        q: "Are IQOS TEREA and Elf Bar 40K available in Sector 37?",
+        a: "Yes, our complete catalog including IQOS TEREA and Elf Bar Trio 40000 is available for instant delivery.",
+      },
+    ],
+  },
+  {
+    slug: "sector-44-noida",
+    name: "Sector 44 & Golf Course Noida",
+    title: "Vape Shop in Sector 44 Noida | 25 Min Free Express Delivery",
+    h1: "Vape Shop in Sector 44 Noida – Golf Course & Amity Expressway Hub",
+    metaDescription:
+      "Best Vape Shop in Sector 44 Noida near Golf Course & Amity University. Authentic disposable vapes & IQOS TEREA delivered in 25 mins.",
+    keywords: [
+      "vape shop in sector 44 noida",
+      "vape delivery sector 44 noida",
+      "vape shop near golf course noida",
+      "vape delivery amity university noida",
+      "smoke shop sector 44 noida",
+    ],
+    deliveryTime: "25 Mins",
+    subtext: "Golf Course Metro & Luxury Residential Belt",
+    landmarks: [
+      "Noida Golf Course Metro Station",
+      "Pearl Gateway Tower",
+      "Amity International School Sector 44",
+      "Assotech Celeste Towers",
+    ],
+    intro:
+      "Serving Sector 44 luxury residences, Golf Course vicinity, and nearby Amity belt with discreet 25-minute free express delivery. Every product is 100% genuine with manufacturer QR authentication.",
+    faqs: [
+      {
+        q: "Do you deliver discreetly to Sector 44 societies and towers?",
+        a: "Yes, every order arrives in plain unmarked packaging within 25 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-52-noida",
+    name: "Sector 52 & Sector 51 Noida",
+    title: "Vape Shop in Sector 52 & 51 Noida | 20 Min Free Delivery",
+    h1: "Vape Shop in Sector 52 & 51 Noida – Aqua/Blue Line Metro Hub",
+    metaDescription:
+      "Buy authentic vapes & IQOS TEREA in Sector 52 & Sector 51 Noida. Superfast 20 min free doorstep delivery near Sector 52 Metro Station.",
+    keywords: [
+      "vape shop in sector 52 noida",
+      "vape shop in sector 51 noida",
+      "vape delivery sector 52 metro noida",
+      "smoke shop near me sector 51 52 noida",
+    ],
+    deliveryTime: "20 Mins",
+    subtext: "Sector 52 Metro Interchange & Kendriya Vihar",
+    landmarks: [
+      "Sector 52 Metro Station (Blue Line)",
+      "Sector 51 Metro Station (Aqua Line)",
+      "Kendriya Vihar Sector 51",
+      "Hoshiarpur & Sector 52 Market",
+    ],
+    intro:
+      "Just minutes away from our Sector 76 hub, Sector 51 and Sector 52 enjoy rapid 20-minute free doorstep delivery. Order Elf Bar, Geek Bar, Crown Bar, and IQOS TEREA with instant UPI.",
+    faqs: [
+      {
+        q: "How long does delivery take to Sector 51 and Sector 52 Noida?",
+        a: "Our riders reach Sector 51 and 52 in approximately 15 to 20 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-63-noida",
+    name: "Sector 63 Noida",
+    title: "Vape Shop in Sector 63 Noida | 30 Min Free Office & Home Delivery",
+    h1: "Vape Shop in Sector 63 Noida – IT Corridor & Electronic City Hub",
+    metaDescription:
+      "Order genuine vapes in Sector 63 Noida (H-Block, A-Block & IT Offices). 30 min discreet free delivery with instant UPI payment.",
+    keywords: [
+      "vape shop in sector 63 noida",
+      "vape delivery sector 63 noida",
+      "smoke shop near me sector 63",
+      "vape store sector 63 noida",
+    ],
+    deliveryTime: "30 Mins",
+    subtext: "Corporate Offices, IT Parks & Chhijarsi Belt",
+    landmarks: [
+      "Sector 63 Noida Electronic City",
+      "H-Block & A-Block IT Offices",
+      "Noida Electronic City Metro",
+      "Corenthum & Nearby Tech Hubs",
+    ],
+    intro:
+      "Sector 63 corporate professionals trust us for quick, discreet 30-minute doorstep and office reception delivery. 100% authentic disposable vapes, pod kits, and IQOS TEREA.",
+    faqs: [
+      {
+        q: "Can I order to my office in Sector 63 Noida?",
+        a: "Yes, we deliver in unmarked discreet boxes right to your office gate or reception in 30 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-74-noida",
+    name: "Sector 74 Noida",
+    title: "Vape Shop in Sector 74 Noida (Cape Town & North Eye) | 15 Min Delivery",
+    h1: "Vape Shop in Sector 74 Noida – Supertech Cape Town & North Eye Hub",
+    metaDescription:
+      "Superfast 15 min free vape delivery in Sector 74 Noida (Supertech Cape Town, North Eye, Ajnara Grand Heritage). Genuine vapes & IQOS TEREA.",
+    keywords: [
+      "vape shop in sector 74 noida",
+      "vape delivery supertech cape town",
+      "vape shop near north eye sector 74",
+      "smoke shop sector 74 noida",
+    ],
+    deliveryTime: "15 Mins",
+    subtext: "Supertech Cape Town, North Eye & Grand Heritage",
+    landmarks: [
+      "Supertech Cape Town Sector 74",
+      "Supertech North Eye",
+      "Ajnara Grand Heritage",
+      "Sector 50 / 76 Connecting Road",
+    ],
+    intro:
+      "Right next door to our Sector 76 retail hub, Sector 74 residents at Supertech Cape Town, North Eye, and Grand Heritage get lightning-fast 15-minute free delivery.",
+    faqs: [
+      {
+        q: "How fast is delivery to Supertech Cape Town Sector 74?",
+        a: "Usually within 10 to 15 minutes from our Sector 76 Amarpali Silicon City store.",
+      },
+    ],
+  },
+  {
+    slug: "sector-77-noida",
+    name: "Sector 77 Noida",
+    title: "Vape Shop in Sector 77 Noida (Prateek Wisteria) | 15 Min Delivery",
+    h1: "Vape Shop in Sector 77 Noida – Prateek Wisteria & Express Hub",
+    metaDescription:
+      "15 min free vape delivery in Sector 77 Noida (Prateek Wisteria, Civitech Sampriti, Express Zenith). 100% genuine vapes & IQOS TEREA.",
+    keywords: [
+      "vape shop in sector 77 noida",
+      "vape delivery prateek wisteria",
+      "vape shop near civitech sampriti",
+      "smoke shop sector 77 noida",
+    ],
+    deliveryTime: "15 Mins",
+    subtext: "Prateek Wisteria, Civitech Sampriti & Express Zenith",
+    landmarks: [
+      "Prateek Wisteria Sector 77",
+      "Civitech Sampriti",
+      "Express Zenith Sector 77",
+      "Grihapravesh Society",
+    ],
+    intro:
+      "Sector 77 borders our Sector 76 store, giving Prateek Wisteria, Civitech Sampriti, and Express Zenith residents instant 15-minute free delivery.",
+    faqs: [
+      {
+        q: "Do you deliver inside Prateek Wisteria and Civitech Sampriti?",
+        a: "Yes, we deliver right to your society gate or tower within 15 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-78-noida",
+    name: "Sector 78 Noida",
+    title: "Vape Shop in Sector 78 Noida (Mahagun Moderne) | 15 Min Delivery",
+    h1: "Vape Shop in Sector 78 Noida – Mahagun Moderne & Hyde Park Hub",
+    metaDescription:
+      "Order genuine vapes & IQOS TEREA in Sector 78 Noida (Mahagun Moderne, Nimbus Hyde Park, Antriksh Golf View). 15 min free delivery.",
+    keywords: [
+      "vape shop in sector 78 noida",
+      "vape delivery mahagun moderne",
+      "vape shop hyde park sector 78",
+      "smoke shop sector 78 noida",
+    ],
+    deliveryTime: "15 Mins",
+    subtext: "Mahagun Moderne, Hyde Park & Aditya Urban Casa",
+    landmarks: [
+      "Mahagun Moderne Sector 78",
+      "Nimbus The Hyde Park",
+      "Antriksh Golf View",
+      "Aditya Urban Casa",
+    ],
+    intro:
+      "Enjoy 15-minute free doorstep delivery in Sector 78 Noida across Mahagun Moderne, Hyde Park, and Aditya Urban Casa with 100% authentic factory-sealed stock.",
+    faqs: [
+      {
+        q: "How fast can I get a vape delivered in Mahagun Moderne Sector 78?",
+        a: "Within 15 minutes of confirming your order on WhatsApp.",
+      },
+    ],
+  },
+  {
+    slug: "sector-120-noida",
+    name: "Sector 120 & 121 Noida",
+    title: "Vape Shop in Sector 120 & 121 Noida (Cleo County) | 20-25 Min Delivery",
+    h1: "Vape Shop in Sector 120 & 121 Noida – Cleo County & Prateek Laurel Hub",
+    metaDescription:
+      "Buy authentic vapes & IQOS TEREA in Sector 120 & 121 Noida (ABA Cleo County, Prateek Laurel, Amrapali Zodiac). 20-25 min free delivery.",
+    keywords: [
+      "vape shop in sector 120 noida",
+      "vape shop in sector 121 noida",
+      "vape delivery cleo county noida",
+      "smoke shop near prateek laurel",
+    ],
+    deliveryTime: "20-25 Mins",
+    subtext: "Cleo County, Prateek Laurel & Amrapali Zodiac",
+    landmarks: [
+      "ABA Cleo County Sector 121",
+      "Prateek Laurel Sector 120",
+      "Amrapali Zodiac Sector 120",
+      "RG Residency",
+    ],
+    intro:
+      "Serving Sector 120 and Sector 121 high-rise societies including Cleo County, Prateek Laurel, and Amrapali Zodiac with 20-25 minute free express delivery.",
+    faqs: [
+      {
+        q: "Do you deliver to Cleo County Sector 121 Noida?",
+        a: "Yes, we deliver to Cleo County and all Sector 120/121 societies in 20-25 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-135-noida",
+    name: "Sector 135 Noida",
+    title: "Vape Shop in Sector 135 Noida (Candor TechSpace) | 30-35 Min Delivery",
+    h1: "Vape Shop in Sector 135 Noida – Candor TechSpace & Expressway Hub",
+    metaDescription:
+      "Discreet 30-35 min free vape delivery in Sector 135 Noida (Candor TechSpace, Assotech Business Cresterra). Authentic vapes & IQOS TEREA.",
+    keywords: [
+      "vape shop in sector 135 noida",
+      "vape delivery candor techspace noida",
+      "vape shop noida expressway sector 135",
+      "smoke shop sector 135 noida",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Candor TechSpace, ABC & Noida Expressway",
+    landmarks: [
+      "Candor TechSpace Sector 135",
+      "Assotech Business Cresterra",
+      "Today Ridge Residency",
+      "Noida-Greater Noida Expressway",
+    ],
+    intro:
+      "Fast, discreet 30-35 minute free express delivery across Sector 135 Noida Expressway IT parks and residential towers. Verified genuine stock with instant UPI.",
+    faqs: [
+      {
+        q: "Can I order discreetly to Candor TechSpace Sector 135?",
+        a: "Yes, all orders are packed in plain unmarked boxes and delivered in 30-35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sector-150-noida",
+    name: "Sector 150 Noida",
+    title: "Vape Shop in Sector 150 Noida | 35-40 Min Free Express Delivery",
+    h1: "Vape Shop in Sector 150 Noida – Sports City & Luxury Societies Hub",
+    metaDescription:
+      "Buy authentic vapes & IQOS TEREA in Sector 150 Noida (ATS Pious Hideaways, Tata Eureka Park, Godrej Nurture). 35-40 min free delivery.",
+    keywords: [
+      "vape shop in sector 150 noida",
+      "vape delivery sector 150 noida",
+      "vape shop near shaheed bhagat singh park",
+      "smoke shop sector 150 noida",
+    ],
+    deliveryTime: "35-40 Mins",
+    subtext: "ATS, Godrej, Tata Eureka Park & Ace Parkway",
+    landmarks: [
+      "Tata Eureka Park Sector 150",
+      "ATS Pious Hideaways",
+      "Godrej Nurture & Palm Retreat",
+      "Ace Parkway & Samridhi Luxuriya",
+    ],
+    intro:
+      "Dedicated express delivery to Sector 150 luxury residential townships along the Noida Expressway. Get 100% genuine Elf Bar, Geek Bar, Crown Bar, and IQOS TEREA in 35-40 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to ATS, Godrej, and Tata societies in Sector 150?",
+        a: "Yes, we cover all Sector 150 societies with free express delivery in 35-40 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "vape-shop-near-me-noida",
+    name: "Vape Shop Near Me in Noida",
+    title: "Vape Shop Near Me Noida | Open Now – 30 Min Free Delivery",
+    h1: "Vape Shop Near Me in Noida – 100% Authentic & Open 7 Days",
+    metaDescription:
+      "Searching for a vape shop near me in Noida? Visit our Sector 76 store or get 30-min free express doorstep delivery of Elf Bar, Geek Bar & IQOS TEREA.",
+    keywords: [
+      "vape shop near me noida",
+      "smoke shop near me noida",
+      "vape store near me open now",
+      "closest vape shop noida",
+      "vape shop in noida near me",
+    ],
+    deliveryTime: "15-35 Mins",
+    subtext: "All Noida Sectors | Open 10 AM – Midnight",
+    landmarks: [
+      "Amarpali Silicon City Sector 76 (Main Hub)",
+      "Sector 18 Atta Market",
+      "Sector 62 Electronic City",
+      "Sector 50 & Sector 137 Expressway",
+    ],
+    intro:
+      "Whether you are in Central Noida, Sector 18, Sector 62, Sector 76, or Expressway sectors, our local dispatch network ensures you always have a verified vape shop near you with 15 to 35 minute free doorstep delivery.",
+    faqs: [
+      {
+        q: "Where is the nearest vape shop in Noida?",
+        a: "Our main store is at Shop No 38-39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76, Noida, with riders stationed across all major Noida sectors.",
+      },
+      {
+        q: "What are your opening hours?",
+        a: "We are open 7 days a week from 10:00 AM to 11:59 PM for instant orders.",
+      },
+    ],
+  },
+  {
+    slug: "vape-home-delivery-noida",
+    name: "Vape Home Delivery Noida",
+    title: "Vape Home Delivery in Noida | 30-45 Min Free Discreet Shipping",
+    h1: "Vape Home Delivery in Noida – Free, Fast & 100% Discreet",
+    metaDescription:
+      "Get 100% discreet vape home delivery in Noida in 30-45 minutes. Plain unmarked packaging, authentic QR-verified vapes & instant UPI payment.",
+    keywords: [
+      "vape home delivery noida",
+      "free vape delivery noida",
+      "discreet vape delivery noida",
+      "online vape delivery noida",
+      "fast vape delivery noida",
+    ],
+    deliveryTime: "30-45 Mins",
+    subtext: "Plain Unmarked Box | Instant UPI Payment",
+    landmarks: [
+      "All Gated Societies in Noida",
+      "Corporate IT Parks & Hostels",
+      "Noida Extension & Greater Noida",
+      "Indirapuram & Mayur Vihar",
+    ],
+    intro:
+      "Enjoy zero-hassle vape home delivery anywhere in Noida with plain, tamper-evident unmarked packaging. Our dedicated local fleet delivers your sealed Elf Bar, Geek Bar, or IQOS TEREA within 30 to 45 minutes.",
+    faqs: [
+      {
+        q: "Is there any delivery charge for home delivery in Noida?",
+        a: "No, express 30-45 minute doorstep delivery across Noida is 100% free.",
+      },
+      {
+        q: "Will the package show what is inside?",
+        a: "Never. Every order is shipped in a plain, unmarked, sealed parcel for complete privacy.",
+      },
+    ],
+  },
+  {
+    slug: "iqos-terea-noida",
+    name: "IQOS TEREA Noida",
+    title: "Buy IQOS TEREA in Noida | All Flavors Original Carton Delivery",
+    h1: "IQOS TEREA Sticks in Noida – Amber, Bronze, Purple Wave & Sun Pearl",
+    metaDescription:
+      "Buy 100% original IQOS TEREA cartons in Noida (Amber, Bronze, Purple Wave, Silver, Turquoise, Sun Pearl, Yellow, Zing Wave, Summer Wave). 30 min free delivery.",
+    keywords: [
+      "iqos terea noida",
+      "buy iqos terea noida",
+      "iqos terea price noida",
+      "iqos terea purple wave noida",
+      "iqos iluma sticks noida",
+    ],
+    deliveryTime: "30 Mins",
+    subtext: "Sealed 10-Pack Cartons | All 9 Flavors In Stock",
+    landmarks: [
+      "IQOS TEREA Amber & Bronze",
+      "IQOS TEREA Purple Wave & Sun Pearl",
+      "IQOS TEREA Silver, Turquoise & Yellow",
+      "IQOS TEREA Zing Wave & Summer Wave",
+    ],
+    intro:
+      "Looking for authentic IQOS TEREA heatsticks in Noida? We stock all 9 popular TEREA flavors in factory-sealed 10-pack cartons (200 sticks) at ₹5,000 with 30-minute free doorstep delivery across Noida & NCR.",
+    faqs: [
+      {
+        q: "Which IQOS TEREA flavors are available in Noida?",
+        a: "We stock Amber, Bronze, Purple Wave, Silver, Turquoise, Sun Pearl, Yellow, Zing Wave, and Summer Wave.",
+      },
+      {
+        q: "Are your IQOS TEREA cartons original?",
+        a: "Yes, 100% genuine factory-sealed cartons compatible with IQOS ILUMA, ILUMA ONE, and ILUMA PRIME.",
+      },
+    ],
+  },
+  {
+    slug: "elf-bar-vape-noida",
+    name: "Elf Bar Vape Noida",
+    title: "Buy Elf Bar Vape in Noida | Trio 40K, Moonnight 70K & BC5000",
+    h1: "Elf Bar Vape Store in Noida – Trio 40000, Raya & Moonnight Series",
+    metaDescription:
+      "Order 100% genuine Elf Bar vapes in Noida (Elf Bar Trio 40000, Moonnight 40K/70K, Raya D2/Sobo, BC5000). Scratch QR verified & 30 min free delivery.",
+    keywords: [
+      "elf bar noida",
+      "elf bar trio 40000 noida",
+      "elf bar vape delivery noida",
+      "elf bar bc5000 noida",
+      "elf bar moonnight 70k noida",
+    ],
+    deliveryTime: "30 Mins",
+    subtext: "QR Verified Authentic Elf Bar Stock",
+    landmarks: [
+      "Elf Bar Trio 40000 (All 11 Flavors)",
+      "Elf Bar Moonnight 40K & 70K",
+      "Elf Bar Raya D1, D2 & Sobo 40K",
+      "EBCREATE BC5000 US Edition",
+    ],
+    intro:
+      "Get the latest Elf Bar models delivered in Noida within 30 minutes. From the new customizable Elf Bar Trio 40000 and Moonnight 70K to the classic BC5000, every box carries an official scratch QR authentication panel.",
+    faqs: [
+      {
+        q: "How can I verify my Elf Bar in Noida?",
+        a: "Scratch the security hologram on the box and scan the QR code on Elf Bar's official verification portal before use.",
+      },
+    ],
+  },
+  {
+    slug: "disposable-vape-noida",
+    name: "Disposable Vape Noida",
+    title: "Disposable Vape in Noida | 15K to 80K Puffs Free Express Delivery",
+    h1: "Disposable Vapes in Noida – 15,000 to 80,000 Puffs Ready Stock",
+    metaDescription:
+      "Shop high-puff disposable vapes in Noida: Geek Bar 80K, Lost Mary 70K, Crown Bar 60K, Elf Bar Trio 40K & IGET 50K. 30-45 min free doorstep delivery.",
+    keywords: [
+      "disposable vape noida",
+      "buy disposable vape online noida",
+      "40000 puffs vape noida",
+      "80000 puffs vape noida",
+      "best disposable vape in noida",
+    ],
+    deliveryTime: "30-45 Mins",
+    subtext: "Elf Bar, Geek Bar, Lost Mary, Crown Bar & IGET",
+    landmarks: [
+      "Geek Bar Burj 80000 & Lost Mary 70K",
+      "Crown Bar 60K E-Hose X & 40K MegaMax",
+      "Elf Bar Trio 40K & Raya Sobo 40K",
+      "IGET Move 50K & Yuoto Digi 15K",
+    ],
+    intro:
+      "Explore Noida's largest collection of long-lasting disposable vapes with dual-mesh coils, smart screens, and Type-C fast charging. Free 30-45 minute delivery across all sectors.",
+    faqs: [
+      {
+        q: "Which disposable vape lasts the longest?",
+        a: "Geek Bar Burj 80000, Lost Mary Mega 70000, and Elf Bar Moonnight 70K offer the highest puff capacities.",
+      },
+    ],
+  },
+  {
+    slug: "night-vape-delivery-noida",
+    name: "Late Night Vape Delivery Noida",
+    title: "Late Night Vape Delivery in Noida | Open Till Midnight",
+    h1: "Late Night Vape Delivery in Noida – Open Daily Until 12:00 AM",
+    metaDescription:
+      "Need late night vape delivery in Noida? Order Elf Bar, Geek Bar, Crown Bar & IQOS TEREA until midnight with 30-45 min free express delivery.",
+    keywords: [
+      "late night vape delivery noida",
+      "vape shop open late noida",
+      "night vape delivery noida",
+      "midnight vape delivery noida",
+      "24 hour vape noida",
+    ],
+    deliveryTime: "30-45 Mins",
+    subtext: "Evening & Late Night Dispatch Till 11:59 PM",
+    landmarks: [
+      "Sector 18 & Gardens Galleria",
+      "Sector 76, 75, 77 & 78",
+      "Sector 62 & 63 Tech Belt",
+      "Noida Expressway & Greater Noida",
+    ],
+    intro:
+      "Our Noida dispatch riders operate late into the night till 11:59 PM, 7 days a week, so you never run out of flavors. Order via WhatsApp for quick, discreet late-evening doorstep delivery.",
+    faqs: [
+      {
+        q: "Till what time can I order vapes in Noida?",
+        a: "We accept and dispatch express orders daily from 10:00 AM until 11:59 PM across Noida.",
+      },
+    ],
+  },
 ];
 
 export function getLocationBySlug(slug) {

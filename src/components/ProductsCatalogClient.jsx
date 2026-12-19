@@ -41,8 +41,12 @@ export default function ProductsCatalogClient() {
   const { toggleWishlist, isInWishlist } = useWishlist();
   const searchParams = useSearchParams();
   const urlSearch = searchParams?.get("search") || "";
-  const [selectedCategory, setSelectedCategory] = useState("all");
-  const [selectedBrand, setSelectedBrand] = useState("all");
+  const urlCategory = searchParams?.get("category") || "all";
+  const urlBrand = searchParams?.get("brand") || "all";
+  const [selectedCategory, setSelectedCategory] = useState(
+    urlCategory === "nic-salts" ? "eliquids" : urlCategory === "coils" ? "pods" : urlCategory
+  );
+  const [selectedBrand, setSelectedBrand] = useState(urlBrand);
   const [sortBy, setSortBy] = useState("featured");
   const [isSortOpen, setIsSortOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState(urlSearch);
@@ -55,6 +59,20 @@ export default function ProductsCatalogClient() {
       setSearchQuery(urlSearch);
     }
   }, [urlSearch]);
+
+  useEffect(() => {
+    if (urlCategory) {
+      setSelectedCategory(
+        urlCategory === "nic-salts" ? "eliquids" : urlCategory === "coils" ? "pods" : urlCategory
+      );
+    }
+  }, [urlCategory]);
+
+  useEffect(() => {
+    if (urlBrand) {
+      setSelectedBrand(urlBrand);
+    }
+  }, [urlBrand]);
 
   // Handle click outside to close custom sort dropdown
   useEffect(() => {
@@ -111,6 +129,7 @@ export default function ProductsCatalogClient() {
     "Voopoo",
     "Vaporesso",
     "Uwell",
+    "IQOS",
   ];
 
   // Filtering & Sorting

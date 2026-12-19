@@ -2060,7 +2060,1228 @@ export const products = [
           "Super quick 15-min delivery in Sector 76! Authentic Elf Bar D2 with great flavor till the end. Highly recommended Vape Shop Noida.",
       },
     ]
-}
+},
+  {
+    id: 21,
+    slug: "iqos-terea-amber",
+    name: "IQOS TEREA - Amber",
+    brand: "IQOS",
+    badge: "TEREA Amber",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.5,
+    reviewsCount: 145,
+    soldCount: "1.2k+",
+    specs: "10 Packs Carton (200 Sticks) | Rich Roasted Tobacco | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Amber.webp",
+    alt: "IQOS TEREA Amber Noida - 100% Genuine HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Amber delivers a balanced, roasted tobacco blend with subtle woody and nutty notes, engineered exclusively for IQOS ILUMA devices with bladeless SMARTCORE induction heating.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Rich roasted tobacco blend with light woody and nutty undertones",
+      "Designed exclusively for IQOS ILUMA, ILUMA ONE, and ILUMA PRIME",
+      "Zero ash, zero smoke smell, and no blade cleaning required",
+      "30-45 min discreet express delivery across Noida & NCR"
+    ],
+    faqs: [
+      {
+        q: "Which devices are compatible with IQOS TEREA Amber?",
+        a: "TEREA sticks work exclusively with IQOS ILUMA series devices (ILUMA, ILUMA ONE, and ILUMA PRIME) using SMARTCORE induction technology."
+      },
+      {
+        q: "How many sticks are in one IQOS TEREA order?",
+        a: "Each full carton contains 10 individual packs (200 TEREA tobacco sticks in total)."
+      },
+      {
+        q: "How fast is delivery in Noida?",
+        a: "We offer 30-45 minutes free express doorstep delivery across all Noida sectors."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Vikram S.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 18, Noida",
+        comment: "Original sealed carton of TEREA Amber. Delivered in 35 minutes!"
+      },
+      {
+        id: 2,
+        name: "Ankur M.",
+        verified: true,
+        rating: 4,
+        time: "5 days ago",
+        location: "Sector 62, Noida",
+        comment: "Smooth roasted tobacco taste, genuine stock."
+      }
+    ]
+  },
+  {
+    id: 22,
+    slug: "iqos-terea-bronze",
+    name: "IQOS TEREA - Bronze",
+    brand: "IQOS",
+    badge: "TEREA Bronze",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 5.0,
+    reviewsCount: 162,
+    soldCount: "1.4k+",
+    specs: "10 Packs Carton (200 Sticks) | Cocoa & Dried Fruit Notes | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Bronze.webp",
+    alt: "IQOS TEREA Bronze Noida - 100% Genuine HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Bronze offers a warm, full-bodied toasted tobacco flavor enriched with hints of cocoa and dried fruit, crafted for IQOS ILUMA induction devices.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Warm toasted tobacco with rich cocoa and dried fruit aroma",
+      "Compatible with IQOS ILUMA, ILUMA ONE, and ILUMA PRIME",
+      "Clean, bladeless heating with consistent draw every time",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "What does IQOS TEREA Bronze taste like?",
+        a: "It has a rich, warm tobacco base complemented by subtle cocoa and dried fruit notes."
+      },
+      {
+        q: "Is this compatible with older IQOS 3 Duo?",
+        a: "No, TEREA sticks are exclusively made for IQOS ILUMA induction devices."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Rohan K.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 50, Noida",
+        comment: "Best flavor in TEREA lineup. Rich cocoa undertone and fast delivery."
+      }
+    ]
+  },
+  {
+    id: 23,
+    slug: "iqos-terea-purple-wave",
+    name: "IQOS TEREA - Purple Wave",
+    brand: "IQOS",
+    badge: "TEREA Purple Wave",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.7,
+    reviewsCount: 198,
+    soldCount: "1.9k+",
+    specs: "10 Packs Carton (200 Sticks) | Menthol & Wild Berry | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Purple Wave.webp",
+    alt: "IQOS TEREA Purple Wave Noida - Menthol Berry HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Purple Wave pairs crisp cooling menthol with a vibrant forest berry aroma over smooth tobacco, delivering a refreshing draw on IQOS ILUMA devices.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Refreshing menthol cooling with dark wild berry aroma",
+      "Designed exclusively for IQOS ILUMA series devices",
+      "Clean, zero-ash SMARTCORE induction heating",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Does Purple Wave have menthol?",
+        a: "Yes, Purple Wave combines crisp menthol cooling with a sweet dark berry aroma."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Kabir T.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 76, Noida",
+        comment: "My go-to TEREA flavor! Fresh stock and super fast 25-min delivery."
+      }
+    ]
+  },
+  {
+    id: 24,
+    slug: "iqos-terea-silver",
+    name: "IQOS TEREA - Silver",
+    brand: "IQOS",
+    badge: "TEREA Silver",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.8,
+    reviewsCount: 134,
+    soldCount: "1.1k+",
+    specs: "10 Packs Carton (200 Sticks) | Smooth & Light Tobacco | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Silver.webp",
+    alt: "IQOS TEREA Silver Noida - Smooth Light HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Silver is a finely balanced, light roasted tobacco blend with delicate spicy herb notes, ideal for users who prefer a milder, ultra-smooth draw on IQOS ILUMA.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Smooth, light-intensity tobacco with subtle herbal notes",
+      "Compatible with IQOS ILUMA, ILUMA ONE, and ILUMA PRIME",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is TEREA Silver lighter than Amber?",
+        a: "Yes, Silver is milder and smoother in intensity compared to Amber."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Arjun N.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 44, Noida",
+        comment: "Very smooth and light. Original sealed pack delivered quickly."
+      }
+    ]
+  },
+  {
+    id: 25,
+    slug: "iqos-terea-turquoise",
+    name: "IQOS TEREA - Turquoise",
+    brand: "IQOS",
+    badge: "TEREA Turquoise",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.8,
+    reviewsCount: 175,
+    soldCount: "1.6k+",
+    specs: "10 Packs Carton (200 Sticks) | Crisp Menthol & Zesty Spice | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Turquoise.webp",
+    alt: "IQOS TEREA Turquoise Noida - Crisp Menthol HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Turquoise combines a crisp, cooling menthol sensation with lightly toasted tobacco and subtle zesty spice notes for IQOS ILUMA devices.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Crisp menthol freshness with lightly toasted tobacco",
+      "Designed exclusively for IQOS ILUMA induction devices",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How strong is the menthol in TEREA Turquoise?",
+        a: "Turquoise offers a clean, balanced menthol chill without overpowering the light tobacco base."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Neha R.",
+        verified: true,
+        rating: 5,
+        time: "4 days ago",
+        location: "Sector 137, Noida",
+        comment: "Clean menthol taste and authentic product. Great service."
+      }
+    ]
+  },
+  {
+    id: 26,
+    slug: "iqos-terea-sun-pearl",
+    name: "IQOS TEREA - Sun Pearl",
+    brand: "IQOS",
+    badge: "TEREA Sun Pearl",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.8,
+    reviewsCount: 158,
+    soldCount: "1.5k+",
+    specs: "10 Packs Carton (200 Sticks) | Click Capsule Exotic Watermelon Mint | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Sun Pearl.webp",
+    alt: "IQOS TEREA Sun Pearl Noida - Capsule HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Sun Pearl features a crushable flavor capsule inside the filter—enjoy smooth toasted tobacco before clicking, or pop the pearl for a refreshing burst of exotic watermelon and cooling mint.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Interactive flavor capsule: smooth tobacco or burst of watermelon mint",
+      "Designed exclusively for IQOS ILUMA series devices",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Does TEREA Sun Pearl have a click capsule?",
+        a: "Yes, you can crush the pearl in the filter anytime to release an exotic watermelon and menthol burst."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Siddharth V.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 75, Noida",
+        comment: "Love the click capsule! Refreshing watermelon mint flavor."
+      }
+    ]
+  },
+  {
+    id: 27,
+    slug: "iqos-terea-yellow",
+    name: "IQOS TEREA - Yellow",
+    brand: "IQOS",
+    badge: "TEREA Yellow",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.7,
+    reviewsCount: 141,
+    soldCount: "1.2k+",
+    specs: "10 Packs Carton (200 Sticks) | Mellow Tobacco & Zesty Citrus | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Yellow.webp",
+    alt: "IQOS TEREA Yellow Noida - Mellow Citrus HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Yellow offers a mellow, finely balanced tobacco blend lifted by bright, zesty citrus notes for an effortless everyday experience on IQOS ILUMA.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Mellow tobacco profile with subtle zesty citrus aroma",
+      "Compatible with IQOS ILUMA, ILUMA ONE, and ILUMA PRIME",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is TEREA Yellow mentholated?",
+        a: "No, Yellow is a non-menthol mellow tobacco blend with light citrus undertones."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Deepak G.",
+        verified: true,
+        rating: 5,
+        time: "6 days ago",
+        location: "Sector 128, Noida",
+        comment: "Smooth daily driver, genuine carton delivered on time."
+      }
+    ]
+  },
+  {
+    id: 28,
+    slug: "iqos-terea-zing-wave",
+    name: "IQOS TEREA - Zing Wave",
+    brand: "IQOS",
+    badge: "TEREA Zing Wave",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.8,
+    reviewsCount: 152,
+    soldCount: "1.3k+",
+    specs: "10 Packs Carton (200 Sticks) | Tangy Citrus & Cooling Menthol | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Zing Wave.webp",
+    alt: "IQOS TEREA Zing Wave Noida - Citrus Menthol HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Zing Wave delivers a lively fusion of tangy citrus and brisk cooling menthol over a smooth tobacco core, crafted for IQOS ILUMA devices.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Zesty citrus aroma paired with crisp menthol cooling",
+      "Designed exclusively for IQOS ILUMA series devices",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "What flavor is IQOS TEREA Zing Wave?",
+        a: "Zing Wave blends tangy citrus notes with refreshing cooling menthol."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Aman P.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 78, Noida",
+        comment: "Super refreshing citrus menthol hit. Authentic sealed box."
+      }
+    ]
+  },
+  {
+    id: 29,
+    slug: "iqos-terea-summer-wave",
+    name: "IQOS TEREA - Summer Wave",
+    brand: "IQOS",
+    badge: "TEREA Summer Wave",
+    price: 5000,
+    mrp: 5500,
+    discount: "9% OFF",
+    rating: 4.8,
+    reviewsCount: 168,
+    soldCount: "1.5k+",
+    specs: "10 Packs Carton (200 Sticks) | Peach & Cooling Menthol | For IQOS ILUMA",
+    inStock: true,
+    image: "/product2/IQOS TEREA – Summer Wave.webp",
+    alt: "IQOS TEREA Summer Wave Noida - Peach Menthol HeatSticks Express Delivery",
+    category: "pods",
+    puffs: "200 Sticks (10 Packs)",
+    coil: "SMARTCORE Induction System",
+    shape: "Sealed TEREA Carton",
+    charging: "For IQOS ILUMA Devices",
+    description: "IQOS TEREA Summer Wave blends juicy ripe peach notes with a crisp, cooling menthol breeze over smooth tobacco, made exclusively for IQOS ILUMA devices.",
+    keyDetails: [
+      "100% Genuine sealed IQOS TEREA carton (10 packs / 200 sticks)",
+      "Sweet summer peach aroma with refreshing cooling menthol",
+      "Compatible with IQOS ILUMA, ILUMA ONE, and ILUMA PRIME",
+      "30-45 min express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "What does IQOS TEREA Summer Wave taste like?",
+        a: "It combines juicy peach notes with a clean, cooling menthol finish."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Riya S.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 18, Noida",
+        comment: "Peach menthol taste is amazing! Delivered in 30 mins."
+      }
+    ]
+  },
+  {
+    id: 30,
+    slug: "elfbar-trio-40000-peach-ice",
+    name: "Elf Bar Trio 40000 - Peach Ice",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 185,
+    soldCount: "1.8k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image.webp",
+    alt: "Elf Bar Trio 40000 Peach Ice Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Peach Ice lets you customize your vape with adjustable Sour, Icy, and Sweet levels, powered by 4 mesh coils for up to 40,000 ultra-smooth puffs.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils for rich flavor",
+      "Personalized taste control: adjustable Sour, Icy & Sweet",
+      "Fast Type-C charging and clear digital display",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How many puffs does Elf Bar Trio 40000 give?",
+        a: "It delivers up to 40,000 puffs with customizable cooling, sweetness, and sourness."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Karan M.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 18, Noida",
+        comment: "Adjustable icy and sweet buttons are super cool! Peach Ice tastes great."
+      }
+    ]
+  },
+  {
+    id: 31,
+    slug: "elfbar-trio-40000-blueberry-ice",
+    name: "Elf Bar Trio 40000 - Blueberry Ice",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 172,
+    soldCount: "1.6k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Nic/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (1).webp",
+    alt: "Elf Bar Trio 40000 Blueberry Ice Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Blueberry Ice combines sweet ripe blueberries with crisp menthol and customizable taste controls for up to 40,000 puffs.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Nic, Icy, and Sweet levels on device",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is Elf Bar Trio 40000 rechargeable?",
+        a: "Yes, it features fast Type-C charging to last through all 40,000 puffs."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Aryan S.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 62, Noida",
+        comment: "Blueberry Ice is super smooth and lasts really long."
+      }
+    ]
+  },
+  {
+    id: 32,
+    slug: "elfbar-trio-40000-strawberry-ice",
+    name: "Elf Bar Trio 40000 - Strawberry Ice",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 194,
+    soldCount: "2.0k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Nic/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (2).webp",
+    alt: "Elf Bar Trio 40000 Strawberry Ice Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Strawberry Ice delivers sweet garden strawberries with an icy menthol kick and 3-slider taste customization.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Nic, Icy, and Sweet controls",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How fast is delivery in Noida?",
+        a: "We deliver in 30-45 minutes anywhere in Noida."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Tanvi K.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 76, Noida",
+        comment: "Best strawberry ice vape, love the customization."
+      }
+    ]
+  },
+  {
+    id: 33,
+    slug: "elfbar-trio-40000-mix-berry",
+    name: "Elf Bar Trio 40000 - Mix Berry",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 165,
+    soldCount: "1.5k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (3).webp",
+    alt: "Elf Bar Trio 40000 Mix Berry Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Mix Berry blends blackberry, raspberry, and strawberry notes with adjustable Sour, Icy, and Sweet controls.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Sour, Icy, and Sweet levels",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is it authentic Elf Bar stock?",
+        a: "Yes, every box comes factory sealed with an official QR code."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Nikhil V.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 50, Noida",
+        comment: "Rich mixed berry flavor and awesome battery backup."
+      }
+    ]
+  },
+  {
+    id: 34,
+    slug: "elfbar-trio-40000-blue-razz-ice",
+    name: "Elf Bar Trio 40000 - Blue Razz Ice",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 210,
+    soldCount: "2.2k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (4).webp",
+    alt: "Elf Bar Trio 40000 Blue Razz Ice Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Blue Razz Ice brings tangy blue raspberry and crisp ice together with personalized Sour, Icy, and Sweet tuning.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Personalized Sour, Icy & Sweet tuning",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Can I adjust the sourness on Blue Razz Ice?",
+        a: "Yes, dedicated side buttons let you tune Sour, Icy, and Sweet levels independently."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Devansh P.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 137, Noida",
+        comment: "Classic Blue Razz Ice made even better with the sour control!"
+      }
+    ]
+  },
+  {
+    id: 35,
+    slug: "elfbar-trio-40000-strawberry-kiwi",
+    name: "Elf Bar Trio 40000 - Strawberry Kiwi",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 178,
+    soldCount: "1.7k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (5).webp",
+    alt: "Elf Bar Trio 40000 Strawberry Kiwi Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Strawberry Kiwi balances sweet strawberries with tangy kiwi and customizable Sour, Icy, and Sweet levels.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Sour, Icy & Sweet controls",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How do I order in Noida?",
+        a: "Add to cart or click Order on WhatsApp for 30-45 min doorstep delivery."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Meera J.",
+        verified: true,
+        rating: 5,
+        time: "4 days ago",
+        location: "Sector 44, Noida",
+        comment: "Fresh fruity taste, delivered in 30 minutes."
+      }
+    ]
+  },
+  {
+    id: 36,
+    slug: "elfbar-trio-40000-watermelon-ice",
+    name: "Elf Bar Trio 40000 - Watermelon Ice",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 224,
+    soldCount: "2.4k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Nic/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (6).webp",
+    alt: "Elf Bar Trio 40000 Watermelon Ice Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Watermelon Ice serves juicy chilled watermelon with customizable Nic, Icy, and Sweet levels for up to 40,000 puffs.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Nic, Icy & Sweet levels",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is Watermelon Ice very sweet?",
+        a: "You can adjust the sweetness level right on the device to match your preference."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Sahil D.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 18, Noida",
+        comment: "Watermelon Ice is unbeatable. 40K puffs lasts weeks!"
+      }
+    ]
+  },
+  {
+    id: 37,
+    slug: "elfbar-trio-40000-lychee-juicy-peach",
+    name: "Elf Bar Trio 40000 - Lychee Juicy Peach",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 159,
+    soldCount: "1.4k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (7).webp",
+    alt: "Elf Bar Trio 40000 Lychee Juicy Peach Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Lychee Juicy Peach pairs fragrant tropical lychee with ripe sweet peach and 3-way taste customization.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Personalized Sour, Icy & Sweet tuning",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Does Lychee Juicy Peach have cooling?",
+        a: "Yes, and you can increase or decrease the Icy level with the side button."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Ananya R.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 75, Noida",
+        comment: "Super aromatic lychee peach blend, genuine product."
+      }
+    ]
+  },
+  {
+    id: 38,
+    slug: "elfbar-trio-40000-peach-mango-watermelon",
+    name: "Elf Bar Trio 40000 - Peach Mango Watermelon",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 168,
+    soldCount: "1.6k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (8).webp",
+    alt: "Elf Bar Trio 40000 Peach Mango Watermelon Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Peach Mango Watermelon delivers a tropical trifecta of ripe peach, sweet mango, and crisp watermelon with customizable taste.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Sour, Icy & Sweet levels",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How fast is delivery?",
+        a: "30-45 minutes express delivery across Noida."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Harsh T.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 128, Noida",
+        comment: "Tropical mix is amazing, dense clouds with 4 mesh coils."
+      }
+    ]
+  },
+  {
+    id: 39,
+    slug: "elfbar-trio-40000-strawberry-mango",
+    name: "Elf Bar Trio 40000 - Strawberry Mango",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.7,
+    reviewsCount: 149,
+    soldCount: "1.3k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (9).webp",
+    alt: "Elf Bar Trio 40000 Strawberry Mango Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Strawberry Mango fuses sweet strawberries and luscious mango with customizable Sour, Icy, and Sweet sliders.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Sour, Icy & Sweet levels",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is it genuine Elf Bar?",
+        a: "Yes, 100% authentic with verifiable QR code."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Yash K.",
+        verified: true,
+        rating: 5,
+        time: "5 days ago",
+        location: "Sector 62, Noida",
+        comment: "Smooth mango strawberry flavor, quick delivery."
+      }
+    ]
+  },
+  {
+    id: 40,
+    slug: "elfbar-trio-40000-double-mango",
+    name: "Elf Bar Trio 40000 - Double Mango",
+    brand: "ELFBAR",
+    badge: "40K Puffs | Personalized Taste",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 161,
+    soldCount: "1.5k+",
+    specs: "40,000 Puffs | 4 Mesh Coils | Adjustable Sour/Icy/Sweet | Fast Type-C",
+    inStock: true,
+    image: "/product4/image (10).webp",
+    alt: "Elf Bar Trio 40000 Double Mango Noida - 40K Puffs Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "4 Mesh Coils",
+    shape: "Ergonomic Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Trio 40000 Double Mango packs double the rich Alphonso mango flavor with customizable Sour, Icy, and Sweet controls.",
+    keyDetails: [
+      "100% Genuine Elf Bar Trio 40K with scratch QR verification",
+      "Up to 40,000 puffs with 4 mesh coils",
+      "Adjustable Sour, Icy & Sweet levels",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How many puffs does Double Mango offer?",
+        a: "Up to 40,000 puffs with fast Type-C recharging."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Prateek A.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 78, Noida",
+        comment: "Rich mango taste till the very last puff."
+      }
+    ]
+  },
+  {
+    id: 41,
+    slug: "elfbar-moonnight-40k-disposable-vape",
+    name: "Elf Bar Moonnight 40K Disposable Vape",
+    brand: "ELFBAR",
+    badge: "40K Puffs | 3-Level Power",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 192,
+    soldCount: "1.9k+",
+    specs: "40,000 Puffs | 3-Level Adjustable Power | Smart Display | Type-C",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.48 PM.jpeg",
+    alt: "Elf Bar Moonnight 40K Disposable Vape Noida - All Flavors Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "Dual Mesh Coil",
+    shape: "Curved Eclipse Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Moonnight 40K features a sleek eclipse smart display, 3-level adjustable power modes, and up to 40,000 puffs across popular flavors like Miami Mint, Grape Ice, Double Mango, Cola Ice, and Watermelon Ice.",
+    keyDetails: [
+      "100% Genuine Elf Bar Moonnight 40K with scratch QR verification",
+      "3-Level adjustable power output with liquid & battery indicator",
+      "Multiple flavors available (Miami Mint, Grape Ice, Cola Ice, Double Mango & more)",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Can I choose my flavor for Elf Bar Moonnight 40K?",
+        a: "Yes! Message us on WhatsApp or mention your preferred flavor from the available lineup at checkout."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Raghav B.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 18, Noida",
+        comment: "Got Miami Mint in 30 mins. Screen looks super sleek and 3-level mode hits great."
+      }
+    ]
+  },
+  {
+    id: 42,
+    slug: "elfbar-ice-king-30k-blackberry-cranberry",
+    name: "Elf Bar Ice King 30K - Blackberry Cranberry",
+    brand: "ELFBAR",
+    badge: "30K Puffs | 5-Level Coolness",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.8,
+    reviewsCount: 156,
+    soldCount: "1.4k+",
+    specs: "30,000 Puffs | 5 Levels Personalized Coolness | Bite-Friendly Mouthpiece",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.49 PM (1).jpeg",
+    alt: "Elf Bar Ice King 30K Blackberry Cranberry Noida - Express Delivery",
+    category: "disposable",
+    puffs: "30,000 Puffs",
+    coil: "Dual Mesh Coil",
+    shape: "Ergonomic Rounded Box",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Ice King 30K Blackberry Cranberry delivers tart cranberry and sweet blackberry with 5 levels of personalized coolness and a comfortable bite-friendly mouthpiece.",
+    keyDetails: [
+      "100% Genuine Elf Bar Ice King 30K with scratch QR verification",
+      "Up to 30,000 puffs with 5 adjustable ice/coolness levels",
+      "Comfortable bite-friendly mouthpiece & smart display",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "What are the 5 levels on Elf Bar Ice King?",
+        a: "You can step through 5 distinct cooling intensities from mild chill to extreme frost."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Saurabh L.",
+        verified: true,
+        rating: 5,
+        time: "3 days ago",
+        location: "Sector 62, Noida",
+        comment: "5-level ice control is awesome, Blackberry Cranberry tastes super clean."
+      }
+    ]
+  },
+  {
+    id: 43,
+    slug: "elfbar-raya-d1-apple-ice",
+    name: "Elf Bar Raya D1 - Apple Ice",
+    brand: "ELFBAR",
+    badge: "Raya D1 | Apple Ice",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.7,
+    reviewsCount: 148,
+    soldCount: "1.3k+",
+    specs: "13,000 Puffs | Sunit Edition Mesh Coil | E-Liquid & Battery Screen | Type-C",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.49 PM.jpeg",
+    alt: "Elf Bar Raya D1 Apple Ice Noida - Express Delivery",
+    category: "disposable",
+    puffs: "13,000 Puffs",
+    coil: "Sunit Mesh Coil",
+    shape: "Slim Pocket Box",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Raya D1 Apple Ice delivers crisp green apple flavor with a refreshing icy finish, complete with an integrated battery and e-liquid level indicator.",
+    keyDetails: [
+      "100% Genuine Elf Bar Raya D1 with scratch QR verification",
+      "Crisp green apple & cooling menthol blend",
+      "Built-in e-liquid and battery status screen",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is Elf Bar Raya D1 rechargeable?",
+        a: "Yes, it supports fast Type-C recharging."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Nitin G.",
+        verified: true,
+        rating: 5,
+        time: "4 days ago",
+        location: "Sector 76, Noida",
+        comment: "Crisp green apple taste, compact and easy to carry."
+      }
+    ]
+  },
+  {
+    id: 44,
+    slug: "elfbar-raya-sobo-40000-disposable-vape",
+    name: "Elf Bar Raya Sobo 40000 Disposable Vape",
+    brand: "ELFBAR",
+    badge: "40K Puffs | 1100mAh Battery",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 204,
+    soldCount: "2.1k+",
+    specs: "40,000 Puffs | 1100mAh Battery | Normal & Turbo Mode | Interactive Glow",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.54 PM.jpeg",
+    alt: "Elf Bar Raya Sobo 40000 Disposable Vape Noida - Express Delivery",
+    category: "disposable",
+    puffs: "40,000 Puffs",
+    coil: "Dual Mode Mesh Coil",
+    shape: "Interactive Glow Display",
+    charging: "1100mAh Type-C Rechargeable",
+    description: "Elf Bar Raya Sobo 40000 features a massive 1100mAh battery, Normal & Turbo modes, and an interactive glow display across flavors including Strawberry Watermelon, Triple Mango, Cola Ice, Blue Razz Ice, and Blackberry Cranberry.",
+    keyDetails: [
+      "100% Genuine Elf Bar Raya Sobo 40K with scratch QR verification",
+      "Up to 40,000 puffs with 1100mAh long-lasting battery",
+      "Normal & Turbo mode switching + interactive glow screen",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "What flavors are available in Raya Sobo 40000?",
+        a: "Available in Strawberry Watermelon, Strawberry Ice, Lemon Lime, Watermelon Ice, Triple Mango, Cola Ice, Lychee Juicy Peach, Blue Razz Ice, and Blackberry Cranberry."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Kunal M.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 50, Noida",
+        comment: "1100mAh battery lasts days without charging! Turbo mode hits super hard."
+      }
+    ]
+  },
+  {
+    id: 45,
+    slug: "crown-bar-al-fakher-60k-ehose-x-watermelon-kiwi",
+    name: "Crown Bar Al Fakher 60K E-Hose X - Watermelon Kiwi",
+    brand: "CROWN BAR",
+    badge: "60K Puffs | E-Hose X",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 215,
+    soldCount: "2.3k+",
+    specs: "60,000 Puffs | DTL Hookah Style | Dual Mode Digital Screen | Type-C",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.55 PM (1).jpeg",
+    alt: "Crown Bar Al Fakher 60K E-Hose X Watermelon Kiwi Noida - Express Delivery",
+    category: "disposable",
+    puffs: "60,000 Puffs",
+    coil: "Sub-Ohm DTL Mesh",
+    shape: "Hookah E-Hose Style",
+    charging: "Fast Type-C Rechargeable",
+    description: "Crown Bar Al Fakher 60K E-Hose X Watermelon Kiwi delivers authentic shisha-style Direct-To-Lung clouds up to 60,000 puffs with a sleek hookah-inspired grip and digital battery/e-liquid display.",
+    keyDetails: [
+      "100% Genuine Al Fakher Crown Bar 60K E-Hose X",
+      "Massive 60,000 puffs capacity with DTL hookah clouds",
+      "Juicy Watermelon & tangy Kiwi shisha blend",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "Is Crown Bar 60K E-Hose X good for hookah lovers?",
+        a: "Yes, it is engineered for big DTL shisha-style clouds and rich Al Fakher flavor."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Zaid A.",
+        verified: true,
+        rating: 5,
+        time: "2 days ago",
+        location: "Sector 18, Noida",
+        comment: "Insane clouds and real shisha feel! Delivered in 30 minutes."
+      }
+    ]
+  },
+  {
+    id: 46,
+    slug: "elfbar-moonnight-70k-strawberry-kiwi-ice",
+    name: "Elf Bar Moonnight 70K - Strawberry Kiwi Ice",
+    brand: "ELFBAR",
+    badge: "70K Puffs | Eco/Normal/Boost",
+    price: 2700,
+    mrp: 3500,
+    discount: "23% OFF",
+    rating: 4.9,
+    reviewsCount: 230,
+    soldCount: "2.5k+",
+    specs: "70,000 Puffs | 20mL E-Liquid | Eco/Normal/Boost Modes | Type-C",
+    inStock: true,
+    image: "/product4/WhatsApp Image 2026-12-18 at 1.14.55 PM.jpeg",
+    alt: "Elf Bar Moonnight 70K Strawberry Kiwi Ice Noida - Express Delivery",
+    category: "disposable",
+    puffs: "70,000 Puffs",
+    coil: "Triple Mode Mesh",
+    shape: "Eclipse Smart Display",
+    charging: "Fast Type-C Rechargeable",
+    description: "Elf Bar Moonnight 70K Strawberry Kiwi Ice packs an ultra-long-lasting 70,000 puff capacity with Eco, Normal, and Boost power modes and a vibrant Strawberry Kiwi Ice blend.",
+    keyDetails: [
+      "100% Genuine Elf Bar Moonnight 70K with scratch QR verification",
+      "Up to 70,000 puffs with 3 power modes (Eco / Normal / Boost)",
+      "Smart display for real-time liquid and power tracking",
+      "30-45 min free express delivery across Noida"
+    ],
+    faqs: [
+      {
+        q: "How long does Elf Bar Moonnight 70K last?",
+        a: "With up to 70,000 puffs in Eco mode, it can last over a month for regular vapers."
+      }
+    ],
+    reviews: [
+      {
+        id: 1,
+        name: "Kabir S.",
+        verified: true,
+        rating: 5,
+        time: "1 day ago",
+        location: "Sector 137, Noida",
+        comment: "70K puffs is crazy value for 2700! Strawberry Kiwi Ice tastes super fresh."
+      }
+    ]
+  }
 ];
 
 export function getProductBySlug(slug) {

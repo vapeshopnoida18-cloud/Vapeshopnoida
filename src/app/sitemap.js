@@ -34,12 +34,13 @@ export default function sitemap() {
     // Note: terms, privacy-policy, disclaimer are noindex — excluded from sitemap intentionally
   ];
 
-  // 2. All 20 Product Detail Pages
+  // 2. All Product Detail Pages (with Image Sitemap support)
   const productRoutes = products.map((product) => ({
     url: `${baseUrl}/products/${product.slug}`,
     lastModified: now,
     changeFrequency: "weekly",
     priority: 0.85,
+    images: [`${baseUrl}${encodeURI(product.image)}`],
   }));
 
   // 3. Dedicated Local Delivery Landing Pages (Noida Sectors & NCR Hubs)
