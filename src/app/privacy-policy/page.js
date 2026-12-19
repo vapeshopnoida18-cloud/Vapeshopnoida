@@ -11,23 +11,24 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Privacy Policy | Vape Shop Noida - Data Protection & Age Compliance",
   description:
     "Official Privacy Policy of Vape Shop in Noida. Learn how we handle customer order details, discreet express doorstep delivery, 21+ age verification, and data security.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/privacy-policy",
+    canonical: `${SITE_URL}/privacy-policy`,
   },
   openGraph: {
     title: "Privacy Policy | Vape Shop in Noida",
     description:
       "Privacy policy and data protection guidelines for Vape Shop in Noida. Discreet packaging, zero spam, and strict 21+ compliance across Noida & NCR.",
-    url: "https://vapeshopinnoida.com/privacy-policy",
+    url: `${SITE_URL}/privacy-policy`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -47,7 +48,7 @@ export default function PrivacyPolicyPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Privacy Policy - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/privacy-policy",
+    url: `${SITE_URL}/privacy-policy`,
     description:
       "Privacy policy detailing customer data protection, order confidentiality, and age verification for Vape Shop Noida.",
     breadcrumb: {
@@ -57,20 +58,20 @@ export default function PrivacyPolicyPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Privacy Policy",
-          item: "https://vapeshopinnoida.com/privacy-policy",
+          item: `${SITE_URL}/privacy-policy`,
         },
       ],
     },
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(privacySchema) }}
@@ -156,7 +157,7 @@ export default function PrivacyPolicyPage() {
               </li>
               <li className="p-3.5 rounded-2xl bg-gray-50 border border-gray-200/70 flex items-start gap-2.5">
                 <FiCheckCircle className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span><strong>Payment Method:</strong> Choice of Instant UPI (Google Pay, PhonePe, Paytm) or doorstep UPI (Google Pay, PhonePe, Paytm). No financial credentials stored.</span>
+                <span><strong>Payment Method:</strong> Choice of Instant UPI (Google Pay, PhonePe, Paytm) or doorstep QR scan. No financial credentials stored.</span>
               </li>
             </ul>
           </div>
@@ -255,7 +256,7 @@ export default function PrivacyPolicyPage() {
         {/* Quick Help Footer CTA */}
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-sm font-bold text-gray-900">Have questions about order privacy or delivery?</h4>
+            <h2 className="text-sm font-bold text-gray-900">Have questions about order privacy or delivery?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Our support staff is active on WhatsApp 7 days a week.</p>
           </div>
           <a
@@ -269,6 +270,6 @@ export default function PrivacyPolicyPage() {
           </a>
         </div>
       </div>
-    </main>
+    </article>
   );
 }

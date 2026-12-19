@@ -20,22 +20,22 @@ export default function SeoLegalInfo() {
   ];
 
   const trendingSearches = [
-    "Geek Bar Burj 80K",
-    "Yuoto Digi 15000",
-    "Crown Bar 40K MegaMax",
-    "Lost Mary 70K Fullview",
-    "Elf Bar BC5000",
-    "Voopoo Drag H40 Pro",
-    "Vaporesso XROS 5",
-    "Uwell Caliburn A2",
-    "IGET Move 50000",
-    "Nasty Juice Nic Salt",
-    "Vape Delivery Sector 18",
-    "Sector 62 Electronic City",
-    "Sector 137 Expressway",
-    "Atta Market Vape Delivery",
-    "Instant UPI Vapes NCR",
-    "Express Vape Delivery Noida",
+    { label: "Geek Bar Burj 80K", href: "/products/geek-bar-burj-80000-disposable-vape" },
+    { label: "Yuoto Digi 15000", href: "/products/yuoto-digi-15000-disposable-vape" },
+    { label: "Crown Bar 40K MegaMax", href: "/products/crown-bar-40k-megamax-disposable-vape" },
+    { label: "Lost Mary 70K Fullview", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
+    { label: "Elf Bar BC5000", href: "/products/ebcreate-bc5000-disposable-pod-device" },
+    { label: "Voopoo Drag H40 Pro", href: "/products/voopoo-drag-h40-pro-pod-mod-kit" },
+    { label: "Vaporesso XROS 5", href: "/products/vaporesso-xros-5-pod-kit" },
+    { label: "Uwell Caliburn A2", href: "/products/uwell-caliburn-a2-pod-system" },
+    { label: "IGET Move 50000", href: "/products/iget-move-b50000-disposable-vape" },
+    { label: "Nasty Juice Nic Salt", href: "/products/nasty-juice-nic-salt-series-30ml" },
+    { label: "Vape Delivery Sector 18", href: "/vape-delivery/sector-18-noida" },
+    { label: "Sector 62 Electronic City", href: "/vape-delivery/sector-62-noida" },
+    { label: "Sector 137 Expressway", href: "/vape-delivery/sector-137-noida" },
+    { label: "Atta Market Vape Delivery", href: "/vape-delivery/sector-18-noida" },
+    { label: "Sector 76 Silicon City", href: "/vape-delivery/sector-76-noida" },
+    { label: "All Noida Delivery Sectors", href: "/vape-delivery" },
   ];
 
   return (
@@ -81,11 +81,11 @@ export default function SeoLegalInfo() {
           <div className="flex flex-wrap gap-2">
             {trendingSearches.map((item) => (
               <Link
-                key={item}
-                href={`/products?search=${encodeURIComponent(item)}`}
+                key={item.label}
+                href={item.href}
                 className="inline-flex items-center text-xs font-medium text-gray-700 bg-white hover:bg-gray-50 hover:text-[#325f98] hover:border-[#325f98]/50 px-3 py-1.5 rounded-xl border border-gray-200 transition-colors shadow-2xs cursor-pointer"
               >
-                {item}
+                {item.label}
               </Link>
             ))}
           </div>

@@ -1,6 +1,6 @@
-export default function robots() {
-  const baseUrl = "https://vapeshopinnoida.com";
+import { SITE_URL } from "@/data/siteConfig";
 
+export default function robots() {
   return {
     rules: [
       {
@@ -21,8 +21,8 @@ export default function robots() {
         allow: "/",
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
-    host: baseUrl,
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }
 

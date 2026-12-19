@@ -74,14 +74,23 @@ export default function SeoIntro() {
               <span className="text-gray-600 font-normal truncate">All Sectors &amp; NCR Covered</span>
             </div>
 
-            {/* Main H1 Heading for Top 3 Google Ranking */}
+            {/* Main H1 Heading aligned with Page Title */}
             <h1 className="text-xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-snug sm:leading-tight">
-              Vape Shop Noida – #1 Authentic Vapes with 30-45 Min Free Delivery
+              Vape Shop Noida – Original Vapes &amp; 30-Min Free Delivery
             </h1>
 
             {/* Keyword-Rich Content Tailored Exclusively for Noida */}
             <p className="text-xs sm:text-base text-gray-600 leading-relaxed font-normal">
-              Looking for a dependable <strong className="text-gray-900 font-semibold">Vape Shop Noida</strong> or searching for the best <strong className="text-gray-900 font-semibold">Vape Shop in Noida</strong> and trusted <strong className="text-gray-900 font-semibold">smoke shop near me</strong> with fast doorstep delivery? As Noida’s premier destination for original disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET), advanced pod systems, replacement coils, and imported nic salts, we ensure every device arrives with verified scratch-off authentication. Our dedicated express fleet delivers 100% free straight to your society gate or office across <strong className="text-gray-900 font-semibold">Sector 15, Sector 18 (Atta Market), Sector 50, Sector 62, Sector 75, Sector 76, Sector 104, Sector 128, Sector 137, Sector 142</strong>, along the <strong className="text-gray-900 font-semibold">Noida Expressway</strong>, <strong className="text-gray-900 font-semibold">Noida Extension &amp; Greater Noida</strong>, and across <strong className="text-gray-900 font-semibold">Ghaziabad, Delhi &amp; Gurugram</strong> with instant UPI payment.
+              Welcome to <strong className="text-gray-900 font-semibold">Vape Shop Noida</strong>, your trusted local vape store in Noida for 100% original disposable vapes, pod systems, IQOS ILUMA i kits, and imported nic salts. Operating directly from <strong className="text-gray-900 font-semibold">Sector 76 Amarpali Silicon City</strong>, we stock authentic ELFBAR Ice King 40K, IGET Move B50000, Geek Bar, Lost Mary, and VGOD Nic Salt combos with factory scratch-off QR verification. Our express Noida delivery fleet reaches your society gate or office free in 30–45 minutes across{" "}
+              <Link href="/vape-delivery/sector-18-noida" className="text-[#325f98] font-semibold hover:underline">Sector 18</Link>,{" "}
+              <Link href="/vape-delivery/sector-50-noida" className="text-[#325f98] font-semibold hover:underline">Sector 50</Link>,{" "}
+              <Link href="/vape-delivery/sector-62-noida" className="text-[#325f98] font-semibold hover:underline">Sector 62</Link>,{" "}
+              <Link href="/vape-delivery/sector-76-noida" className="text-[#325f98] font-semibold hover:underline">Sector 76</Link>,{" "}
+              <Link href="/vape-delivery/sector-137-noida" className="text-[#325f98] font-semibold hover:underline">Sector 137</Link>,{" "}
+              <Link href="/vape-delivery/greater-noida" className="text-[#325f98] font-semibold hover:underline">Greater Noida</Link>,{" "}
+              <Link href="/vape-delivery/noida-extension" className="text-[#325f98] font-semibold hover:underline">Noida Extension</Link>, and{" "}
+              <Link href="/vape-delivery" className="text-[#325f98] font-semibold hover:underline">all Delhi NCR zones</Link>{" "}
+              with instant UPI payment.
             </p>
 
             {/* Trending Quick Links Badges */}
@@ -128,6 +137,7 @@ export default function SeoIntro() {
 
           {/* Right Column: 2x2 Bento Feature Box (2-cols on Mobile too!) */}
           <div className="lg:col-span-5 grid grid-cols-2 gap-2.5 sm:gap-3.5">
+            <h2 className="sr-only">Why Shop at Vape Shop Noida</h2>
             {bentoFeatures.map((box) => {
               const Icon = box.icon;
               return (

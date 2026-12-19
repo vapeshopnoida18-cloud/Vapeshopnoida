@@ -11,48 +11,41 @@ import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 import { products } from "@/data/products";
 
+import { products } from "@/data/products";
+import { homeFaqs } from "@/data/homeFaqs";
+import { SITE_URL } from "@/data/siteConfig";
+
 export const metadata = {
-  title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+  title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
+  description:
   description:
     "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
-    "vape stores near me",
-    "smoke shop near me",
-    "vape near me",
-    "free vape delivery noida",
+    "vape store noida",
     "vape delivery noida",
     "buy vape online noida",
-    "vape shop near me noida",
-    "vape shop noida sector 18",
-    "vape shop noida sector 62",
-    "vape shop noida sector 76",
-    "vape shop noida sector 137",
-    "vape shop greater noida",
-    "vape delivery ghaziabad",
-    "vape delivery delhi ncr",
-    "vape shop gurugram",
     "disposable vape noida",
-    "geek bar noida",
-    "elf bar noida",
-    "lost mary noida",
-    "iget vape noida",
+    "vape shop sector 18 noida",
+    "vape shop sector 62 noida",
+    "vape shop sector 76 noida",
+    "vape shop greater noida",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com",
+    canonical: SITE_URL,
   },
   openGraph: {
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
     description:
-      "Looking for the best Vape Shop Noida or Vape Shop in Noida? Buy 100% authentic disposable vapes (Elf Bar, Geek Bar, Lost Mary, IGET) & pod mods with 30-45 mins free express delivery across Noida & NCR.",
-    url: "https://vapeshopinnoida.com",
-    siteName: "Vape Shop in Noida",
+      "Vape Shop Noida (Sector 76) – Buy 100% original disposable vapes, Elf Bar, Geek Bar, Lost Mary, IGET, IQOS & pod kits with 30-min free delivery across Noida.",
+    url: SITE_URL,
+    siteName: "Vape Shop Noida",
     locale: "en_IN",
     type: "website",
     images: [
       {
-        url: "https://vapeshopinnoida.com/herobanner/banner3.webp",
+        url: `${SITE_URL}/herobanner/banner3.webp`,
         width: 1600,
         height: 658,
         alt: "Vape Shop Noida - Express 30-45 Mins Free Doorstep Delivery",
@@ -61,40 +54,69 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Shop Noida | Vape Shop in Noida - 30-45 Min Free Delivery",
+    title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
     description:
-      "Buy authentic vapes in Noida with 30-45 min free express doorstep delivery across Sector 18, 62, 76 & Noida. Instant UPI payment.",
-    images: ["https://vapeshopinnoida.com/herobanner/banner3.webp"],
+      "Vape Shop Noida – Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits with 30-min free doorstep delivery across Noida & NCR.",
+    images: [`${SITE_URL}/herobanner/banner3.webp`],
   },
 };
 
 export default function Home() {
-  const homeItemListJsonLd = {
+  const featuredItemListJsonLd = {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "Best Selling Vapes & IQOS TEREA in Noida",
-    numberOfItems: products.length,
-    itemListElement: products.slice(0, 12).map((product, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      url: `https://vapeshopinnoida.com/products/${product.slug}`,
-      name: product.name,
-    })),
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${SITE_URL}/#webpage`,
+        url: SITE_URL,
+        name: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${SITE_URL}/#store` },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/herobanner/banner3.webp`,
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "ItemList",
+        name: "Featured Vape Devices, Disposables, IQOS TEREA & Pods in Noida",
+        numberOfItems: products.length,
+        itemListElement: products.map((p, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          url: `${SITE_URL}/products/${p.slug}`,
+          name: p.name,
+        })),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: homeFaqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.a,
+          },
+        })),
+      },
+    ],
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeItemListJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(featuredItemListJsonLd) }}
       />
       {/* 1. Hero Banner Slider */}
       <HeroSlider />
 
-      {/* 2. Quick Action Features (100% Genuine, 24/7 Call, WhatsApp Order, Top Trending) */}
+      {/* 2. Quick Action Features (100% Genuine, Doorstep UPI, WhatsApp Order, Top Trending) */}
       <QuickFeatures />
 
-      {/* 3. High-Ranking SEO Pillar Intro (#1 Vape Shop Noida, Content, Trending Tags & Trust Cards) */}
+      {/* 3. High-Ranking SEO Pillar Intro with Primary H1 Above Product Grid */}
       <SeoIntro />
 
       {/* 4. Featured Vape Devices & Disposables Product Cards */}

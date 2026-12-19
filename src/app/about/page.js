@@ -13,6 +13,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "About Vape Shop Noida | Sector 76 Authentic Vape Store",
@@ -29,13 +30,13 @@ export const metadata = {
     "disposable vapes noida supplier",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/about",
+    canonical: `${SITE_URL}/about`,
   },
   openGraph: {
     title: "About Us | Vape Shop in Noida - 100% Authentic Vapes & Express Delivery",
     description:
       "Vape Shop in Noida is Gautam Buddha Nagar's trusted destination for genuine disposable vapes, refillable pod mods & nic salts. 30-45 min express dispatch across Noida.",
-    url: "https://vapeshopinnoida.com/about",
+    url: `${SITE_URL}/about`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -56,9 +57,12 @@ export default function AboutPage() {
     "@graph": [
       {
         "@type": "AboutPage",
-        "@id": "https://vapeshopinnoida.com/about#webpage",
-        url: "https://vapeshopinnoida.com/about",
+        "@id": `${SITE_URL}/about#webpage`,
+        url: `${SITE_URL}/about`,
         name: "About Vape Shop Noida",
+        mainEntity: {
+          "@id": `${SITE_URL}/#store`,
+        },
         description:
           "Official About Us page for Vape Shop Noida. Learn about our retail hub at Sector 76 Amarpali Silicon City, authenticity guarantee, and 30-45 min express delivery.",
         breadcrumb: {
@@ -68,68 +72,16 @@ export default function AboutPage() {
               "@type": "ListItem",
               position: 1,
               name: "Home",
-              item: "https://vapeshopinnoida.com",
+              item: SITE_URL,
             },
             {
               "@type": "ListItem",
               position: 2,
               name: "About Us",
-              item: "https://vapeshopinnoida.com/about",
+              item: `${SITE_URL}/about`,
             },
           ],
         },
-      },
-      {
-        "@type": "Store",
-        "@id": "https://vapeshopinnoida.com/#store",
-        name: "Vape Shop Noida",
-        image: "https://vapeshopinnoida.com/logo.webp",
-        url: "https://vapeshopinnoida.com",
-        telephone: "+917419182564",
-        email: "vapeshopnoida18@gmail.com",
-        priceRange: "₹₹",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress:
-            "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
-          addressLocality: "Noida",
-          addressRegion: "Uttar Pradesh",
-          postalCode: "201316",
-          addressCountry: "IN",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: "28.567083",
-          longitude: "77.382062",
-        },
-        openingHoursSpecification: [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday",
-            ],
-            opens: "10:00",
-            closes: "23:59",
-          },
-        ],
-        areaServed: [
-          "Sector 76 Noida",
-          "Amarpali Silicon City",
-          "Sector 18 Noida",
-          "Sector 62 Noida",
-          "Sector 50 Noida",
-          "Sector 137 Noida",
-          "Noida Expressway",
-          "Greater Noida",
-          "Delhi NCR",
-        ],
-        paymentAccepted: "Instant UPI, UPI, Google Pay, PhonePe, Paytm",
       },
     ],
   };
@@ -182,7 +134,7 @@ export default function AboutPage() {
       name: "Nicotine Salt E-Liquids",
       desc: "Smooth throat-hit nic salt formulations imported from renowned international flavor houses.",
       brands: "Nasty Juice, Elfliq Ice King, Tokyo Nic Salts",
-      link: "/products?category=nic-salts",
+      link: "/products?category=eliquids",
     },
     {
       name: "Pods, Coils & Accessories",
@@ -197,11 +149,11 @@ export default function AboutPage() {
     "Adults Only (21+): We strictly enforce age verification and never cater to minors.",
     "Tamper-Proof Packaging: Factory shrink-wrapped packaging so you know your device is untouched.",
     "Fresh Batch Guarantee: E-liquids and pre-filled pods are stored in temperature-controlled conditions.",
-    "Doorstep Verification: Inspect the seal and verify scratch codes before paying via UPI or UPI.",
+    "Doorstep Verification: Inspect the seal and verify scratch codes before paying via UPI.",
   ];
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <div className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
@@ -241,7 +193,8 @@ export default function AboutPage() {
         {/* ========================================================= */}
         {/* 2. FOUR KEY PILLARS / STATS (Clean White Cards) */}
         {/* ========================================================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <section aria-label="Key Store Metrics" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <h2 className="sr-only">Key Store Metrics</h2>
           {stats.map((stat, idx) => {
             const IconComp = stat.icon;
             return (
@@ -266,7 +219,7 @@ export default function AboutPage() {
               </div>
             );
           })}
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* 3. OUR STORY & AUTHENTICITY PROMISE (Large 2-Column Card) */}
@@ -412,7 +365,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="text-xs sm:text-sm text-gray-300 mt-3 leading-relaxed">
-              We cover Sector 76, Sector 18, Sector 62, Sector 137, Noida-Greater Noida Expressway, Pari Chowk, and Greater Noida West with reliable doorstep dispatch. Pay with Instant UPI or UPI after verifying the pack.
+              We cover Sector 76, Sector 18, Sector 62, Sector 137, Noida-Greater Noida Expressway, Pari Chowk, and Greater Noida West with reliable doorstep dispatch. Pay via Instant UPI (GPay, PhonePe, Paytm) after verifying the pack.
             </p>
 
             <div className="pt-6 flex flex-wrap items-center gap-4">
@@ -430,6 +383,6 @@ export default function AboutPage() {
         </div>
 
       </div>
-    </main>
+    </div>
   );
 }

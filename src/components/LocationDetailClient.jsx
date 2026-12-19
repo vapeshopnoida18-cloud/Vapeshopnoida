@@ -23,6 +23,15 @@ export default function LocationDetailClient({ location }) {
   const { addToCart } = useCart();
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
+  const locationIndex = Math.max(
+    0,
+    locations.findIndex((l) => l.slug === location.slug)
+  );
+  const startIdx = (locationIndex * 4) % products.length;
+  const featuredLocationProducts = Array.from({ length: 8 }, (_, idx) => {
+    return products[(startIdx + idx) % products.length];
+  });
+
   const toggleFaq = (idx) => {
     setOpenFaqIndex(openFaqIndex === idx ? null : idx);
   };
@@ -44,7 +53,7 @@ export default function LocationDetailClient({ location }) {
             </li>
             <li>/</li>
             <li>
-              <Link href="/products" className="hover:text-[#325f98] transition-colors">
+              <Link href="/vape-delivery" className="hover:text-[#325f98] transition-colors">
                 Locations
               </Link>
             </li>
@@ -112,7 +121,8 @@ export default function LocationDetailClient({ location }) {
       </section>
 
       {/* 3. Value Props Strip */}
-      <section className="site-section site-container">
+      <section aria-label="Delivery Value Highlights" className="site-section site-container">
+        <h2 className="sr-only">Delivery Highlights in {location.name}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="p-4 sm:p-5 rounded-2xl bg-gray-50 border border-gray-200/80 flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-xl bg-blue-100/60 text-[#325f98] flex items-center justify-center shrink-0">
@@ -161,16 +171,16 @@ export default function LocationDetailClient({ location }) {
             href="/products"
             className="inline-flex items-center gap-1 text-xs font-semibold text-[#325f98] hover:underline"
           >
-            <span>View All 20 Devices</span>
+            <span>View All {products.length} Devices</span>
             <FiArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5">
-          {products.slice(0, 8).map((product) => {
-            const productUrl = getProductUrl(product.slug);
+          {featuredLocationProducts.map((product) => {
+            const productHref = `/products/${product.slug}`;
             const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-              `Hi *Vape Shop Noida*, I want to order *${product.name}* (₹${product.price}) for delivery in *${location.name}*. Please confirm delivery.`
+              `Hi *Vape Shop Noida*, I want to order *${product.name}* (₹${product.price}) for delivery in *${location.name}*. Please confirm delivery.\n🔗 ${getProductUrl(product.slug)}`
             )}`;
 
             return (
@@ -178,7 +188,7 @@ export default function LocationDetailClient({ location }) {
                 key={product.id}
                 className="bg-white rounded-2xl border border-gray-200/85 hover:border-[#325f98]/40 hover:shadow-lg transition-all duration-200 flex flex-col overflow-hidden group"
               >
-                <Link href={productUrl} className="block relative aspect-square bg-gray-50 overflow-hidden">
+                <Link href={productHref} className="block relative aspect-square bg-gray-50 overflow-hidden">
                   <Image
                     src={product.image}
                     alt={product.alt || product.name}
@@ -200,7 +210,7 @@ export default function LocationDetailClient({ location }) {
                     <span className="text-[10px] text-gray-400">({product.reviewsCount})</span>
                   </div>
 
-                  <Link href={productUrl}>
+                  <Link href={productHref}>
                     <h3 className="text-xs sm:text-sm font-bold text-gray-900 group-hover:text-[#325f98] transition-colors line-clamp-2 leading-snug">
                       {product.name}
                     </h3>
@@ -247,7 +257,37 @@ export default function LocationDetailClient({ location }) {
         </div>
       </section>
 
-      {/* 5. Frequently Asked Questions */}
+      {/* 5. Local Dispatch Guide for Location */}
+      <section aria-label={`Express Dispatch Guide for ${location.name}`} className="site-section site-container">
+        <div className="bg-white rounded-3xl border border-gray-200/80 shadow-xs p-5 sm:p-8 md:p-10 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-100 pb-4">
+            <div>
+              <span className="text-[11px] sm:text-xs font-bold text-[#325f98] uppercase tracking-widest block mb-1">
+                LOCAL DISPATCH COVERAGE
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-gray-900 tracking-tight">
+                How Express Vape Delivery Works in {location.name}
+              </h2>
+            </div>
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-3 py-1.5 rounded-full self-start sm:self-auto">
+              <FiClock className="w-3.5 h-3.5" />
+              <span>ETA: {location.deliveryTime}</span>
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p>
+              Orders placed for <strong className="text-gray-900">{location.name}</strong> ({location.subtext}) are packed in plain, tamper-evident boxes and dispatched directly from our Sector 76 Amarpali Silicon City hub. Our dedicated local riders cover major pickup points including{" "}
+              <strong className="text-gray-900">{location.landmarks.join(", ")}</strong> with an average arrival time of <strong className="text-gray-900">{location.deliveryTime}</strong>.
+            </p>
+            <p>
+              Every disposable vape, pod kit, and nic salt bottle arrives factory-sealed with an intact manufacturer scratch-off QR security strip. Before completing your Instant UPI payment (Google Pay, PhonePe, Paytm, or BHIM QR), you can inspect the outer seal and verify authenticity directly on the brand portal.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Frequently Asked Questions */}
       <section className="site-section site-container">
         <div className="bg-gray-50/70 rounded-3xl border border-gray-200/80 p-5 sm:p-8 md:p-10">
           <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">

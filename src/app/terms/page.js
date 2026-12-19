@@ -12,23 +12,24 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Terms & Conditions | Vape Shop Noida - Ordering & Delivery Policies",
   description:
     "Official Terms and Conditions for ordering vapes, pod kits, and e-liquids at Vape Shop in Noida. Details on 21+ age eligibility, 30-45 mins express dispatch, UPI, and return policy.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/terms",
+    canonical: `${SITE_URL}/terms`,
   },
   openGraph: {
     title: "Terms & Conditions | Vape Shop in Noida",
     description:
       "Review the official terms of service for Vape Shop in Noida. Express 30-45 min delivery, authentic sealed products, and UPI guidelines.",
-    url: "https://vapeshopinnoida.com/terms",
+    url: `${SITE_URL}/terms`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -48,7 +49,7 @@ export default function TermsPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Terms & Conditions - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/terms",
+    url: `${SITE_URL}/terms`,
     description:
       "Terms and conditions for Vape Shop Noida covering order processing, 30-45 min delivery, UPI payments, and 21+ age compliance.",
     breadcrumb: {
@@ -58,20 +59,20 @@ export default function TermsPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Terms & Conditions",
-          item: "https://vapeshopinnoida.com/terms",
+          item: `${SITE_URL}/terms`,
         },
       ],
     },
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(termsSchema) }}
@@ -249,7 +250,7 @@ export default function TermsPage() {
         {/* Quick Help Footer CTA */}
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-sm font-bold text-gray-900">Need immediate assistance with an order?</h4>
+            <h2 className="text-sm font-bold text-gray-900">Need immediate assistance with an order?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Contact our Noida customer support desk directly on WhatsApp.</p>
           </div>
           <a
@@ -263,6 +264,6 @@ export default function TermsPage() {
           </a>
         </div>
       </div>
-    </main>
+    </article>
   );
 }

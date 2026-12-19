@@ -1,6 +1,6 @@
-import { Suspense } from "react";
 import ProductsCatalogClient from "@/components/ProductsCatalogClient";
 import { products } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Buy Disposable Vapes & IQOS TEREA in Noida | Vape Shop Noida",
@@ -25,13 +25,13 @@ export const metadata = {
     "vape delivery noida sector 76",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/products",
+    canonical: `${SITE_URL}/products`,
   },
   openGraph: {
     title: "All Vape Devices, IQOS TEREA & Disposables | Vape Shop in Noida",
     description:
       "Browse disposable vapes, IQOS TEREA sticks, refillable pod kits & nic salts at Vape Shop in Noida. 100% authentic with free 30-45 mins express delivery across Noida & NCR.",
-    url: "https://vapeshopinnoida.com/products",
+    url: `${SITE_URL}/products`,
     siteName: "Vape Shop in Noida",
     images: [
       {
@@ -58,7 +58,7 @@ export default function ProductsPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "Vape Products Catalog - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/products",
+    url: `${SITE_URL}/products`,
     description:
       "Official collection of disposable vapes, IQOS TEREA sticks, pod systems, and e-liquids delivered in Noida with free 30-45 mins express shipping.",
     mainEntity: {
@@ -74,14 +74,12 @@ export default function ProductsPage() {
   };
 
   return (
-    <main>
+    <div className="bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(catalogJsonLd) }}
       />
-      <Suspense fallback={<div className="min-h-screen bg-white" />}>
-        <ProductsCatalogClient />
-      </Suspense>
-    </main>
+      <ProductsCatalogClient />
+    </div>
   );
 }

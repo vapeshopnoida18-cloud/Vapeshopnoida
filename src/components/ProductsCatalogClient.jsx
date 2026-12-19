@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useEffect, useRef } from "react";
+import { useState, useMemo, useEffect, useRef, useCallback, Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -36,29 +36,43 @@ const sortOptions = [
   { id: "rating", label: "Highest Rated" },
 ];
 
+function normalizeCategoryParam(cat) {
+  if (cat === "disposable") return "disposable";
+  if (cat === "pods" || cat === "coils") return "pods";
+  if (cat === "eliquids" || cat === "eliquid" || cat === "nic-salts") return "eliquids";
+  return "all";
+}
+
+function CatalogQuerySync({ onSync }) {
+  const searchParams = useSearchParams();
+  const urlSearch = searchParams?.get("search") || "";
+  const urlCategory = (searchParams?.get("category") || "").toLowerCase();
+  const urlBrand = searchParams?.get("brand") || "all";
+
+  useEffect(() => {
+    onSync(urlSearch, normalizeCategoryParam(urlCategory), urlBrand);
+  }, [urlSearch, urlCategory, urlBrand, onSync]);
+
+  return null;
+}
+
 export default function ProductsCatalogClient() {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
-  const searchParams = useSearchParams();
-  const urlSearch = searchParams?.get("search") || "";
-  const urlCategory = searchParams?.get("category") || "all";
-  const urlBrand = searchParams?.get("brand") || "all";
-  const [selectedCategory, setSelectedCategory] = useState(
-    urlCategory === "nic-salts" ? "eliquids" : urlCategory === "coils" ? "pods" : urlCategory
-  );
-  const [selectedBrand, setSelectedBrand] = useState(urlBrand);
+  const [selectedCategory, setSelectedCategory] = useState("all");
+  const [selectedBrand, setSelectedBrand] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
   const [isSortOpen, setIsSortOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState(urlSearch);
+  const [searchQuery, setSearchQuery] = useState("");
   const [quantities, setQuantities] = useState({});
 
   const sortDropdownRef = useRef(null);
 
-  useEffect(() => {
-    if (urlSearch !== undefined) {
-      setSearchQuery(urlSearch);
-    }
-  }, [urlSearch]);
+  const handleQuerySync = useCallback((nextSearch, nextCategory, nextBrand) => {
+    setSearchQuery(nextSearch);
+    setSelectedCategory(nextCategory);
+    if (nextBrand) setSelectedBrand(nextBrand);
+  }, []);
 
   useEffect(() => {
     if (urlCategory) {
@@ -97,7 +111,10 @@ export default function ProductsCatalogClient() {
       disposable: products.filter((p) => p.category === "disposable").length,
       pods: products.filter((p) => p.category === "pods").length,
       eliquids: products.filter(
-        (p) => p.category === "eliquids" || p.category === "nic-salts"
+        (p) =>
+          p.category === "eliquids" ||
+          p.category === "eliquid" ||
+          p.category === "nic-salts"
       ).length,
     };
   }, []);
@@ -120,12 +137,14 @@ export default function ProductsCatalogClient() {
   // Distinct popular brands
   const popularBrands = [
     "All Brands",
+    "IGET",
+    "Elf Bar",
+    "IQOS",
+    "VGOD",
     "Geek Bar",
     "Lost Mary",
     "Yuoto",
-    "Elf Bar",
     "Crown Bar",
-    "IGET",
     "Voopoo",
     "Vaporesso",
     "Uwell",
@@ -154,16 +173,26 @@ export default function ProductsCatalogClient() {
     const matchCategory = (p) => {
       if (selectedCategory === "all") return true;
       if (selectedCategory === "eliquids") {
-        return p.category === "eliquids" || p.category === "nic-salts";
+        return (
+          p.category === "eliquids" ||
+          p.category === "eliquid" ||
+          p.category === "nic-salts"
+        );
       }
       return p.category === selectedCategory;
     };
 
     const matchBrand = (p) => {
       if (selectedBrand === "all" || selectedBrand === "All Brands") return true;
+      const target = selectedBrand.toLowerCase();
+      const targetNoSpace = target.replace(/\s+/g, "");
+      const brandLower = p.brand.toLowerCase();
+      const nameLower = p.name.toLowerCase();
       return (
-        p.brand.toLowerCase().includes(selectedBrand.toLowerCase()) ||
-        p.name.toLowerCase().includes(selectedBrand.toLowerCase())
+        brandLower.includes(target) ||
+        brandLower.replace(/\s+/g, "").includes(targetNoSpace) ||
+        nameLower.includes(target) ||
+        nameLower.replace(/\s+/g, "").includes(targetNoSpace)
       );
     };
 
@@ -245,6 +274,9 @@ export default function ProductsCatalogClient() {
 
   return (
     <div className="bg-white min-h-screen text-gray-900 pb-12">
+      <Suspense fallback={null}>
+        <CatalogQuerySync onSync={handleQuerySync} />
+      </Suspense>
       {/* ========================================================= */}
       {/* 1. TOP HEADER (Standard Global Typography & Responsive Fit) */}
       {/* ========================================================= */}
@@ -502,9 +534,9 @@ export default function ProductsCatalogClient() {
             <div className="w-14 h-14 rounded-2xl bg-gray-200/60 text-gray-500 flex items-center justify-center mx-auto mb-3">
               <FiSearch className="w-7 h-7" />
             </div>
-            <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-1">
+            <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-1">
               No products found for &quot;{searchQuery || selectedBrand}&quot;
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-gray-500 max-w-md mx-auto mb-5 leading-relaxed">
               We may still have this vape model or an alternative flavor available in our Sector 76 dispatch hub.
             </p>
@@ -535,9 +567,9 @@ export default function ProductsCatalogClient() {
                 <span className="text-[11px] font-bold text-[#325f98] uppercase tracking-wider block">
                   RECOMMENDED NOIDA BESTSELLERS
                 </span>
-                <h4 className="text-sm sm:text-base font-extrabold text-gray-900">
+                <h3 className="text-sm sm:text-base font-extrabold text-gray-900">
                   Popular Vapes In Stock for Express Delivery
-                </h4>
+                </h3>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
                 {products.slice(0, 4).map((product) => renderProductCard(product))}
@@ -590,10 +622,10 @@ export default function ProductsCatalogClient() {
             <div className="bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/70">
               <h3 className="font-bold text-gray-900 mb-1.5 flex items-center gap-1.5">
                 <FiCreditCard className="w-4 h-4 text-amber-600" />
-                <span>Cash on Delivery &amp; Doorstep UPI</span>
+                <span>Instant UPI &amp; Doorstep QR Payment</span>
               </h3>
               <p className="text-gray-500 leading-relaxed">
-                Inspect your sealed tamper-evident packaging before payment. Pay conveniently in cash or via GPay, PhonePe, or Paytm scanner at your doorstep.
+                Inspect your sealed tamper-evident packaging before payment. Pay conveniently via Google Pay, PhonePe, Paytm, or UPI QR scanner at your doorstep.
               </p>
             </div>
           </div>

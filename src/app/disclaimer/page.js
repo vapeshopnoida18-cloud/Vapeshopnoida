@@ -10,23 +10,24 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Disclaimer & Legal Notice | Vape Shop Noida - Statutory Health Warning",
   description:
     "Official Disclaimer and Statutory Health Notice for Vape Shop in Noida. Important nicotine health warnings, PECA Act 2019 legal information, and adult consumer guidance.",
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
   alternates: {
-    canonical: "https://vapeshopinnoida.com/disclaimer",
+    canonical: `${SITE_URL}/disclaimer`,
   },
   openGraph: {
     title: "Disclaimer & Legal Notice | Vape Shop in Noida",
     description:
       "Statutory health warning and legal notice regarding nicotine products and electronic cigarettes at Vape Shop in Noida.",
-    url: "https://vapeshopinnoida.com/disclaimer",
+    url: `${SITE_URL}/disclaimer`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -46,7 +47,7 @@ export default function DisclaimerPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Disclaimer & Legal Notice - Vape Shop Noida",
-    url: "https://vapeshopinnoida.com/disclaimer",
+    url: `${SITE_URL}/disclaimer`,
     description:
       "Official statutory disclaimer, health notice, and regulatory information for Vape Shop Noida.",
     breadcrumb: {
@@ -56,20 +57,20 @@ export default function DisclaimerPage() {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://vapeshopinnoida.com",
+          item: SITE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Disclaimer",
-          item: "https://vapeshopinnoida.com/disclaimer",
+          item: `${SITE_URL}/disclaimer`,
         },
       ],
     },
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
+    <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(disclaimerSchema) }}
@@ -253,7 +254,7 @@ export default function DisclaimerPage() {
         {/* Quick Help Footer CTA */}
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-sm font-bold text-gray-900">Have questions about device safety or compatibility?</h4>
+            <h2 className="text-sm font-bold text-gray-900">Have questions about device safety or compatibility?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Chat directly with our customer helpline on WhatsApp.</p>
           </div>
           <a
@@ -267,6 +268,6 @@ export default function DisclaimerPage() {
           </a>
         </div>
       </div>
-    </main>
+    </article>
   );
 }

@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { locations, getLocationBySlug } from "@/data/locations";
+import { SITE_URL } from "@/data/siteConfig";
 import LocationDetailClient from "@/components/LocationDetailClient";
 
 export function generateStaticParams() {
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const pageUrl = `https://vapeshopinnoida.com/vape-delivery/${location.slug}`;
+  const pageUrl = `${SITE_URL}/vape-delivery/${location.slug}`;
 
   return {
     title: location.title,
@@ -32,10 +33,10 @@ export async function generateMetadata({ params }) {
       title: location.title,
       description: location.metaDescription,
       url: pageUrl,
-      siteName: "Vape Shop in Noida",
+      siteName: "Vape Shop Noida",
       images: [
         {
-          url: "/herobanner/banner3.webp",
+          url: `${SITE_URL}/herobanner/banner3.webp`,
           width: 1600,
           height: 658,
           alt: location.h1,
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }) {
       card: "summary_large_image",
       title: location.title,
       description: location.metaDescription,
-      images: ["/herobanner/banner3.webp"],
+      images: [`${SITE_URL}/herobanner/banner3.webp`],
     },
   };
 }
@@ -61,62 +62,46 @@ export default async function LocationPage({ params }) {
     notFound();
   }
 
-  const pageUrl = `https://vapeshopinnoida.com/vape-delivery/${location.slug}`;
+  const pageUrl = `${SITE_URL}/vape-delivery/${location.slug}`;
 
-  // Structured Data: LocalBusiness
+  // Structured Data: WebPage + Express Delivery Service linked to canonical Store NAP (avoids duplicate LocalBusiness nodes across 35 sector pages)
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "Store",
-    name: `Vape Shop Noida – ${location.name}`,
-    image: "https://vapeshopinnoida.com/herobanner/banner3.webp",
-    url: pageUrl,
-    telephone: "+917419182564",
-    priceRange: "₹₹",
-    currenciesAccepted: "INR",
-    paymentAccepted: "Instant UPI, Google Pay, PhonePe, Paytm, QR Code Online Payment",
-    description: location.metaDescription,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress:
-        "Shop no 38,39, Lower Ground Floor, Street 76 Market, Amarpali Silicon City, Sector 76",
-      addressLocality: "Noida",
-      addressRegion: "Uttar Pradesh",
-      postalCode: "201301",
-      addressCountry: "IN",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: "28.5672",
-      longitude: "77.3850",
-    },
-    openingHoursSpecification: [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        opens: "00:00",
-        closes: "23:59",
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: location.title,
+        description: location.metaDescription,
+        isPartOf: {
+          "@id": `${SITE_URL}/#website`,
+        },
+        about: {
+          "@id": `${SITE_URL}/#store`,
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "Service",
+        name: `Express Vape Delivery in ${location.name}`,
+        serviceType: "Express Doorstep Vape Delivery",
+        provider: {
+          "@id": `${SITE_URL}/#store`,
+        },
+        areaServed: {
+          "@type": "Place",
+          name: location.name,
+        },
+        description: location.metaDescription,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "INR",
+          description: `Free ${location.deliveryTime} express delivery in ${location.name}`,
+        },
       },
     ],
-    areaServed: {
-      "@type": "Place",
-      name: location.name,
-    },
-    hasMerchantReturnPolicy: {
-      "@type": "MerchantReturnPolicy",
-      applicableCountry: "IN",
-      returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
-      merchantReturnDays: 2,
-      returnMethod: "https://schema.org/ReturnByMail",
-      returnFees: "https://schema.org/FreeReturn",
-    },
   };
 
   // Structured Data: FAQPage
@@ -142,13 +127,13 @@ export default async function LocationPage({ params }) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vapeshopinnoida.com",
+        item: SITE_URL,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Delivery Areas",
-        item: "https://vapeshopinnoida.com/products",
+        item: `${SITE_URL}/vape-delivery`,
       },
       {
         "@type": "ListItem",

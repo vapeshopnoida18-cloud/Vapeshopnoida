@@ -1,4 +1,5 @@
 import ContactClient from "./ContactClient";
+import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
   title: "Contact Vape Shop Noida | Sector 76 Store & WhatsApp Helpline",
@@ -16,13 +17,13 @@ export const metadata = {
     "vape delivery ncr contact",
   ],
   alternates: {
-    canonical: "https://vapeshopinnoida.com/contact",
+    canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
     title: "Contact Us | Vape Shop in Noida Sector 76 - Express Delivery & Store Support",
     description:
       "Get in touch with Vape Shop in Noida at Sector 76, Amarpali Silicon City. Express 30-45 min vape delivery across all Noida sectors. WhatsApp: +91 74191 82564.",
-    url: "https://vapeshopinnoida.com/contact",
+    url: `${SITE_URL}/contact`,
     siteName: "Vape Shop in Noida",
     locale: "en_IN",
     type: "website",
@@ -41,9 +42,12 @@ export default function ContactPage() {
     "@graph": [
       {
         "@type": "ContactPage",
-        "@id": "https://vapeshopinnoida.com/contact#webpage",
-        url: "https://vapeshopinnoida.com/contact",
+        "@id": `${SITE_URL}/contact#webpage`,
+        url: `${SITE_URL}/contact`,
         name: "Contact Vape Shop Noida",
+        mainEntity: {
+          "@id": `${SITE_URL}/#store`,
+        },
         description:
           "Official contact page and retail hub of Vape Shop Noida in Sector 76 Amarpali Silicon City.",
         breadcrumb: {
@@ -53,73 +57,20 @@ export default function ContactPage() {
               "@type": "ListItem",
               position: 1,
               name: "Home",
-              item: "https://vapeshopinnoida.com",
+              item: SITE_URL,
             },
             {
               "@type": "ListItem",
               position: 2,
               name: "Contact Us",
-              item: "https://vapeshopinnoida.com/contact",
+              item: `${SITE_URL}/contact`,
             },
           ],
         },
       },
       {
-        "@type": "Store",
-        "@id": "https://vapeshopinnoida.com/#store",
-        name: "Vape Shop Noida",
-        image: "https://vapeshopinnoida.com/logo.webp",
-        url: "https://vapeshopinnoida.com",
-        telephone: "+917419182564",
-        email: "vapeshopnoida18@gmail.com",
-        priceRange: "₹₹",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress:
-            "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
-          addressLocality: "Noida",
-          addressRegion: "Uttar Pradesh",
-          postalCode: "201316",
-          addressCountry: "IN",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: "28.567083",
-          longitude: "77.382062",
-        },
-        openingHoursSpecification: [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday",
-            ],
-            opens: "10:00",
-            closes: "23:59",
-          },
-        ],
-        areaServed: [
-          "Noida Sector 76",
-          "Amarpali Silicon City",
-          "Noida Sector 18",
-          "Noida Sector 62",
-          "Noida Sector 50",
-          "Noida Sector 75",
-          "Noida Sector 137",
-          "Noida-Greater Noida Expressway",
-          "Greater Noida",
-          "Delhi NCR",
-        ],
-        paymentAccepted: "Instant UPI, UPI, Google Pay, PhonePe, Paytm",
-      },
-      {
         "@type": "FAQPage",
-        "@id": "https://vapeshopinnoida.com/contact#faq",
+        "@id": `${SITE_URL}/contact#faq`,
         mainEntity: [
           {
             "@type": "Question",
@@ -159,12 +110,12 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc]">
+    <div className="min-h-screen bg-[#f8fafc]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
       />
       <ContactClient />
-    </main>
+    </div>
   );
 }

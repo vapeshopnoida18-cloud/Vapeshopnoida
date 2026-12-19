@@ -19,14 +19,14 @@ import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 const sectorsList = [
-  { name: "Sector 76 & Amarpali Silicon City", subtext: "Central Hub", time: "30-45 mins", badge: "Direct Hub" },
-  { name: "Sector 74, 75 & Spectrum Metro", subtext: "Nearby Zone", time: "35-50 mins", badge: "Adjacent" },
-  { name: "Sector 50 & Central Noida", subtext: "Central Sector", time: "40-50 mins", badge: "Express" },
-  { name: "Sector 18 & Atta Market", subtext: "Commercial Hub", time: "45-60 mins", badge: "Popular" },
-  { name: "Sector 62 & Electronic City", subtext: "Corporate Zone", time: "45-60 mins", badge: "Active" },
-  { name: "Sector 137 & Advant Navis", subtext: "Expressway Belt", time: "40-60 mins", badge: "Expressway" },
-  { name: "Greater Noida West (Noida Ext.)", subtext: "Residential Belt", time: "30-45 mins", badge: "Fast Route" },
-  { name: "Pari Chowk & Greater Noida", subtext: "Extended Reach", time: "30-45 mins", badge: "Available" },
+  { name: "Sector 76 & Amarpali Silicon City", slug: "sector-76-noida", subtext: "Central Hub", time: "15-20 mins", badge: "Direct Hub" },
+  { name: "Sector 74, 75 & Spectrum Metro", slug: "sector-75-noida", subtext: "Nearby Zone", time: "15-25 mins", badge: "Adjacent" },
+  { name: "Sector 50 & Central Noida", slug: "sector-50-noida", subtext: "Central Sector", time: "25-30 mins", badge: "Express" },
+  { name: "Sector 18 & Atta Market", slug: "sector-18-noida", subtext: "Commercial Hub", time: "30 mins", badge: "Popular" },
+  { name: "Sector 62 & Electronic City", slug: "sector-62-noida", subtext: "Corporate Zone", time: "35 mins", badge: "Active" },
+  { name: "Sector 137 & Advant Navis", slug: "sector-137-noida", subtext: "Expressway Belt", time: "30-40 mins", badge: "Expressway" },
+  { name: "Greater Noida West (Noida Ext.)", slug: "noida-extension", subtext: "Residential Belt", time: "35-45 mins", badge: "Fast Route" },
+  { name: "Pari Chowk & Greater Noida", slug: "greater-noida", subtext: "Extended Reach", time: "40-50 mins", badge: "Available" },
 ];
 
 const contactFaqs = [
@@ -36,7 +36,7 @@ const contactFaqs = [
   },
   {
     q: "Can I order via WhatsApp and pay Instant UPI (Google Pay, PhonePe, Paytm)?",
-    a: "Yes! 100% of orders placed through WhatsApp or phone can be paid via Instant UPI (Google Pay, PhonePe, Paytm) or doorstep UPI (Google Pay, PhonePe, Paytm). You only pay after inspecting the package at your door.",
+    a: "Yes! 100% of orders placed through WhatsApp can be paid via Instant UPI (Google Pay, PhonePe, Paytm, BHIM QR scan). You only pay after inspecting the factory seal at your door.",
   },
   {
     q: "Are all vape devices 100% genuine with scratch QR codes?",
@@ -53,17 +53,17 @@ const contactFaqs = [
 ];
 
 const topKeywords = [
-  "Vape Shop Noida",
-  "Vape Shop Sector 76 Noida",
-  "Amarpali Silicon City Vape Store",
-  "Vape Delivery Sector 18",
-  "Instant UPI Vapes Noida",
-  "Geek Bar Burj 80000 Noida",
-  "Lost Mary 70K Noida",
-  "Yuoto Digi 15000 Noida",
-  "Elf Bar BC5000 Noida",
-  "Vape Shop Near Me Noida",
-  "Late Night Vape Delivery NCR",
+  { label: "Vape Shop Noida", href: "/" },
+  { label: "Vape Shop Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
+  { label: "Amarpali Silicon City Store", href: "/vape-delivery/sector-76-noida" },
+  { label: "Vape Delivery Sector 18", href: "/vape-delivery/sector-18-noida" },
+  { label: "Vape Delivery Sector 62", href: "/vape-delivery/sector-62-noida" },
+  { label: "Geek Bar Burj 80000 Noida", href: "/products/geek-bar-burj-80000-disposable-vape" },
+  { label: "Lost Mary 70K Noida", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
+  { label: "Yuoto Digi 15000 Noida", href: "/products/yuoto-digi-15000-disposable-vape" },
+  { label: "Elf Bar BC5000 Noida", href: "/products/ebcreate-bc5000-disposable-pod-device" },
+  { label: "All Disposable Vapes Noida", href: "/products?category=disposable" },
+  { label: "All Noida Delivery Areas", href: "/vape-delivery" },
 ];
 
 export default function ContactClient() {
@@ -106,7 +106,8 @@ export default function ContactClient() {
         {/* ========================================================= */}
         {/* 2. THREE CONTACT CHANNELS (Modern Cards with Clear CTAs) */}
         {/* ========================================================= */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+        <section aria-label="Direct Contact Channels" className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <h2 className="sr-only">Direct Contact Channels</h2>
           {/* Card 1: WhatsApp Priority Desk */}
           <div className="bg-white rounded-3xl border border-gray-200/80 hover:border-emerald-500/60 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-xl transition-all duration-200 p-6 flex flex-col justify-between">
             <div>
@@ -214,7 +215,7 @@ export default function ContactClient() {
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* ========================================================= */}
         {/* 3. STORE LOCATION DETAILS + LIVE GOOGLE MAP (BIG WHITE CARD) */}
@@ -336,17 +337,17 @@ export default function ContactClient() {
                       {sec.time}
                     </span>
                   </div>
-                  <h4 className="text-xs sm:text-sm font-bold text-gray-900 mb-0.5">{sec.name}</h4>
+                  <h3 className="text-xs sm:text-sm font-bold text-gray-900 mb-0.5">{sec.name}</h3>
                   <p className="text-[11px] text-gray-500">{sec.subtext} • Free Delivery & Instant UPI</p>
                 </div>
 
                 <div className="pt-3 mt-3 border-t border-gray-200/60 flex items-center justify-between">
                   <span className="text-[10px] text-emerald-600 font-semibold">100% Genuine</span>
                   <Link
-                    href={`/products?search=${encodeURIComponent(sec.name.split(" ")[0])}`}
+                    href={`/vape-delivery/${sec.slug}`}
                     className="text-[11px] text-[#325f98] hover:underline font-bold inline-flex items-center gap-1"
                   >
-                    <span>Order</span>
+                    <span>Explore {sec.name.split(" ")[0]} {sec.name.split(" ")[1]}</span>
                     <FiArrowRight className="w-3 h-3" />
                   </Link>
                 </div>
@@ -363,9 +364,9 @@ export default function ContactClient() {
             <span className="text-[11px] sm:text-xs font-bold text-[#325f98] uppercase tracking-widest block mb-1">
               STORE &amp; DELIVERY FAQS
             </span>
-            <h3 className="text-xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
+            <h2 className="text-xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
               Frequently Asked Questions
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-gray-500 mt-2">
               Common questions regarding store timings, delivery speeds, and payments in Noida.
             </p>
@@ -409,18 +410,18 @@ export default function ContactClient() {
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_4px_20px_rgb(0,0,0,0.02)] p-6 sm:p-8">
           <div className="flex items-center gap-2 mb-3">
             <span className="w-2 h-2 rounded-full bg-[#325f98]" />
-            <h4 className="text-[11px] font-bold text-gray-500 uppercase tracking-wider">
+            <h2 className="text-[11px] font-bold text-gray-500 uppercase tracking-wider">
               Trending Google Searches in Noida &amp; NCR:
-            </h4>
+            </h2>
           </div>
           <div className="flex flex-wrap gap-2">
             {topKeywords.map((kw, idx) => (
               <Link
                 key={idx}
-                href="/products"
+                href={kw.href}
                 className="text-[11px] bg-gray-50 hover:bg-blue-50 border border-gray-200 hover:border-blue-200 text-gray-600 hover:text-[#325f98] px-3 py-1.5 rounded-lg transition-colors font-medium"
               >
-                {kw}
+                {kw.label}
               </Link>
             ))}
           </div>

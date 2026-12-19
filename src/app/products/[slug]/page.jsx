@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { products, getProductBySlug } from "@/data/products";
+import { SITE_URL } from "@/data/siteConfig";
 import ProductDetailClient from "@/components/ProductDetailClient";
 
 export function generateStaticParams() {
@@ -34,12 +35,12 @@ export async function generateMetadata({ params }) {
       "disposable vape noida",
     ],
     alternates: {
-      canonical: `https://vapeshopinnoida.com/products/${product.slug}`,
+      canonical: `${SITE_URL}/products/${product.slug}`,
     },
     openGraph: {
       title: `${product.name} | Vape Shop in Noida`,
       description: `Buy authentic ${product.name} in Noida with 30-45 mins free express delivery across Noida & NCR.`,
-      url: `https://vapeshopinnoida.com/products/${product.slug}`,
+      url: `${SITE_URL}/products/${product.slug}`,
       siteName: "Vape Shop in Noida",
       images: [
         {
@@ -69,20 +70,23 @@ export default async function ProductDetailPage({ params }) {
     notFound();
   }
 
+  const currentIdx = products.findIndex((p) => p.slug === slug);
   const sameCategory = products.filter(
     (p) => p.slug !== slug && (p.brand === product.brand || p.category === product.category)
   );
-  const others = products.filter(
+  const otherProducts = products.filter(
     (p) => p.slug !== slug && p.brand !== product.brand && p.category !== product.category
   );
-  const relatedProducts = [...sameCategory, ...others].slice(0, 3);
+  const pool = [...sameCategory, ...otherProducts];
+  const offset = currentIdx >= 0 ? (currentIdx * 2) % Math.max(1, pool.length - 4) : 0;
+  const relatedProducts = pool.slice(offset, offset + 4);
 
   // Schema.org Product JSON-LD (Fully Compliant with Google Merchant Listings)
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    image: `https://vapeshopinnoida.com${product.image}`,
+    image: `${SITE_URL}${product.image}`,
     description: product.description,
     sku: product.slug,
     mpn: String(product.id),
@@ -114,7 +118,7 @@ export default async function ProductDetailPage({ params }) {
         : undefined,
     offers: {
       "@type": "Offer",
-      url: `https://vapeshopinnoida.com/products/${product.slug}`,
+      url: `${SITE_URL}/products/${product.slug}`,
       priceCurrency: "INR",
       price: product.price,
       validFrom: "2025-01-01",
@@ -195,31 +199,25 @@ export default async function ProductDetailPage({ params }) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vapeshopinnoida.com",
+        item: SITE_URL,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Products",
-        item: "https://vapeshopinnoida.com/products",
+        item: `${SITE_URL}/products`,
       },
       {
         "@type": "ListItem",
         position: 3,
-        name: product.brand,
-        item: "https://vapeshopinnoida.com/products",
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
         name: product.name,
-        item: `https://vapeshopinnoida.com/products/${product.slug}`,
+        item: `${SITE_URL}/products/${product.slug}`,
       },
     ],
   };
 
   return (
-    <main>
+    <div className="bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
@@ -235,6 +233,6 @@ export default async function ProductDetailPage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <ProductDetailClient product={product} relatedProducts={relatedProducts} />
-    </main>
+    </div>
   );
 }

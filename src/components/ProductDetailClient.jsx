@@ -179,7 +179,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
             <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-950 tracking-tight leading-tight mb-2">
               {product.name}
               <span className="block text-base sm:text-lg font-bold text-[#325f98] mt-0.5">
-                Vape Shop Noida Official
+                Original Stock · 30-45 Min Noida Delivery
               </span>
             </h1>
 
@@ -332,7 +332,8 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
       </section>
 
       {/* 3. Four Trust Pillars Strip */}
-      <section className="border-y border-gray-200/80 bg-gray-50/50 site-section">
+      <section aria-label="Store Trust Guarantees" className="border-y border-gray-200/80 bg-gray-50/50 site-section">
+        <h2 className="sr-only">Vape Shop Noida Product Guarantees</h2>
         <div className="max-w-7xl mx-auto px-3 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           <div className="p-3 sm:p-4 rounded-xl bg-white border border-gray-200/80 shadow-xs flex items-center gap-3">
             <div className="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
@@ -522,7 +523,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
           </div>
 
           <p className="text-xs text-gray-500">
-            Browse our complete catalog of <Link href="/products" className="text-[#325f98] font-bold hover:underline">disposable vapes</Link> and explore the entire <Link href="/products" className="text-[#325f98] font-bold hover:underline">Vape Shop Noida Collection</Link> for express 30 to 60-minute delivery in Noida, Greater Noida and Delhi NCR.
+            Browse our complete catalog of <Link href="/products" className="text-[#325f98] font-bold hover:underline">disposable vapes</Link> and explore the <Link href="/products" className="text-[#325f98] font-bold hover:underline">complete Noida vape catalog</Link> for express 30 to 45-minute delivery in Noida, Greater Noida and Delhi NCR.
           </p>
         </div>
       </section>
@@ -611,7 +612,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
                       <div className="flex items-center gap-1.5">
                         <span className="text-xs sm:text-sm font-bold text-gray-900">{rev.name}</span>
                         {rev.verified && (
-                          <FiCheckCircle className="w-3.5 h-3.5 text-emerald-600" title="Verified Customer" />
+                          <FiCheckCircle className="w-3.5 h-3.5 text-emerald-600" aria-label="Verified Customer" />
                         )}
                       </div>
                       <span className="text-[10px] text-gray-400">{rev.time}</span>

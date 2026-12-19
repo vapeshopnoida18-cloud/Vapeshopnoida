@@ -67,7 +67,6 @@ export default function VideoShowcase() {
                 fill
                 sizes="(max-width: 1024px) 100vw, 680px"
                 className="object-contain transition-transform duration-500 group-hover:scale-102"
-                priority
               />
             </div>
 
