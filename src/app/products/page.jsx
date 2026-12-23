@@ -67,7 +67,7 @@ export default function ProductsPage() {
       itemListElement: products.map((product, index) => ({
         "@type": "ListItem",
         position: index + 1,
-        url: `https://vapeshopinnoida.com/products/${product.slug}`,
+        url: `${SITE_URL}/products/${product.slug}`,
         name: product.name,
       })),
     },
