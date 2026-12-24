@@ -229,15 +229,13 @@ export default function Footer() {
 
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-3 pt-2">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <LiveWhatsAppLink
+                text={whatsappText}
                 className="inline-flex items-center gap-2 bg-[#06241a] hover:bg-[#093527] border border-emerald-500 text-emerald-400 text-xs font-semibold px-5 py-2.5 rounded-full transition-all duration-200 cursor-pointer shadow-sm hover:shadow-emerald-500/20"
               >
                 <FaWhatsapp className="w-4 h-4 text-emerald-400" />
                 <span>Chat on WhatsApp</span>
-              </a>
+              </LiveWhatsAppLink>
             </div>
           </div>
 
@@ -426,15 +424,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <LiveWhatsAppLink
+              text={whatsappText}
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-4 py-2 rounded-full shadow-lg transition-transform active:scale-95 cursor-pointer"
             >
               <FaWhatsapp className="w-4 h-4 text-white" />
               <span>Ask on WhatsApp</span>
-            </a>
+            </LiveWhatsAppLink>
           </div>
         </div>
       </div>
