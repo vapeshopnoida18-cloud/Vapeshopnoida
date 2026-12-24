@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FiMapPin, FiClock, FiCheckCircle, FiArrowRight } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LiveWhatsAppLink } from "@/components/LiveContact";
 
 export default function ServiceAreas() {
   const areas = [
@@ -205,15 +205,13 @@ export default function ServiceAreas() {
             <FiArrowRight className="w-3.5 h-3.5" />
           </Link>
           <span className="hidden sm:inline text-gray-300">•</span>
-          <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20there%2C%20what%20is%20the%20delivery%20time%20to%20my%20sector%20in%20Noida%3F`}
-            target="_blank"
-            rel="noopener noreferrer"
+          <LiveWhatsAppLink
+            text="Hi there, what is the delivery time to my sector in Noida?"
             className="inline-flex items-center gap-1.5 text-[#325f98] font-semibold hover:underline"
           >
             <FaWhatsapp className="w-3.5 h-3.5 text-emerald-600" />
             <span>Check My Sector Delivery Time</span>
-          </a>
+          </LiveWhatsAppLink>
         </div>
       </div>
     </section>

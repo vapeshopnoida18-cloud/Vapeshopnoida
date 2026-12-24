@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { FiShield, FiClock, FiPackage, FiCreditCard, FiArrowUpRight } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
+import { LiveWhatsAppLink } from "@/components/LiveContact";
 
 export default function SeoIntro() {
-  const whatsappUrl =
-    "https://wa.me/917419182564?text=Hi%20Vape%20Shop%20Noida%2C%20I%20want%20to%20order%20vapes%20in%20Noida.";
+  const whatsappText = "Hi Vape Shop Noida, I want to order vapes in Noida.";
 
   const trendingCategories = [
     { name: "Disposable Vapes", count: "5000+ Puffs", href: "/products?category=disposable" },
@@ -117,15 +117,13 @@ export default function SeoIntro() {
 
             {/* Action CTA Bar (Responsive Full Width on Mobile) */}
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <LiveWhatsAppLink
+                text={whatsappText}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#325f98] hover:bg-[#254977] text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all duration-200 active:scale-95 cursor-pointer text-center"
               >
                 <FaWhatsapp className="w-4 h-4 text-white shrink-0" />
                 <span>Order on WhatsApp (Fastest)</span>
-              </a>
+              </LiveWhatsAppLink>
               <Link
                 href="/products"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 bg-white hover:bg-gray-50 border border-gray-300 hover:border-gray-400 text-gray-800 text-xs sm:text-sm font-medium px-4 sm:px-5 py-2.5 rounded-full transition-all duration-200 cursor-pointer text-center"

@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { FiShoppingBag, FiCreditCard, FiChevronRight, FiTrendingUp } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LiveWhatsAppLink } from "@/components/LiveContact";
 
 export default function QuickFeatures() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20want%20to%20order%20vapes%20in%20Noida.`;
+  const whatsappText = "Hi, I want to order vapes in Noida.";
 
   const features = [
     {
@@ -30,7 +30,7 @@ export default function QuickFeatures() {
       id: 3,
       badge: "FREE 30-45 MIN",
       title: "WhatsApp Order",
-      href: whatsappUrl,
+      href: "#whatsapp",
       icon: FaWhatsapp,
       iconBg: "bg-emerald-50 text-emerald-600",
       hasLiveDot: true,
@@ -90,16 +90,14 @@ export default function QuickFeatures() {
           );
 
           return item.isExternal ? (
-            <a
+            <LiveWhatsAppLink
               key={item.id}
-              href={item.href}
-              target={item.href.startsWith("http") ? "_blank" : undefined}
-              rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              text={whatsappText}
               className="block focus:outline-none h-full"
               aria-label={`${item.badge} - ${item.title}`}
             >
               {CardContent}
-            </a>
+            </LiveWhatsAppLink>
           ) : (
             <Link
               key={item.id}

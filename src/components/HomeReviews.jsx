@@ -4,9 +4,10 @@ import { useState } from "react";
 import Link from "next/link";
 import { FiStar, FiCheckCircle, FiMapPin, FiClock } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useContactNumber } from "@/context/ContactNumberContext";
 
 export default function HomeReviews() {
+  const { getWhatsAppUrl } = useContactNumber();
   const [activeFilter, setActiveFilter] = useState("all");
 
   const reviews = [
@@ -281,7 +282,7 @@ export default function HomeReviews() {
           </div>
 
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20want%20to%20share%20my%20review%20and%20feedback.`}
+            href={getWhatsAppUrl("Hi, I want to share my review and feedback.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-3.5 py-1.5 rounded-full transition-colors cursor-pointer"

@@ -3,9 +3,10 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { products, WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { products, getProductUrl } from "@/data/products";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
+import { useContactNumber } from "@/context/ContactNumberContext";
 import {
   FiHeart,
   FiMinus,
@@ -20,6 +21,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function FeaturedProducts() {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
+  const { getWhatsAppUrl } = useContactNumber();
   const [quantities, setQuantities] = useState({});
 
   const handleQtyChange = (id, delta) => {
@@ -62,9 +64,9 @@ export default function FeaturedProducts() {
         {products.map((product) => {
           const qty = quantities[product.id] || 1;
           const isFavorited = isInWishlist(product.id);
-          const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+          const directWhatsAppUrl = getWhatsAppUrl(
             `Hi, I want to order:\n\n*Product:* ${product.name}\n*Price:* ₹${product.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(product.slug)}\n\nPlease confirm express 30-45 mins delivery in Noida.`
-          )}`;
+          );
 
           return (
             <article

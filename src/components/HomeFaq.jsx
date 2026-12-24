@@ -3,10 +3,11 @@
 import { useState } from "react";
 import { FiChevronDown, FiCheckCircle } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
 import { homeFaqs } from "@/data/homeFaqs";
+import { useContactNumber } from "@/context/ContactNumberContext";
 
 export default function HomeFaq() {
+  const { formattedPhone, getWhatsAppUrl } = useContactNumber();
   const [openIndex, setOpenIndex] = useState(0); // First item open by default
 
   const faqs = homeFaqs;
@@ -105,13 +106,13 @@ export default function HomeFaq() {
           </span>
           <span className="hidden sm:inline text-gray-300">•</span>
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20have%20a%20question%20about%20ordering%20in%20Noida.`}
+            href={getWhatsAppUrl("Hi, I have a question about ordering in Noida.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-[#325f98] font-semibold hover:underline"
           >
             <FaWhatsapp className="w-3.5 h-3.5 text-emerald-600" />
-            <span>Chat on WhatsApp Helpline (+91 74191 82564)</span>
+            <span>Chat on WhatsApp Helpline ({formattedPhone})</span>
           </a>
         </div>
       </div>

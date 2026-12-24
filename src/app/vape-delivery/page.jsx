@@ -2,7 +2,7 @@ import Link from "next/link";
 import { FiMapPin, FiClock, FiArrowRight, FiCheckCircle, FiShield } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { locations } from "@/data/locations";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LiveWhatsAppLink } from "@/components/LiveContact";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -42,9 +42,6 @@ export const metadata = {
 };
 
 export default function VapeDeliveryHubPage() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Hi Vape Shop Noida, please share delivery time for my Noida sector."
-  )}`;
 
   const hubJsonLd = {
     "@context": "https://schema.org",
@@ -129,15 +126,13 @@ export default function VapeDeliveryHubPage() {
               <FiShield className="w-4 h-4 text-[#325f98]" />
               Scratch QR Verified Original Stock
             </span>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <LiveWhatsAppLink
+              text="Hi Vape Shop Noida, please share delivery time for my Noida sector."
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition-colors"
             >
               <FaWhatsapp className="w-4 h-4" />
               <span>Order on WhatsApp</span>
-            </a>
+            </LiveWhatsAppLink>
           </div>
         </div>
 

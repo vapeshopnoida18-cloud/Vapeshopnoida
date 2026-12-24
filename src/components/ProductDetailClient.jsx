@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
-import { WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { getProductUrl } from "@/data/products";
+import { useContactNumber } from "@/context/ContactNumberContext";
 import {
   FiHeart,
   FiMinus,
@@ -31,6 +32,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function ProductDetailClient({ product, relatedProducts = [] }) {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
+  const { formattedPhone, getWhatsAppUrl } = useContactNumber();
   const [quantity, setQuantity] = useState(1);
   const [relatedQuantities, setRelatedQuantities] = useState({});
   const isWishlisted = isInWishlist(product.id);
@@ -56,7 +58,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
   const totalPrice = product.price * quantity;
   const productPageUrl = getProductUrl(product.slug);
   const whatsappMessage = `Hi *Vape Shop Noida*, I want to order:\n\n*Product:* ${product.name}\n*Quantity:* ${quantity}\n*Total Price:* ₹${totalPrice.toLocaleString("en-IN")}\n🔗 *Product Link:* ${productPageUrl}\n\n📍 *Delivery Area:* [Please enter your Noida Sector]\n🚚 *Delivery:* FREE 30-45 Mins Express in Noida & NCR\n💳 *Payment:* Instant UPI (Google Pay / PhonePe / Paytm)\n\nPlease confirm fast delivery & availability.`;
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappUrl = getWhatsAppUrl(whatsappMessage);
 
   const toggleFaq = (idx) => {
     setOpenFaqIndex(openFaqIndex === idx ? null : idx);
@@ -306,7 +308,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#25D366] text-white text-xs sm:text-sm font-bold shadow-md shadow-emerald-500/20 hover:bg-[#1faa4b] active:scale-[0.99] transition-all"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Buy Now via WhatsApp (+91 74191 82564)</span>
+                <span>Buy Now via WhatsApp ({formattedPhone})</span>
               </a>
             </div>
 
@@ -665,9 +667,9 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
             {relatedProducts.map((rel) => {
               const qty = relatedQuantities[rel.id] || 1;
               const isFavorited = isInWishlist(rel.id);
-              const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+              const directWhatsAppUrl = getWhatsAppUrl(
                 `Hi *Vape Shop Noida*, I want to order:\n\n*Product:* ${rel.name}\n*Price:* ₹${rel.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(rel.slug)}\n\nPlease confirm fast free 30-45 mins express delivery in Noida.`
-              )}`;
+              );
 
               return (
                 <article

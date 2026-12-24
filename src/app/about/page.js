@@ -12,7 +12,7 @@ import {
   FiArrowRight,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LivePhoneText, LiveWhatsAppLink } from "@/components/LiveContact";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -369,15 +369,13 @@ export default function AboutPage() {
             </p>
 
             <div className="pt-6 flex flex-wrap items-center gap-4">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <LiveWhatsAppLink
+                text="Hi Vape Shop Noida, I want to know more about your products and express delivery."
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-all shadow-lg active:scale-95 cursor-pointer"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Order on WhatsApp (+91 74191 82564)</span>
-              </a>
+                <span>Order on WhatsApp (<LivePhoneText />)</span>
+              </LiveWhatsAppLink>
             </div>
           </div>
         </div>

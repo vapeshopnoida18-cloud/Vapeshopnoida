@@ -4,9 +4,10 @@ import { useState, useMemo, useEffect, useRef, useCallback, Suspense } from "rea
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { products, WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { products, getProductUrl } from "@/data/products";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
+import { useContactNumber } from "@/context/ContactNumberContext";
 import {
   FiSearch,
   FiHeart,
@@ -59,6 +60,7 @@ function CatalogQuerySync({ onSync }) {
 export default function ProductsCatalogClient() {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
+  const { formattedPhone, getWhatsAppUrl } = useContactNumber();
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [selectedBrand, setSelectedBrand] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
@@ -549,15 +551,15 @@ export default function ProductsCatalogClient() {
                 Show All {products.length} Products
               </button>
               <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                href={getWhatsAppUrl(
                   `Hi Vape Shop Noida, do you have ${searchQuery || selectedBrand} in stock for express delivery?`
-                )}`}
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-600 text-white text-xs font-bold rounded-xl hover:bg-emerald-700 shadow-xs cursor-pointer"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Inquire on WhatsApp (+91 74191 82564)</span>
+                <span>Inquire on WhatsApp ({formattedPhone})</span>
               </a>
             </div>
 
@@ -638,9 +640,9 @@ export default function ProductsCatalogClient() {
   function renderProductCard(product) {
     const qty = quantities[product.id] || 1;
     const isFavorited = isInWishlist(product.id);
-    const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    const directWhatsAppUrl = getWhatsAppUrl(
       `Hi *Vape Shop Noida*, I want to order:\n\n*Product:* ${product.name}\n*Price:* ₹${product.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(product.slug)}\n\nPlease confirm fast 30-45 mins express delivery in Noida.`
-    )}`;
+    );
 
     return (
       <article

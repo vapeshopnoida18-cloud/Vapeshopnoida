@@ -1,8 +1,10 @@
 import "./globals.css";
+import Script from "next/script";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CartDrawer from "@/components/CartDrawer";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
+import { ContactNumberProvider } from "@/context/ContactNumberContext";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
 import { SITE_URL, STORE_NAP, getStoreSchema } from "@/data/siteConfig";
@@ -129,15 +131,22 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-white text-gray-900 font-sans selection:bg-[#325f98] selection:text-white">
-        <CartProvider>
-          <WishlistProvider>
-            <Navbar />
-            <CartDrawer />
-            <FloatingContactButtons />
-            <main className="flex-1">{children}</main>
-            <Footer />
-          </WishlistProvider>
-        </CartProvider>
+        <ContactNumberProvider>
+          <CartProvider>
+            <WishlistProvider>
+              <Navbar />
+              <CartDrawer />
+              <FloatingContactButtons />
+              <main className="flex-1">{children}</main>
+              <Footer />
+            </WishlistProvider>
+          </CartProvider>
+        </ContactNumberProvider>
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-noida"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

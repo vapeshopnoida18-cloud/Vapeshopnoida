@@ -12,10 +12,10 @@ import {
   FiClock,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LivePhoneText, LiveWhatsAppLink } from "@/components/LiveContact";
 
 export default function Footer() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20want%20to%20order%20vapes%20with%20express%20delivery%20in%20Noida.`;
+  const whatsappText = "Hi, I want to order vapes with express delivery in Noida.";
 
   const productGuides = [
     { name: "Disposable Vapes", href: "/products?category=disposable" },
@@ -334,14 +334,12 @@ export default function Footer() {
               {/* WhatsApp Helpline */}
               <div className="flex items-center gap-2.5">
                 <FaWhatsapp className="w-4 h-4 text-emerald-400 shrink-0" />
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <LiveWhatsAppLink
+                  text={whatsappText}
                   className="text-gray-300 hover:text-emerald-400 transition-colors"
                 >
-                  +91 74191 82564 (WhatsApp Helpline)
-                </a>
+                  <LivePhoneText /> (WhatsApp Helpline)
+                </LiveWhatsAppLink>
               </div>
             </div>
           </div>

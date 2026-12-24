@@ -9,7 +9,7 @@ import {
   FiCheckCircle,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { LivePhoneText, LiveWhatsAppLink } from "@/components/LiveContact";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -238,14 +238,12 @@ export default function DisclaimerPage() {
               </div>
               <div className="flex items-center gap-2">
                 <FaWhatsapp className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                <a
-                  href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20have%20a%20legal%20or%20statutory%20query.`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <LiveWhatsAppLink
+                  text="Hi, I have a legal or statutory query."
                   className="hover:underline font-semibold text-emerald-700"
                 >
-                  +91 74191 82564 (WhatsApp)
-                </a>
+                  <LivePhoneText /> (WhatsApp)
+                </LiveWhatsAppLink>
               </div>
             </div>
           </div>
@@ -257,15 +255,13 @@ export default function DisclaimerPage() {
             <h2 className="text-sm font-bold text-gray-900">Have questions about device safety or compatibility?</h2>
             <p className="text-xs text-gray-500 mt-0.5">Chat directly with our customer helpline on WhatsApp.</p>
           </div>
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <LiveWhatsAppLink
+            text="Hi Vape Shop Noida, I have a question regarding product safety or ordering."
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-xs shrink-0"
           >
             <FaWhatsapp className="w-4 h-4" />
             <span>Chat on WhatsApp</span>
-          </a>
+          </LiveWhatsAppLink>
         </div>
       </div>
     </article>

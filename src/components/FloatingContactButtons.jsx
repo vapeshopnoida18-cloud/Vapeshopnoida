@@ -2,12 +2,15 @@
 
 import { useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useContactNumber } from "@/context/ContactNumberContext";
 
 export default function FloatingContactButtons() {
+  const { getWhatsAppUrl } = useContactNumber();
   const [isHovered, setIsHovered] = useState(false);
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%20want%20to%20order%20vapes%20with%2030-45%20min%20free%20express%20delivery%20in%20Noida.`;
+  const whatsappUrl = getWhatsAppUrl(
+    "Hi, I want to order vapes with 30-45 min free express delivery in Noida."
+  );
 
   return (
     <aside
