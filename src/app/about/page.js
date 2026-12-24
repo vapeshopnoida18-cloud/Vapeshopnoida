@@ -265,15 +265,13 @@ export default function AboutPage() {
                   <span>Browse Genuine Catalog</span>
                 </Link>
 
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <LiveWhatsAppLink
+                  text="Hi Vape Shop Noida, I want to know more about your products and express delivery."
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-xs"
                 >
                   <FaWhatsapp className="w-4 h-4" />
                   <span>Chat with Dispatch Team</span>
-                </a>
+                </LiveWhatsAppLink>
               </div>
             </div>
 
