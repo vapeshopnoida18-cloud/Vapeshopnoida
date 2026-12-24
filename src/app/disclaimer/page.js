@@ -41,8 +41,6 @@ export const metadata = {
 };
 
 export default function DisclaimerPage() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Noida%2C%20I%20have%20an%20inquiry%20regarding%20products%20or%20guidelines.`;
-
   const disclaimerSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",

@@ -42,8 +42,6 @@ export const metadata = {
 };
 
 export default function PrivacyPolicyPage() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Noida%2C%20I%20have%20a%20privacy%20or%20order%20query.`;
-
   const privacySchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",

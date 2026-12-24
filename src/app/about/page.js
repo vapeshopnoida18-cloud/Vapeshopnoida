@@ -50,8 +50,6 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Noida%2C%20I%20want%20to%20know%20more%20about%20your%20products%20and%20express%20delivery.`;
-
   const aboutSchema = {
     "@context": "https://schema.org",
     "@graph": [

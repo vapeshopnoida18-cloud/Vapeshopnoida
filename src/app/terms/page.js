@@ -43,8 +43,6 @@ export const metadata = {
 };
 
 export default function TermsPage() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Noida%2C%20I%20have%20a%20question%20regarding%20terms%20or%20delivery.`;
-
   const termsSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
