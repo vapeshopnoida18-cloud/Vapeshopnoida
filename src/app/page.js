@@ -12,6 +12,7 @@ import HomeFaq from "@/components/HomeFaq";
 import { products } from "@/data/products";
 import { homeFaqs } from "@/data/homeFaqs";
 import { SITE_URL } from "@/data/siteConfig";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
   title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
@@ -103,10 +104,7 @@ export default function Home() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(featuredItemListJsonLd) }}
-      />
+      <JsonLd data={featuredItemListJsonLd} />
       {/* 1. Hero Banner Slider */}
       <HeroSlider />
 

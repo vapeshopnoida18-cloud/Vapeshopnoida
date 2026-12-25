@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { locations, getLocationBySlug } from "@/data/locations";
 import { SITE_URL } from "@/data/siteConfig";
 import LocationDetailClient from "@/components/LocationDetailClient";
+import JsonLd from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
   return locations.map((loc) => ({
@@ -146,18 +147,9 @@ export default async function LocationPage({ params }) {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      <JsonLd data={localBusinessSchema} />
+      <JsonLd data={faqSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <LocationDetailClient location={location} />
     </>
   );

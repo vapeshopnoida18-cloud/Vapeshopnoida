@@ -4,7 +4,7 @@ const nextConfig = {
   poweredByHeader: false,
   compress: true,
   images: {
-    formats: ["image/avif", "image/webp"],
+    unoptimized: true,
   },
   async headers() {
     return [
@@ -16,7 +16,7 @@ const nextConfig = {
         ],
       },
       {
-        source: "/(products|herobanner)/:path*",
+        source: "/(products|product2|product4|herobanner)/:path*",
         headers: [
           {
             key: "Cache-Control",

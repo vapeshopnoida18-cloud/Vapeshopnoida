@@ -11,6 +11,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 import { LivePhoneText, LiveWhatsAppLink } from "@/components/LiveContact";
 import { SITE_URL } from "@/data/siteConfig";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
   title: "Disclaimer & Legal Notice | Vape Shop Noida - Statutory Health Warning",
@@ -69,10 +70,7 @@ export default function DisclaimerPage() {
 
   return (
     <article className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(disclaimerSchema) }}
-      />
+      <JsonLd data={disclaimerSchema} />
 
       <div className="max-w-5xl mx-auto px-3 sm:px-6 space-y-6 sm:space-y-8">
         {/* ========================================================= */}

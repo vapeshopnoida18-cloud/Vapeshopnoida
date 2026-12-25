@@ -8,6 +8,7 @@ import { ContactNumberProvider } from "@/context/ContactNumberContext";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
 import { SITE_URL, STORE_NAP, getStoreSchema } from "@/data/siteConfig";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
   title: {
@@ -125,10 +126,7 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://wa.me" />
         <link rel="dns-prefetch" href="https://wa.me" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(globalSchema) }}
-        />
+        <JsonLd data={globalSchema} />
       </head>
       <body className="min-h-full flex flex-col bg-white text-gray-900 font-sans selection:bg-[#325f98] selection:text-white">
         <ContactNumberProvider>

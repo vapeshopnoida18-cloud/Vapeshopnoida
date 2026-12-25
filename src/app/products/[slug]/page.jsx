@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { products, getProductBySlug } from "@/data/products";
 import { SITE_URL } from "@/data/siteConfig";
 import ProductDetailClient from "@/components/ProductDetailClient";
+import JsonLd from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
   return products.map((product) => ({
@@ -218,20 +219,9 @@ export default async function ProductDetailPage({ params }) {
 
   return (
     <div className="bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
-      />
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
+      <JsonLd data={productJsonLd} />
+      {faqJsonLd && <JsonLd data={faqJsonLd} />}
+      <JsonLd data={breadcrumbJsonLd} />
       <ProductDetailClient product={product} relatedProducts={relatedProducts} />
     </div>
   );

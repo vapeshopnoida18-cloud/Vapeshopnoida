@@ -4,6 +4,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { locations } from "@/data/locations";
 import { LiveWhatsAppLink } from "@/components/LiveContact";
 import { SITE_URL } from "@/data/siteConfig";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
   title: "Vape Delivery Locations in Noida & NCR | Vape Shop Noida",
@@ -86,10 +87,7 @@ export default function VapeDeliveryHubPage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(hubJsonLd) }}
-      />
+      <JsonLd data={hubJsonLd} />
 
       <div className="max-w-7xl mx-auto px-3 sm:px-6 space-y-6 sm:space-y-8">
         <div className="bg-white rounded-3xl border border-gray-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.04)] p-6 sm:p-10 text-center">

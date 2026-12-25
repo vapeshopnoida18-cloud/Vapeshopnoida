@@ -13,6 +13,7 @@ import {
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { LivePhoneText, LiveWhatsAppLink } from "@/components/LiveContact";
+import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -152,10 +153,7 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-gray-900 py-6 sm:py-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
-      />
+      <JsonLd data={aboutSchema} />
 
       <div className="max-w-7xl mx-auto px-3 sm:px-6 space-y-6 sm:space-y-8">
         

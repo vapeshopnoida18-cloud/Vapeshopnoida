@@ -1,4 +1,5 @@
 import ContactClient from "./ContactClient";
+import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const metadata = {
@@ -111,10 +112,7 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc]">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
-      />
+      <JsonLd data={contactSchema} />
       <ContactClient />
     </div>
   );

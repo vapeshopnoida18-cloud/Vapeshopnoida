@@ -1,4 +1,6 @@
-export const SITE_URL = "https://www.vapeshopinnoida.com";
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.vapeshopinnoida.com"
+).replace(/\/+$/, "");
 export const SITE_NAME = "Vape Shop Noida";
 export const SITE_ALTERNATE_NAME = "Vape Shop in Noida";
 

@@ -1,6 +1,7 @@
 import ProductsCatalogClient from "@/components/ProductsCatalogClient";
 import { products } from "@/data/products";
 import { SITE_URL } from "@/data/siteConfig";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
   title: "Buy Disposable Vapes & IQOS TEREA in Noida | Vape Shop Noida",
@@ -75,10 +76,7 @@ export default function ProductsPage() {
 
   return (
     <div className="bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(catalogJsonLd) }}
-      />
+      <JsonLd data={catalogJsonLd} />
       <ProductsCatalogClient />
     </div>
   );
